@@ -185,6 +185,15 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     email: "info@cyprustaxaccounting.com",
     specializations: [],
   },
+  {
+    name: "Taxwell Ltd",
+    city: "Limassol",
+    address: "15 Onisilou str, Block 3-31, Agios Tychonas, 4532 Limassol",
+    phone: "+357 96 858987",
+    website: "https://taxwellcy.com/",
+    email: "info@taxwellcy.com",
+    specializations: [],
+  },
 ];
 
 // ---------------------------------------------------------------------------
