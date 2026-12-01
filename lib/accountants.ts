@@ -185,6 +185,14 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     email: "info@cyprustaxaccounting.com",
     specializations: [],
   },
+  {
+    name: "taxcyp",
+    city: "Limassol",
+    address: "302 Dimokritou 12, Ypsonas, 4185, Limassol, Cyprus",
+    phone: "+357 25 281025",
+    website: "https://www.taxcyp.com",
+    specializations: [],
+  },
 ];
 
 // ---------------------------------------------------------------------------
