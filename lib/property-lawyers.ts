@@ -142,4 +142,13 @@ export const PROPERTY_LAWYERS: ReadonlyArray<PropertyLawyer> = [
     website: "https://www.asclawfirm.com",
     notes: "Business-confirmed listing (inbox file 2026-10-16). Website given as www.asclawfirm.com; https:// added.",
   },
+  {
+    name: "ATAOU, MOUSKOS & CO LLC",
+    city: "Larnaca",
+    address: "Yiangos Court, 67 Spyrou Kyprianou Avenue, Office 302, 6051 Larnaca, Cyprus",
+    phone: "+357 24 630640",
+    website: "https://www.ataoullc.com",
+    email: "info@ataoullc.com",
+    specializations: [],
+  },
 ];
