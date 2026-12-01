@@ -142,4 +142,26 @@ export const PROPERTY_LAWYERS: ReadonlyArray<PropertyLawyer> = [
     website: "https://www.asclawfirm.com",
     notes: "Business-confirmed listing (inbox file 2026-10-16). Website given as www.asclawfirm.com; https:// added.",
   },
+  {
+    name: "M. C. Loizides & Associates LLC",
+    city: "Nicosia",
+    specializations: [],
+    address:
+      "Nicosia: 20 Stasikratous Street, Cramvis Building, Office 101-102, 1065 Nicosia, Cyprus. Limassol: 8 John Kennedy Street, Iris House, Office 840, 8th Floor, 3106 Limassol",
+    phone: "+357 22 333113",
+    website: "https://loizideslaw.com.cy/",
+    email: "info@loizideslaw.com.cy",
+    notes: "Business-confirmed listing (24 Nov 2026). Two Cyprus offices shown in one address field; Athens office intentionally not listed.",
+  },
+  {
+    name: "Kleanthous & Platis LLC",
+    city: "Nicosia",
+    specializations: [],
+    why: "Kleanthous & Platis LLC is a partner-led Nicosia firm that handles property due diligence, sale agreement review, and resale and off-plan purchases for buyers, sellers, landlords and developers in Cyprus and abroad.",
+    address: "Florinis 7, Greg Tower, Office 202, 1065 Nicosia",
+    phone: "+357 22 680330",
+    website: "https://www.kleanthousplatis.com",
+    email: "office@kleanthousplatis.com",
+    notes: "Business-confirmed listing (24 Nov 2026). Description approved word for word by the business on 26 Nov 2026.",
+  },
 ];

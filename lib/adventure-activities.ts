@@ -11,7 +11,7 @@ export type { City } from "@/lib/food";
 
 export type AdventureActivity = {
 	name: string;
-	city?: City;
+	city?: City | "All Cyprus";
 	address?: string;
 	phone?: string;
 	email?: string;
@@ -44,5 +44,19 @@ export const ADVENTURE_ACTIVITIES: ReadonlyArray<AdventureActivity> = [
     phone: "+357 96 373013",
     website: "https://www.ecophysiscy.com",
     email: "contactus@ecophysiscy.com",
+  },
+  {
+    name: "Chris Andreou Quad & Buggy Tours",
+    city: "Paphos",
+    phone: "+357 99 943142",
+    website: "https://www.chrisandreourentals.com",
+    email: "chrisandreourentals@gmail.com",
+  },
+  {
+    name: "CyprusWalksEtc",
+    city: "All Cyprus",
+    phone: "+357 70009089, +357 99458366",
+    website: "https://www.cypruswalksetc.com",
+    email: "phivos@cypruswalksetc.com",
   },
 ];
