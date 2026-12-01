@@ -142,4 +142,13 @@ export const PROPERTY_LAWYERS: ReadonlyArray<PropertyLawyer> = [
     website: "https://www.asclawfirm.com",
     notes: "Business-confirmed listing (inbox file 2026-10-16). Website given as www.asclawfirm.com; https:// added.",
   },
+  {
+    name: "Phoebus, Christos Clerides & Associates LLC",
+    city: "Nicosia",
+    address: "Agias Elenis 2, Stasinos Court, 3rd Floor, 1060 Nicosia, Cyprus",
+    phone: "+357 22 753015",
+    website: "https://www.clerideslegal.com/",
+    email: "info@clerideslegal.com",
+    specializations: [],
+  },
 ];
