@@ -34,7 +34,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Ambulance Number Cyprus: Call 112 (Free) or 22887171](/guides/emergency-services-guide/) | Health |  |  |  |
 | [How to Register for GeSY in Cyprus (2026 Guide)](/guides/gesy-registration-guide/) | Health | Money & paperwork |  |  |
 | [Healthcare in Cyprus 2026: GeSY & Private Guide](/guides/healthcare-in-cyprus/) | Health | Moving to Cyprus |  |  |
-| [Cyprus Pharmacies: Antibiotics, Prescriptions & Price List](/guides/pharmacies-medication/) | Health |  |  |  |
+| [Cyprus Pharmacies: Prescriptions, Price List & Home Medicines](/guides/pharmacies-medication/) | Health |  |  |  |
 | [Private Health Insurance in Cyprus 2026](/guides/private-health-insurance-cyprus/) | Health | Money & paperwork |  |  |
 | [Storm and Flood Alerts in Cyprus: CY-Alert and What to Do](/guides/storm-flood-alerts-cyprus/) | Health |  |  |  |
 | [Cyprus Airport Transfers 2026: All Options](/guides/airport-transfers-guide/) | Getting around |  |  |  |
