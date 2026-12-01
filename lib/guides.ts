@@ -1614,7 +1614,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "Bringing personal medication supply into Cyprus",
-				body: "Carry medicines in original packaging with a letter from your doctor. For controlled substances (opioids, benzodiazepines, ADHD stimulants) check the rules with the Pharmaceutical Services (moh.gov.cy/phs) before travelling. For ADHD medications (methylphenidate, amphetamines), Cypriot prescribing practices are more restrictive than in the US or UK: local psychiatrists do prescribe these, but the process takes longer, typically involving a fresh assessment rather than simply continuing a prior prescription. If this affects you, arrange a psychiatrist appointment as early as possible after arrival.",
+				body: "Carry medicines in original packaging with a letter from your doctor. For controlled substances (opioids, benzodiazepines, ADHD stimulants) check the rules with the Pharmaceutical Services (moh.gov.cy/phs) before travelling. We have not confirmed how a prescription for ADHD medication from another country is handled in Cyprus, so if you take one, ask Pharmaceutical Services before you travel and ask a Cyprus doctor about continuing treatment as early as possible after arrival.",
 			},
 		],
 		faqs: [
