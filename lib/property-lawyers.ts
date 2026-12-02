@@ -142,4 +142,13 @@ export const PROPERTY_LAWYERS: ReadonlyArray<PropertyLawyer> = [
     website: "https://www.asclawfirm.com",
     notes: "Business-confirmed listing (inbox file 2026-10-16). Website given as www.asclawfirm.com; https:// added.",
   },
+  {
+    name: "TLS Partners - Chrysanthi Varnava & Co LLC",
+    city: "Limassol",
+    address: "Arch. Makariou III No. 14, Stamatiou Block A, 4th Floor, Office 402, 4000 M. Geitonia, Limassol, Cyprus",
+    phone: "+357 25 722123",
+    website: "https://www.tls.com.cy/",
+    email: "info@tls.com.cy",
+    specializations: [],
+  },
 ];
