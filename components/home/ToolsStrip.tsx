@@ -29,13 +29,13 @@ export function ToolsStrip() {
 						<li key={t.id} className="flex">
 							<Link
 								href={t.href}
-								className="flex min-h-12 w-full items-center gap-4 rounded-card border border-line bg-white p-4 text-ink transition-colors hover:border-primary"
+								className="rc-card flex min-h-12 w-full items-center gap-4 rounded-card border border-line bg-white p-4 text-ink"
 							>
 								<span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-field bg-sky text-primary">
 									<Icon name={t.icon} size={26} />
 								</span>
 								<span className="min-w-0">
-									<span className="block text-base font-bold leading-snug">
+									<span className="rc-card-title block text-base font-bold leading-snug">
 										{t.title}
 									</span>
 									<span className="block text-base leading-snug text-muted">

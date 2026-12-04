@@ -22,25 +22,27 @@ export function TopicGrid() {
 						<li key={t.id} className="flex">
 							<Link
 								href={t.href}
-								className="flex w-full flex-col items-center rounded-card border border-line bg-white px-3 py-5 text-center text-ink shadow-rc transition-colors hover:border-primary"
+								className="rc-card flex w-full flex-col items-center rounded-card border border-line bg-white px-3 py-5 text-center text-ink shadow-rc"
 							>
 								{img ? (
-									// biome-ignore lint/performance/noImgElement: static export, pre-sized WebP
-									<img
-										src={img.srcSmall}
-										alt=""
-										width={img.width / 2}
-										height={Math.round(img.height / 2)}
-										loading="lazy"
-										decoding="async"
-										className="h-24 w-auto max-w-full object-contain md:h-28"
-									/>
+									<span className="rc-card-art rc-vignette flex max-w-full">
+										{/* biome-ignore lint/performance/noImgElement: static export, pre-sized WebP */}
+										<img
+											src={img.srcSmall}
+											alt=""
+											width={img.width / 2}
+											height={Math.round(img.height / 2)}
+											loading="eager"
+											decoding="async"
+											className="h-24 w-auto max-w-full object-contain md:h-28"
+										/>
+									</span>
 								) : (
 									<span className="flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-strong text-primary">
 										<Icon name={t.icon} size={30} />
 									</span>
 								)}
-								<span className="mt-3 text-base font-bold leading-snug">
+								<span className="rc-card-title mt-3 text-base font-bold leading-snug">
 									{t.title}
 								</span>
 								<span className="mt-1 text-base leading-snug text-muted">

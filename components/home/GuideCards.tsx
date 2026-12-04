@@ -30,9 +30,9 @@ export function GuideCards() {
 					<li key={g.slug} className="flex">
 						<Link
 							href={`/guides/${g.slug}/`}
-							className="grid w-full grid-cols-[88px_minmax(0,1fr)] overflow-hidden rounded-card border border-line bg-white text-ink shadow-rc transition-colors hover:border-primary md:flex md:flex-col"
+							className="rc-card grid w-full grid-cols-[88px_minmax(0,1fr)] overflow-hidden rounded-card border border-line bg-white text-ink shadow-rc md:flex md:flex-col"
 						>
-							<div className="flex h-full min-h-[104px] items-center justify-center bg-sky-strong text-primary md:h-[164px] md:min-h-0 md:shrink-0 desk:h-[176px]">
+							<div className="rc-card-art flex h-full min-h-[104px] items-center justify-center bg-sky-strong text-primary md:h-[164px] md:min-h-0 md:shrink-0 desk:h-[176px]">
 								{photo ? (
 									<Image
 										src={photo}
@@ -49,7 +49,7 @@ export function GuideCards() {
 								)}
 							</div>
 							<div className="min-w-0 p-3.5 md:flex-1 md:p-4">
-								<h3 className="text-base font-bold leading-snug">{g.title}</h3>
+								<h3 className="rc-card-title text-base font-bold leading-snug">{g.title}</h3>
 								<p className="mt-1 line-clamp-2 text-base leading-normal text-muted md:line-clamp-3 md:leading-snug">
 									{g.description}
 								</p>
