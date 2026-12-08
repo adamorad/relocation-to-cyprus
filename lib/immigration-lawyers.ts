@@ -193,4 +193,13 @@ export const IMMIGRATION_LAWYERS: ReadonlyArray<ImmigrationLawyer> = [
     website: "https://connorlegalllc.com/",
     notes: "Business-confirmed listing (inbox file 2026-10-16).",
   },
+  {
+    name: "LaunchCy Ltd",
+    city: "Limassol",
+    address: "Arch.Makariou III, 228,Ayios Pavlos Court,Block B, Office 711, 3030, Limassol",
+    phone: "+357 99 866299",
+    website: "https://launch.cy/",
+    email: "info@launch.cy",
+    specializations: [],
+  },
 ];
