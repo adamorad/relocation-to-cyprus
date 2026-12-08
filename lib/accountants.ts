@@ -17,9 +17,12 @@ export type AccountantSpecialization =
   | "vat"
   | "corporate"
   | "expat-individual"
-  | "crypto";
+  | "crypto"
+  | "audit"
+  | "tax"
+  | "accounting";
 
-/** Filter values on the page: the five specializations plus registered office providers. */
+/** Filter values on the page: the specializations plus registered office providers. */
 export type AccountantFilter = AccountantSpecialization | "registered-office";
 
 /**
@@ -64,7 +67,7 @@ export type AccountantTip = {
 // ---------------------------------------------------------------------------
 
 export const ALL_ACCOUNTANT_SPECIALIZATIONS: ReadonlyArray<AccountantSpecialization> =
-  ["non-dom", "vat", "corporate", "expat-individual", "crypto"];
+  ["non-dom", "vat", "corporate", "expat-individual", "crypto", "audit", "tax", "accounting"];
 
 export const ACCOUNTANT_SPEC_LABEL: Record<AccountantFilter, string> = {
   "non-dom": "Non-Dom",
@@ -72,6 +75,9 @@ export const ACCOUNTANT_SPEC_LABEL: Record<AccountantFilter, string> = {
   corporate: "Corporate",
   "expat-individual": "Expat Individual",
   crypto: "Crypto",
+  audit: "Audit",
+  tax: "Tax",
+  accounting: "Accounting",
   "registered-office": "Registered office",
 };
 
@@ -167,14 +173,14 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
   {
     name: "SPL Audit Cyprus Ltd",
     city: "Nicosia",
-    specializations: ["vat", "corporate"],
+    specializations: ["audit", "tax", "accounting", "vat", "corporate"],
     languages: ["Greek", "English", "Russian", "French"],
     why: "Your one-stop shop for professional services in Cyprus. Whether you are establishing a business, navigating tax requirements or planning your next stage of growth, our team is here to support local and international businesses, as well as high-net-worth individuals, with tailored solutions.",
     address: "13 Kypranoros str, Ground Floor, 1061, Nicosia",
     phone: "+357 22 510057",
     email: "info@splcy.com",
     website: "https://splcy.com/",
-    notes: "Business-confirmed listing (REA-276, confirmed 27 Oct 2026). Firm lists: Accounting, Audit, Tax, VAT, Payroll, Advisory, Corporate Services, Migration; only VAT and Corporate match the site's filter tags.",
+    notes: "Business-confirmed listing (REA-276, confirmed 27 Oct 2026). Firm lists: Accounting, Audit, Tax, VAT, Payroll, Advisory, Corporate Services, Migration; tags Audit, Tax, Accounting, VAT, Corporate added in REA-455.",
   },
   {
     name: "IOANNOU & CO",
@@ -183,6 +189,15 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     phone: "+357 95 107007",
     website: "https://cyprustaxaccounting.com/",
     email: "info@cyprustaxaccounting.com",
+    specializations: [],
+  },
+  {
+    name: "CORPERA ACCOUNTANTS LIMITED",
+    city: "Limassol",
+    address: "196 Ayias Fylaxeos Street, CONSTANTIA COURT, Office 202, 3083 Limassol, Cyprus",
+    phone: "+357 25 000046",
+    website: "https://www.corpera.eu",
+    email: "info@corpera.eu",
     specializations: [],
   },
 ];
