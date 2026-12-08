@@ -453,6 +453,11 @@ export const DIRECTORY_TOPICS = {
 		also: ["money-and-paperwork"],
 	},
 
+	"tax-law": {
+		topic: "money-and-paperwork",
+		why: "Tax lawyers and international tax planning.",
+	},
+
 	// Property area (/property/; lib/property.ts)
 	"property-lawyers": {
 		topic: "property",

@@ -46,6 +46,13 @@ export const SECTIONS_INDEX: ReadonlyArray<SectionEntry> = [
 			"Immigration specialists covering digital nomad visas, PR by investment, and work permits.",
 	},
 	{
+		name: "Tax Law",
+		slug: "tax-law",
+		category: "Legal & Professional",
+		description:
+			"Tax lawyers and firms in Cyprus handling tax law and international tax planning.",
+	},
+	{
 		name: "Accountants & Tax Advisors",
 		slug: "accountants",
 		category: "Legal & Professional",
