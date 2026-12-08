@@ -606,7 +606,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "immigration",
 		title: "Cyprus Digital Nomad Visa 2026: Requirements",
 		description:
-			"Cyprus digital nomad visa: €3,500/mo income requirement, non-dom tax benefits, required documents, application process, and renewal (one year, renewable for up to two more). Updated 2026.",
+			"Cyprus digital nomad visa: €3,500/mo net income requirement, required documents, fees, processing time, application process, and renewal (one year, renewable for up to two more). Updated 2026.",
 		sections: [
 			{
 				heading: "Who qualifies for the Cyprus Digital Nomad Visa",
