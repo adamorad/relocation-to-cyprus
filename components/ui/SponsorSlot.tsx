@@ -1,3 +1,4 @@
+import { ArrowUpRight, Mail, MessageCircle, Phone } from "lucide-react";
 import Image from "next/image";
 import { SponsorLink } from "./SponsorLink";
 
@@ -19,9 +20,10 @@ export type SponsorSpot = "directory" | "guide" | "topic";
 
 const BASE = "rounded-card border border-line bg-white p-4 text-ink shadow-rc";
 const MAIN_BUTTON =
-	"flex min-h-12 items-center justify-center rounded-xl bg-coral px-6 py-2.5 text-base font-bold text-ink";
+	"flex min-h-12 items-center justify-center gap-2 rounded-xl bg-coral px-6 py-2.5 text-base font-bold text-ink transition-[filter] hover:brightness-95";
+/** One quiet segment of the contact bar; the coral button is the only colour. */
 const SIDE_BUTTON =
-	"flex min-h-11 flex-1 items-center justify-center rounded-xl px-4 py-2 text-sm font-bold text-white";
+	"flex min-h-12 items-center justify-center gap-1.5 px-1 text-sm font-semibold text-ink transition-colors hover:bg-sky focus-visible:-outline-offset-2";
 
 /**
  * Native sponsor unit sold on /advertise/ (data: lib/sponsors.ts). Renders
@@ -88,9 +90,22 @@ function FeaturedUnit({
 	preview: boolean;
 	className: string;
 }) {
-	const action = (href: string, label: string, cls: string) =>
-		preview ? (
-			<span className={cls}>{label}</span>
+	const action = (
+		href: string,
+		label: string,
+		cls: string,
+		Icon: typeof Phone,
+		trailing = false,
+	) => {
+		const body = (
+			<>
+				{trailing ? null : <Icon aria-hidden="true" className="h-4 w-4 shrink-0" />}
+				{label}
+				{trailing ? <Icon aria-hidden="true" className="h-5 w-5" /> : null}
+			</>
+		);
+		return preview ? (
+			<span className={cls}>{body}</span>
 		) : (
 			<SponsorLink
 				href={href}
@@ -98,22 +113,24 @@ function FeaturedUnit({
 				placement={placement}
 				sponsor={sponsor.name}
 				action={label}
-				className={`${cls} transition-opacity hover:opacity-80`}
+				className={cls}
 			>
-				{label}
+				{body}
 			</SponsorLink>
 		);
+	};
 	const digits = (v: string) => v.replace(/[^+\d]/g, "");
 	return (
 		<div data-pagefind-ignore className={`${BASE} ${className}`}>
-			<p className="flex flex-wrap items-center justify-between gap-2">
-				<span className="text-sm font-bold text-primary-hover">
+			<p className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-3">
+				<span className="text-sm font-bold text-ink">
 					Recommended by RealCy
 				</span>
 				<span className="text-xs text-muted">Sponsored</span>
 			</p>
+			<div className="lg:mt-4 lg:flex lg:items-center lg:gap-8">
 			{sponsor.logo ? (
-				<div className="relative mx-auto mt-4 h-24 w-full max-w-72">
+				<div className="relative mx-auto mt-4 h-24 w-full max-w-72 lg:mx-0 lg:mt-0 lg:w-60 lg:shrink-0">
 					<Image
 						src={sponsor.logo.src}
 						alt={sponsor.logo.alt}
@@ -123,27 +140,49 @@ function FeaturedUnit({
 					/>
 				</div>
 			) : null}
-			<p className="mt-3 text-center text-lg font-bold leading-snug">{sponsor.name}</p>
+			<div className="mt-3 text-center lg:mt-0 lg:flex-1 lg:text-left">
+			<p className="text-lg font-bold leading-snug">{sponsor.name}</p>
 			{sponsor.text ? (
-				<p className="mt-1 text-center text-base leading-snug text-muted">{sponsor.text}</p>
+				<p className="mt-1 text-base leading-snug text-muted">{sponsor.text}</p>
 			) : null}
-			<div className="mx-auto mt-4 flex flex-col gap-2 sm:max-w-md">
-				{action(sponsor.href, "Visit website", MAIN_BUTTON)}
-				<div className="flex gap-2">
-					{sponsor.phone
-						? action(`tel:${digits(sponsor.phone)}`, "Call", `${SIDE_BUTTON} bg-primary`)
-						: null}
-					{sponsor.whatsapp
-						? action(
-								`https://wa.me/${digits(sponsor.whatsapp).replace("+", "")}`,
-								"WhatsApp",
-								`${SIDE_BUTTON} bg-whatsapp`,
-							)
-						: null}
-					{sponsor.email
-						? action(`mailto:${sponsor.email}`, "Email", `${SIDE_BUTTON} bg-mail`)
-						: null}
-				</div>
+			</div>
+			<div className="mx-auto mt-4 flex flex-col gap-2 sm:max-w-md lg:mx-0 lg:mt-0 lg:w-80 lg:shrink-0">
+				{action(
+					sponsor.href,
+					"Visit website",
+					MAIN_BUTTON,
+					ArrowUpRight,
+					true,
+				)}
+				{sponsor.phone || sponsor.whatsapp || sponsor.email ? (
+					<div className="grid auto-cols-fr grid-flow-col divide-x divide-line overflow-hidden rounded-xl border border-line">
+						{sponsor.phone
+							? action(
+									`tel:${digits(sponsor.phone)}`,
+									"Call",
+									SIDE_BUTTON,
+									Phone,
+								)
+							: null}
+						{sponsor.whatsapp
+							? action(
+									`https://wa.me/${digits(sponsor.whatsapp).replace("+", "")}`,
+									"WhatsApp",
+									SIDE_BUTTON,
+									MessageCircle,
+								)
+							: null}
+						{sponsor.email
+							? action(
+									`mailto:${sponsor.email}`,
+									"Email",
+									SIDE_BUTTON,
+									Mail,
+								)
+							: null}
+					</div>
+				) : null}
+			</div>
 			</div>
 		</div>
 	);
