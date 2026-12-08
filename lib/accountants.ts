@@ -192,6 +192,14 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     specializations: [],
   },
   {
+    name: "taxcyp",
+    city: "Limassol",
+    address: "302 Dimokritou 12, Ypsonas, 4185, Limassol, Cyprus",
+    phone: "+357 25 281025",
+    website: "https://www.taxcyp.com",
+    specializations: [],
+  },
+  {
     name: "CORPERA ACCOUNTANTS LIMITED",
     city: "Limassol",
     address: "196 Ayias Fylaxeos Street, CONSTANTIA COURT, Office 202, 3083 Limassol, Cyprus",
