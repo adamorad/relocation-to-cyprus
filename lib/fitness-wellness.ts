@@ -321,4 +321,14 @@ export const FITNESS_VENUES: ReadonlyArray<FitnessVenue> = [
     phone: "+35794090760",
     email: "info@metimetherapy.cy",
   },
+  {
+    name: "KL Karma Pilates & Fitness Studio",
+    city: "Nicosia",
+    type: "pilates",
+    why: "Pilates and fitness studio in Nicosia.",
+    website: "https://www.klkarma.com",
+    address: "10A Yiannou Kranidioti, 1065 Nicosia",
+    phone: "+357 97606063",
+    email: "info@klkarma.com",
+  },
 ];
