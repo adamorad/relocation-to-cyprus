@@ -164,4 +164,13 @@ export const PROPERTY_LAWYERS: ReadonlyArray<PropertyLawyer> = [
     email: "office@kleanthousplatis.com",
     notes: "Business-confirmed listing (24 Nov 2026). Description approved word for word by the business on 26 Nov 2026.",
   },
+  {
+    name: "ATAOU, MOUSKOS & CO LLC",
+    city: "Larnaca",
+    address: "Yiangos Court, 67 Spyrou Kyprianou Avenue, Office 302, 6051 Larnaca, Cyprus",
+    phone: "+357 24 630640",
+    website: "https://www.ataoullc.com",
+    email: "info@ataoullc.com",
+    specializations: [],
+  },
 ];
