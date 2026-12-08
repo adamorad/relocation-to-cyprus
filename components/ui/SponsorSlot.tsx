@@ -21,7 +21,7 @@ const BASE = "rounded-card border border-line bg-white p-4 text-ink shadow-rc";
 const MAIN_BUTTON =
 	"flex min-h-12 items-center justify-center rounded-xl bg-coral px-6 py-2.5 text-base font-bold text-ink";
 const SIDE_BUTTON =
-	"flex min-h-11 flex-1 items-center justify-center rounded-xl border border-line px-4 py-2 text-sm font-semibold text-ink";
+	"flex min-h-11 flex-1 items-center justify-center rounded-xl px-4 py-2 text-sm font-bold text-white";
 
 /**
  * Native sponsor unit sold on /advertise/ (data: lib/sponsors.ts). Renders
@@ -113,33 +113,35 @@ function FeaturedUnit({
 				<span className="text-xs text-muted">Sponsored</span>
 			</p>
 			{sponsor.logo ? (
-				<Image
-					src={sponsor.logo.src}
-					alt={sponsor.logo.alt}
-					width={320}
-					height={168}
-					className="mt-4 h-auto max-h-24 w-auto max-w-full object-contain"
-				/>
+				<div className="relative mx-auto mt-4 h-24 w-full max-w-72">
+					<Image
+						src={sponsor.logo.src}
+						alt={sponsor.logo.alt}
+						fill
+						sizes="288px"
+						className="object-contain object-center"
+					/>
+				</div>
 			) : null}
-			<p className="mt-3 text-lg font-bold leading-snug">{sponsor.name}</p>
+			<p className="mt-3 text-center text-lg font-bold leading-snug">{sponsor.name}</p>
 			{sponsor.text ? (
-				<p className="mt-1 text-base leading-snug text-muted">{sponsor.text}</p>
+				<p className="mt-1 text-center text-base leading-snug text-muted">{sponsor.text}</p>
 			) : null}
-			<div className="mt-4 flex flex-col gap-2 sm:max-w-md">
+			<div className="mx-auto mt-4 flex flex-col gap-2 sm:max-w-md">
 				{action(sponsor.href, "Visit website", MAIN_BUTTON)}
 				<div className="flex gap-2">
 					{sponsor.phone
-						? action(`tel:${digits(sponsor.phone)}`, "Call", SIDE_BUTTON)
+						? action(`tel:${digits(sponsor.phone)}`, "Call", `${SIDE_BUTTON} bg-primary`)
 						: null}
 					{sponsor.whatsapp
 						? action(
 								`https://wa.me/${digits(sponsor.whatsapp).replace("+", "")}`,
 								"WhatsApp",
-								SIDE_BUTTON,
+								`${SIDE_BUTTON} bg-whatsapp`,
 							)
 						: null}
 					{sponsor.email
-						? action(`mailto:${sponsor.email}`, "Email", SIDE_BUTTON)
+						? action(`mailto:${sponsor.email}`, "Email", `${SIDE_BUTTON} bg-mail`)
 						: null}
 				</div>
 			</div>
