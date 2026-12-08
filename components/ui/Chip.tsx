@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { type ReactNode, useEffect, useRef } from "react";
 
 /** Filter chip: one selected style site-wide, 44px tall, `aria-pressed`. */
 export function Chip({
@@ -20,7 +20,7 @@ export function Chip({
 			type="button"
 			onClick={onClick}
 			aria-pressed={selected}
-			className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-full border px-4 text-sm font-semibold transition-colors ${
+			className={`inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap rounded-full border px-4 text-sm font-semibold transition-colors ${
 				selected
 					? "border-primary bg-primary text-white hover:bg-primary-hover"
 					: "border-line bg-white text-ink hover:bg-sky"
@@ -54,13 +54,25 @@ export function ChipGroup<T extends string>({
 	value,
 	onChange,
 	hideLabel = false,
+	scrollOnPhone = false,
 }: {
 	label: string;
 	options: ChipOption<T>[];
 	value: T;
 	onChange: (value: T) => void;
 	hideLabel?: boolean;
+	/** Phones: one horizontally scrolling row with a soft fade edge; wraps from `sm` up. */
+	scrollOnPhone?: boolean;
 }) {
+	const rowRef = useRef<HTMLDivElement>(null);
+	useEffect(() => {
+		if (!scrollOnPhone) return;
+		const row = rowRef.current;
+		const el = row?.querySelector<HTMLElement>('[aria-pressed="true"]');
+		if (!row || !el || row.scrollWidth <= row.clientWidth) return;
+		// Scroll only the row (never the page) so the active chip is centred.
+		row.scrollLeft = el.offsetLeft - (row.clientWidth - el.offsetWidth) / 2;
+	}, [value, scrollOnPhone]);
 	return (
 		<fieldset className="min-w-0">
 			<legend
@@ -70,7 +82,14 @@ export function ChipGroup<T extends string>({
 			>
 				{label}
 			</legend>
-			<div className="flex flex-wrap gap-2">
+			<div
+				ref={rowRef}
+				className={
+					scrollOnPhone
+						? "chip-scroll relative flex snap-x snap-proximity gap-2 overflow-x-auto sm:flex-wrap sm:overflow-visible"
+						: "flex flex-wrap gap-2"
+				}
+			>
 				{options.map((o) => (
 					<Chip
 						key={o.value}
