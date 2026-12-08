@@ -143,6 +143,14 @@ export const PROPERTY_LAWYERS: ReadonlyArray<PropertyLawyer> = [
     notes: "Business-confirmed listing (inbox file 2026-10-16). Website given as www.asclawfirm.com; https:// added.",
   },
   {
+    name: "YIANNIS PAPAZACHARIA LLC",
+    city: "Paphos",
+    address: "13 Tepeleniou str., Tepelenio Court, 2nd & 3rd floor, 8010, Paphos, Cyprus",
+    phone: "+357 26 811363",
+    website: "https://papazacharialaw.com",
+    specializations: [],
+  },
+  {
     name: "TLS Partners - Chrysanthi Varnava & Co LLC",
     city: "Limassol",
     address: "Arch. Makariou III No. 14, Stamatiou Block A, 4th Floor, Office 402, 4000 M. Geitonia, Limassol, Cyprus",
