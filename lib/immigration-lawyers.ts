@@ -202,4 +202,12 @@ export const IMMIGRATION_LAWYERS: ReadonlyArray<ImmigrationLawyer> = [
     email: "info@launch.cy",
     specializations: [],
   },
+  {
+    name: "Papasavvas & Liskavidou Law Firm",
+    city: "Paphos",
+    address: "Apostolou Pavlou 16, 2nd floor, 8046 Paphos, Cyprus",
+    phone: "+357 26 622400",
+    website: "https://lplawyersfirm.com/",
+    specializations: [],
+  },
 ];

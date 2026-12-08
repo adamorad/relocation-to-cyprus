@@ -37,6 +37,7 @@ import { PROPERTY_MANAGERS } from "./property-management";
 import { RELIGIOUS_SERVICES } from "./religious-services";
 import { VIEW_BARS } from "./rooftop-bars";
 import { SHOP_ENTRIES } from "./shopping";
+import { TAX_LAW_FIRMS } from "./tax-law";
 import { SPECIALIST_DOCTORS } from "./specialist-doctors";
 import { SPORTS_CLUBS } from "./sports-clubs";
 import { STARTUP_VENUES } from "./startup-ecosystem";
@@ -82,6 +83,7 @@ const DATA: Record<string, ReadonlyArray<Entry>> = {
 	"sports-clubs": SPORTS_CLUBS,
 	"startup-ecosystem": STARTUP_VENUES,
 	"summer-camps": SUMMER_CAMPS,
+	"tax-law": TAX_LAW_FIRMS,
 	"veterinary-services": VET_CLINICS,
 	volunteering: VOLUNTEER_ORGS,
 	wineries: WINERIES,

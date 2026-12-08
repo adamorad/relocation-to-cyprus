@@ -8,15 +8,17 @@ const LINK =
 export function ListingContact({
 	address,
 	phone,
+	whatsapp,
 	email,
 	website,
 }: {
 	address?: string;
 	phone?: string;
+	whatsapp?: string;
 	email?: string;
 	website?: string;
 }) {
-	if (!address && !phone && !email && !website) return null;
+	if (!address && !phone && !whatsapp && !email && !website) return null;
 	return (
 		<>
 			{address ? (
@@ -29,6 +31,18 @@ export function ListingContact({
 				<p>
 					<a href={`tel:${phone.replace(/[^+\d]/g, "")}`} className={LINK}>
 						{phone}
+					</a>
+				</p>
+			) : null}
+			{whatsapp ? (
+				<p>
+					<a
+						href={`https://wa.me/${whatsapp.replace(/\D/g, "")}`}
+						target="_blank"
+						rel="noopener noreferrer"
+						className={LINK}
+					>
+						WhatsApp
 					</a>
 				</p>
 			) : null}

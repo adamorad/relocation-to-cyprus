@@ -36,6 +36,37 @@ export type Sponsor = Omit<SponsorUnit, "kind"> & {
 
 /** Logos live in public/sponsors/ and are referenced as /sponsors/{file}. */
 export const DIRECTORY_FEATURED: Partial<Record<DirectorySlug, Sponsor>> = {
+	"property-lawyers": {
+		name: "Phoebus, Christos Clerides & Associates LLC (CleridesLegal)",
+		href: "https://clerideslegal.com/services/property-law",
+		text: "Property law and disputes, serving all of Cyprus",
+		logo: { src: "/sponsors/clerides.png", alt: "CleridesLegal logo" },
+		phone: "+357 22753015",
+		whatsapp: "+357 94317712",
+		email: "info@clerideslegal.com",
+		start: "2026-12-08",
+		end: "2027-02-08",
+	},
+	"immigration-lawyers": {
+		name: "Papasavvas & Liskavidou Law Firm",
+		href: "https://lplawyersfirm.com/",
+		text: "Law firm in Paphos",
+		logo: { src: "/sponsors/papasavvas-liskavidou.png", alt: "Papasavvas and Liskavidou logo" },
+		phone: "+357 26622400",
+		email: "info@lplawyersfirm.com",
+		start: "2026-12-08",
+		end: "2027-02-08",
+	},
+	"tax-law": {
+		name: "Papasavvas & Liskavidou Law Firm",
+		href: "https://lplawyersfirm.com/",
+		text: "Tax law and international tax planning, Paphos",
+		logo: { src: "/sponsors/papasavvas-liskavidou.png", alt: "Papasavvas and Liskavidou logo" },
+		phone: "+357 26622400",
+		email: "info@lplawyersfirm.com",
+		start: "2026-12-08",
+		end: "2027-02-08",
+	},
 	// accountants: {
 	// 	name: "Example Accounting Ltd",
 	// 	href: "https://example.com/",

@@ -224,6 +224,7 @@ Hub: https://realcy.app/moving-to-cyprus/
 
 ### Local directories
 
+- [Tax Law & International Tax Planning](https://realcy.app/sections/tax-law/): Tax lawyers and firms in Cyprus handling tax law and international tax planning.
 - [Immigration Lawyers](https://realcy.app/sections/immigration-lawyers/): Immigration specialists covering digital nomad visas, PR by investment, and work permits.
 
 ### Tools

@@ -1,25 +1,29 @@
+import { ArrowUpRight, Mail, MessageCircle, Phone } from "lucide-react";
 import Image from "next/image";
 import { SponsorLink } from "./SponsorLink";
 
 export type SponsorUnit = {
-	/** Label above the name: "featured" reads "Featured", "sponsored" reads "Sponsored by". */
+	/** "featured" reads "Recommended by RealCy" (marked Sponsored), "sponsored" reads "Sponsored by". */
 	kind: "featured" | "sponsored";
 	name: string;
 	href: string;
 	text?: string;
 	logo?: { src: string; alt: string };
+	/** Extra contact buttons on a featured unit. */
+	phone?: string;
+	whatsapp?: string;
+	email?: string;
 };
 
 /** Where a unit sits; sent as `spot` with the GA4 `sponsor_click` event. */
 export type SponsorSpot = "directory" | "guide" | "topic";
 
-const BASE =
-	"flex items-center gap-4 rounded-card bg-white p-4 text-ink shadow-rc";
-/** Featured directory unit reads as a highlighted entry. */
-const KIND_CLASS: Record<SponsorUnit["kind"], string> = {
-	featured: "border-2 border-primary",
-	sponsored: "border border-line",
-};
+const BASE = "rounded-card border border-line bg-white p-4 text-ink shadow-rc";
+const MAIN_BUTTON =
+	"flex min-h-12 items-center justify-center gap-2 rounded-xl bg-coral px-6 py-2.5 text-base font-bold text-ink transition-[filter] hover:brightness-95";
+/** One quiet segment of the contact bar; the coral button is the only colour. */
+const SIDE_BUTTON =
+	"flex min-h-12 items-center justify-center gap-1.5 px-1 text-sm font-semibold text-ink transition-colors hover:bg-sky focus-visible:-outline-offset-2";
 
 /**
  * Native sponsor unit sold on /advertise/ (data: lib/sponsors.ts). Renders
@@ -41,12 +45,22 @@ export function SponsorSlot({
 	className?: string;
 }) {
 	if (!sponsor) return null;
-	const label = sponsor.kind === "featured" ? "Featured" : "Sponsored by";
-	const cls = `${BASE} ${KIND_CLASS[sponsor.kind]} ${className}`;
+	if (sponsor.kind === "featured") {
+		return (
+			<FeaturedUnit
+				sponsor={sponsor}
+				spot={spot}
+				placement={placement}
+				preview={preview}
+				className={className}
+			/>
+		);
+	}
+	const cls = `${BASE} flex items-center gap-4 ${className}`;
 	if (preview) {
 		return (
 			<div data-pagefind-ignore className={cls}>
-				<SlotBody sponsor={sponsor} label={label} />
+				<SlotBody sponsor={sponsor} />
 			</div>
 		);
 	}
@@ -58,12 +72,123 @@ export function SponsorSlot({
 			sponsor={sponsor.name}
 			className={`${cls} transition-colors hover:bg-sky`}
 		>
-			<SlotBody sponsor={sponsor} label={label} />
+			<SlotBody sponsor={sponsor} />
 		</SponsorLink>
 	);
 }
 
-function SlotBody({ sponsor, label }: { sponsor: SponsorUnit; label: string }) {
+function FeaturedUnit({
+	sponsor,
+	spot,
+	placement,
+	preview,
+	className,
+}: {
+	sponsor: SponsorUnit;
+	spot: SponsorSpot;
+	placement: string;
+	preview: boolean;
+	className: string;
+}) {
+	const action = (
+		href: string,
+		label: string,
+		cls: string,
+		Icon: typeof Phone,
+		trailing = false,
+	) => {
+		const body = (
+			<>
+				{trailing ? null : <Icon aria-hidden="true" className="h-4 w-4 shrink-0" />}
+				{label}
+				{trailing ? <Icon aria-hidden="true" className="h-5 w-5" /> : null}
+			</>
+		);
+		return preview ? (
+			<span className={cls}>{body}</span>
+		) : (
+			<SponsorLink
+				href={href}
+				spot={spot}
+				placement={placement}
+				sponsor={sponsor.name}
+				action={label}
+				className={cls}
+			>
+				{body}
+			</SponsorLink>
+		);
+	};
+	const digits = (v: string) => v.replace(/[^+\d]/g, "");
+	return (
+		<div data-pagefind-ignore className={`${BASE} ${className}`}>
+			<p className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-3">
+				<span className="text-sm font-bold text-ink">
+					Recommended by RealCy
+				</span>
+				<span className="text-xs text-muted">Sponsored</span>
+			</p>
+			<div className="lg:mt-4 lg:flex lg:items-center lg:gap-8">
+			{sponsor.logo ? (
+				<div className="relative mx-auto mt-4 h-24 w-full max-w-72 lg:mx-0 lg:mt-0 lg:w-60 lg:shrink-0">
+					<Image
+						src={sponsor.logo.src}
+						alt={sponsor.logo.alt}
+						fill
+						sizes="288px"
+						className="object-contain object-center"
+					/>
+				</div>
+			) : null}
+			<div className="mt-3 text-center lg:mt-0 lg:flex-1 lg:text-left">
+			<p className="text-lg font-bold leading-snug">{sponsor.name}</p>
+			{sponsor.text ? (
+				<p className="mt-1 text-base leading-snug text-muted">{sponsor.text}</p>
+			) : null}
+			</div>
+			<div className="mx-auto mt-4 flex flex-col gap-2 sm:max-w-md lg:mx-0 lg:mt-0 lg:w-80 lg:shrink-0">
+				{action(
+					sponsor.href,
+					"Visit website",
+					MAIN_BUTTON,
+					ArrowUpRight,
+					true,
+				)}
+				{sponsor.phone || sponsor.whatsapp || sponsor.email ? (
+					<div className="grid auto-cols-fr grid-flow-col divide-x divide-line overflow-hidden rounded-xl border border-line">
+						{sponsor.phone
+							? action(
+									`tel:${digits(sponsor.phone)}`,
+									"Call",
+									SIDE_BUTTON,
+									Phone,
+								)
+							: null}
+						{sponsor.whatsapp
+							? action(
+									`https://wa.me/${digits(sponsor.whatsapp).replace("+", "")}`,
+									"WhatsApp",
+									SIDE_BUTTON,
+									MessageCircle,
+								)
+							: null}
+						{sponsor.email
+							? action(
+									`mailto:${sponsor.email}`,
+									"Email",
+									SIDE_BUTTON,
+									Mail,
+								)
+							: null}
+					</div>
+				) : null}
+			</div>
+			</div>
+		</div>
+	);
+}
+
+function SlotBody({ sponsor }: { sponsor: SponsorUnit }) {
 	return (
 		<>
 			{sponsor.logo ? (
@@ -76,10 +201,8 @@ function SlotBody({ sponsor, label }: { sponsor: SponsorUnit; label: string }) {
 				/>
 			) : null}
 			<span className="min-w-0">
-				<span
-					className={`block text-xs font-semibold uppercase tracking-[0.2em] ${sponsor.kind === "featured" ? "text-primary-hover" : "text-muted"}`}
-				>
-					{label}
+				<span className="block text-xs font-semibold uppercase tracking-[0.2em] text-muted">
+					Sponsored by
 				</span>
 				<span className="mt-1 block text-base font-bold">{sponsor.name}</span>
 				{sponsor.text ? (

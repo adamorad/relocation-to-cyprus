@@ -95,7 +95,7 @@ export default function PropertyLawyersClient() {
 							<Card
 								variant="text"
 								eyebrow={<Badge>{lawyer.city}</Badge>}
-								title={lawyer.name}
+								title={lawyer.displayName ?? lawyer.name}
 								meta={lawyer.firm}
 								text={lawyer.why}
 								footer={
@@ -116,6 +116,7 @@ export default function PropertyLawyersClient() {
 										<ListingContact
 											address={lawyer.address}
 											phone={lawyer.phone}
+											whatsapp={lawyer.whatsapp}
 											email={lawyer.email}
 											website={lawyer.website}
 										/>
