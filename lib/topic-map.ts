@@ -728,10 +728,17 @@ export function moreOnTopic(
 	const topic = topicOf(type, slug);
 	const self = allTopicItems().find((i) => i.type === type && i.slug === slug);
 	const skip = new Set(exclude.map((h) => (h.endsWith("/") ? h : `${h}/`)));
-	const pool = allTopicItems().filter(
+	const inTopic = allTopicItems().filter(
+		(i) => i.listed && i.topic === topic.slug,
+	);
+	// Rotate the topic list to start just after this item, so each item links
+	// to its neighbours and, across the topic, every item is linked from others
+	// (a fixed order would always pick the same first six and orphan the rest).
+	const at = inTopic.findIndex((i) => i.type === type && i.slug === slug);
+	const rotated =
+		at >= 0 ? [...inTopic.slice(at + 1), ...inTopic.slice(0, at)] : inTopic;
+	const pool = rotated.filter(
 		(i) =>
-			i.listed &&
-			i.topic === topic.slug &&
 			!(i.type === type && i.slug === slug) &&
 			!skip.has(i.href),
 	);

@@ -13,6 +13,7 @@ import {
 	statSync,
 	writeFileSync,
 } from "node:fs";
+import { spawnSync } from "node:child_process";
 import { dirname, join, posix, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { checkRedirects, reportRedirects } from "./check-redirects.mjs";
@@ -203,4 +204,12 @@ writeFileSync(
 );
 const redirectResult = checkRedirects({ root: ROOT, out: OUT });
 const redirectFail = reportRedirects(redirectResult);
-process.exit(rows.length || brokenAnchors.size || redirectFail ? 1 : 0);
+// Incoming-link gate: every guide needs 3+ distinct linking pages.
+const incoming = spawnSync(
+	process.execPath,
+	[join(ROOT, "scripts", "qa", "check-incoming-links.mjs")],
+	{ stdio: "inherit" },
+);
+process.exit(
+	rows.length || brokenAnchors.size || redirectFail || incoming.status ? 1 : 0,
+);
