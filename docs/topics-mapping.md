@@ -15,13 +15,13 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | Health | `/health/` | 8 | 3 | 1 | 12 | 13 |
 | Getting around | `/getting-around/` | 8 | 1 | 2 | 11 | 11 |
 | Home & bills | `/home-and-bills/` | 8 | 3 | 3 | 14 | 18 |
-| Money & paperwork | `/money-and-paperwork/` | 16 | 4 | 10 | 30 | 42 |
+| Money & paperwork | `/money-and-paperwork/` | 16 | 5 | 10 | 31 | 43 |
 | Food & shopping | `/food-and-shopping/` | 5 | 5 | 0 | 10 | 11 |
 | Family & schools | `/family-and-schools/` | 7 | 3 | 1 | 11 | 13 |
 | Community & leisure | `/community-and-leisure/` | 5 | 14 | 2 | 21 | 26 |
 | Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 45 |
 | Property | `/property/` | 9 | 2 | 5 | 16 | 16 |
-| **All** | | 82 | 36 | 31 | 149 | |
+| **All** | | 82 | 37 | 31 | 150 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -127,6 +127,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Corporate Services](/sections/corporate-services/) | Money & paperwork |  |  | Company service providers sit next to accountants; no Work topic. |
 | [Coworking Spaces](/sections/coworking/) | Money & paperwork | Community & leisure |  | Work sits in Money & paperwork (no Work topic); also a place to meet people. |
 | [Startup Ecosystem](/sections/startup-ecosystem/) | Money & paperwork | Moving to Cyprus |  | Business support for founders; no Work topic. |
+| [Tax Law](/sections/tax-law/) | Money & paperwork |  |  | Tax lawyers and international tax planning. |
 | [Farmers Markets](/sections/farmers-markets/) | Food & shopping |  |  |  |
 | [Where to Eat](/sections/food/) | Food & shopping |  | limassol, paphos, larnaca, ayia-napa, nicosia | Restored from the archived homepage Food panel. |
 | [Halal & Kosher Food](/sections/halal-kosher/) | Food & shopping |  |  |  |
