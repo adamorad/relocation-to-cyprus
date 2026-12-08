@@ -127,7 +127,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Corporate Services](/sections/corporate-services/) | Money & paperwork |  |  | Company service providers sit next to accountants; no Work topic. |
 | [Coworking Spaces](/sections/coworking/) | Money & paperwork | Community & leisure |  | Work sits in Money & paperwork (no Work topic); also a place to meet people. |
 | [Startup Ecosystem](/sections/startup-ecosystem/) | Money & paperwork | Moving to Cyprus |  | Business support for founders; no Work topic. |
-| [Tax Law](/sections/tax-law/) | Money & paperwork |  |  | Tax lawyers and international tax planning. |
+| [Tax Law & International Tax Planning](/sections/tax-law/) | Money & paperwork |  |  | Tax lawyers and international tax planning. |
 | [Farmers Markets](/sections/farmers-markets/) | Food & shopping |  |  |  |
 | [Where to Eat](/sections/food/) | Food & shopping |  | limassol, paphos, larnaca, ayia-napa, nicosia | Restored from the archived homepage Food panel. |
 | [Halal & Kosher Food](/sections/halal-kosher/) | Food & shopping |  |  |  |

@@ -43,6 +43,7 @@ export const SECTION_GUIDES: Record<string, ReadonlyArray<string>> = {
 	"sports-clubs": [],
 	"startup-ecosystem": ["startup-visa-ict"],
 	"summer-camps": [],
+	"tax-law": [],
 	"veterinary-services": ["moving-to-cyprus-with-pets"],
 	volunteering: [],
 	wineries: [],

@@ -10,7 +10,7 @@ import { TAX_LAW_FIRMS } from "@/lib/tax-law";
 import { topicCrumb } from "@/lib/topic-map";
 
 const SITE_URL = "https://realcy.app";
-const title = "Tax Law in Cyprus";
+const title = "Tax Law & International Tax Planning in Cyprus";
 const description =
 	"Tax lawyers and firms in Cyprus handling tax law and international tax planning, with contact details confirmed by each firm.";
 
@@ -36,7 +36,7 @@ export default function TaxLawPage() {
 				breadcrumbs: [
 					{ label: "Home", href: "/" },
 					topicCrumb("directory", "tax-law"),
-					{ label: "Tax Law" },
+					{ label: "Tax Law & International Tax Planning" },
 				],
 				eyebrow: "Professional Services",
 				title,

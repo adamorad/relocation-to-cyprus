@@ -36,6 +36,24 @@ export type Sponsor = Omit<SponsorUnit, "kind"> & {
 
 /** Logos live in public/sponsors/ and are referenced as /sponsors/{file}. */
 export const DIRECTORY_FEATURED: Partial<Record<DirectorySlug, Sponsor>> = {
+	"property-lawyers": {
+		name: "Phoebus, Christos Clerides & Associates LLC (CleridesLegal)",
+		href: "https://clerideslegal.com/services/property-law",
+		start: "2026-12-08",
+		end: "2027-02-08",
+	},
+	"immigration-lawyers": {
+		name: "Papasavvas & Liskavidou Law Firm",
+		href: "https://lplawyersfirm.com/",
+		start: "2026-12-08",
+		end: "2027-02-08",
+	},
+	"tax-law": {
+		name: "Papasavvas & Liskavidou Law Firm",
+		href: "https://lplawyersfirm.com/",
+		start: "2026-12-08",
+		end: "2027-02-08",
+	},
 	// accountants: {
 	// 	name: "Example Accounting Ltd",
 	// 	href: "https://example.com/",

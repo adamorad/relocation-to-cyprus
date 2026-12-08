@@ -14,6 +14,9 @@ export { ALL_CITIES } from "@/lib/food";
 
 export type PropertyLawyer = {
   name: string;
+  /** Card title when it differs from name; the anchor stays on name. */
+  displayName?: string;
+  whatsapp?: string;
   firm?: string;
   city: City;
   specializations: string[];
@@ -163,8 +166,11 @@ export const PROPERTY_LAWYERS: ReadonlyArray<PropertyLawyer> = [
     name: "Phoebus, Christos Clerides & Associates LLC",
     city: "Nicosia",
     address: "Agias Elenis 2, Stasinos Court, 3rd Floor, 1060 Nicosia, Cyprus",
-    phone: "+357 22 753015",
-    website: "https://www.clerideslegal.com/",
+    displayName: "Phoebus, Christos Clerides & Associates LLC (CleridesLegal)",
+    why: "Buying, selling or dealing with a property dispute in Cyprus? At Phoebus, Christos Clerides & Associates LLC (CleridesLegal), we help you understand what you’re signing, spot issues before you commit and resolve problems when they arise. With 75 years in legal practice, we serve clients nationwide, from checking title deeds and negotiating contracts to handling ownership and tenancy disputes.",
+    phone: "+357 22753015",
+    whatsapp: "+357 94317712",
+    website: "https://clerideslegal.com/services/property-law",
     email: "info@clerideslegal.com",
     specializations: [],
   },

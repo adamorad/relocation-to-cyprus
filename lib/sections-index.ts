@@ -46,7 +46,7 @@ export const SECTIONS_INDEX: ReadonlyArray<SectionEntry> = [
 			"Immigration specialists covering digital nomad visas, PR by investment, and work permits.",
 	},
 	{
-		name: "Tax Law",
+		name: "Tax Law & International Tax Planning",
 		slug: "tax-law",
 		category: "Legal & Professional",
 		description:
