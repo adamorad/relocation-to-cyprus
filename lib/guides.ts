@@ -1929,9 +1929,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		lastChecked: "2026-10-02",
 		sources: FERRY_SOURCES,
 		category: "transport",
-		title: "Cyprus Ferries 2026: Piraeus Route, Egypt and Israel Status",
+		title: "Cyprus Ferries 2026: Greece Only, No Egypt or Israel Ferry",
 		description:
-			"Summer-only Limassol to Piraeus ferry: the 2026 season has ended. See routes, how booking works, Egypt, Lebanon and 2027 status.",
+			"We found no published 2026 ferry from Cyprus to Egypt or Israel. The only route is Limassol to Piraeus, summer only. Fares, cars and 2027 status.",
 		sections: [
 			{
 				heading: "The state of Cyprus ferry services",
@@ -2143,9 +2143,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		datePublished: "2026-05-29",
 		dateModified: "2026-07-05",
 		category: "lifestyle",
-		title: "Food Delivery in Cyprus: Wolt, Bolt Food and Foody Apps",
+		title: "Food Delivery in Cyprus 2026: Wolt, Bolt Food, Foody",
 		description:
-			"Which food delivery app to use in Cyprus: Bolt Food, Wolt or Foody. Coverage in Limassol, Paphos and Larnaca, fees, subscriptions and late-night orders.",
+			"Which food delivery apps work in Cyprus: Wolt, Bolt Food and Foody compared by city, delivery fees, late-night options and groceries.",
 		sections: [
 			{
 				heading: "The three main apps and how they divide the market",
