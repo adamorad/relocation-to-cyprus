@@ -32,8 +32,17 @@ export default function RegionsIndexPage() {
 					"Each city has a distinct character, from Limassol's high-rise coastal energy to Paphos's laid-back appeal. Browse by city to explore property, schools, healthcare and lifestyle.",
 			}}
 		>
+			{REGIONS[0].image ? (
+				<link
+					rel="preload"
+					as="image"
+					type="image/avif"
+					href={REGIONS[0].image.srcSmall.replace(".webp", ".avif")}
+					fetchPriority="high"
+				/>
+			) : null}
 			<CardGrid cols={2}>
-				{REGIONS.map((region) => (
+				{REGIONS.map((region, i) => (
 					<CardGridItem key={region.slug}>
 						<Card
 							variant="photo"
@@ -41,7 +50,12 @@ export default function RegionsIndexPage() {
 							icon="pin"
 							image={
 								region.image
-									? { src: region.image.srcSmall, alt: "" }
+									? {
+											src: region.image.srcSmall,
+											avif: region.image.srcSmall.replace(".webp", ".avif"),
+											alt: "",
+											priority: i === 0,
+										}
 									: undefined
 							}
 							href={`/regions/${region.slug}/`}

@@ -166,7 +166,7 @@ footer :focus-visible,
 .rc-card-art {
   overflow: hidden;
 }
-.rc-card-art > img {
+.rc-card-art img {
   transition: transform 180ms ease-out;
 }
 .rc-card-title {
@@ -192,14 +192,14 @@ footer :focus-visible,
   .rc-card:focus-visible {
     transform: translateY(-4px);
   }
-  .rc-card:hover .rc-card-art > img,
-  .rc-card:focus-visible .rc-card-art > img {
+  .rc-card:hover .rc-card-art img,
+  .rc-card:focus-visible .rc-card-art img {
     transform: scale(1.04);
   }
 }
 @media (prefers-reduced-motion: reduce) {
   .rc-card,
-  .rc-card-art > img,
+  .rc-card-art img,
   .rc-card-title,
   .rc-pill {
     transition: none !important;

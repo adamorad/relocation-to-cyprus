@@ -21,7 +21,8 @@ export type CardProps = {
 	 */
 	logo?: CardLogo;
 	/** Top image for `photo`; alt is required ("" when decorative). */
-	image?: { src: string; alt: string };
+	/** Photo variant: `avif` is a smaller copy, `priority` marks the first screen. */
+	image?: { src: string; alt: string; avif?: string; priority?: boolean };
 	/** Extra line under the text (city, price, count). */
 	meta?: ReactNode;
 	/** Actions or contact links. Only rendered when the card has no href. */
@@ -154,14 +155,18 @@ export function Card({
 				<>
 					<div className="rc-card-art relative aspect-video w-full shrink-0 bg-sky-strong">
 						{image ? (
-							<Image
-								src={image.src}
-								alt={image.alt}
-								fill
-								loading="lazy"
-								sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw"
-								className="object-cover"
-							/>
+							<picture>
+								{image.avif ? <source type="image/avif" srcSet={image.avif} /> : null}
+								<Image
+									src={image.src}
+									alt={image.alt}
+									fill
+									loading={image.priority ? "eager" : "lazy"}
+									fetchPriority={image.priority ? "high" : undefined}
+									sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw"
+									className="object-cover"
+								/>
+							</picture>
 						) : icon ? (
 							<span className="absolute inset-0 flex items-center justify-center text-primary">
 								<Icon name={icon} size={40} />

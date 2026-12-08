@@ -1,6 +1,11 @@
-import Image from "next/image";
 import { Icon } from "@/components/icons/Icon";
 import { HOME_HERO } from "@/lib/home-content";
+
+const HERO_SIZES = "(min-width: 1100px) 64vw, 100vw";
+const heroSet = (ext: "avif" | "webp") =>
+	[780, 1200, 1774]
+		.map((w) => `/images/home/hero-neighborhood-${w}.${ext} ${w}w`)
+		.join(", ");
 
 export function HomeHero() {
 	return (
@@ -57,15 +62,28 @@ export function HomeHero() {
 			</div>
 			{/* Decorative artwork: below the copy on mobile, right side on desktop */}
 			<div className="relative h-[200px] w-full desk:absolute desk:inset-y-0 desk:right-0 desk:z-0 desk:h-auto desk:w-[64%]">
-				<Image
-					src="/images/home/hero-neighborhood.webp"
-					alt=""
-					width={1774}
-					height={887}
-					priority
-					sizes="(min-width: 1100px) 64vw, 100vw"
-					className="h-full w-full object-cover object-[100%_50%]"
+				<link
+					rel="preload"
+					as="image"
+					type="image/avif"
+					imageSrcSet={heroSet("avif")}
+					imageSizes={HERO_SIZES}
+					fetchPriority="high"
 				/>
+				<picture>
+					<source type="image/avif" srcSet={heroSet("avif")} sizes={HERO_SIZES} />
+					{/* biome-ignore lint/performance/noImgElement: static export, pre-sized files */}
+					<img
+						src="/images/home/hero-neighborhood-1200.webp"
+						srcSet={heroSet("webp")}
+						sizes={HERO_SIZES}
+						alt=""
+						width={1774}
+						height={887}
+						fetchPriority="high"
+						className="h-full w-full object-cover object-[100%_50%]"
+					/>
+				</picture>
 				<div
 					aria-hidden="true"
 					className="pointer-events-none absolute inset-y-0 left-0 hidden w-2/5 bg-gradient-to-r from-sky to-transparent desk:block"
