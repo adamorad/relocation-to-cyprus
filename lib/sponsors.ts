@@ -39,18 +39,21 @@ export const DIRECTORY_FEATURED: Partial<Record<DirectorySlug, Sponsor>> = {
 	"property-lawyers": {
 		name: "Phoebus, Christos Clerides & Associates LLC (CleridesLegal)",
 		href: "https://clerideslegal.com/services/property-law",
+		text: "Property law and disputes, serving all of Cyprus",
 		start: "2026-12-08",
 		end: "2027-02-08",
 	},
 	"immigration-lawyers": {
 		name: "Papasavvas & Liskavidou Law Firm",
 		href: "https://lplawyersfirm.com/",
+		text: "Law firm in Paphos",
 		start: "2026-12-08",
 		end: "2027-02-08",
 	},
 	"tax-law": {
 		name: "Papasavvas & Liskavidou Law Firm",
 		href: "https://lplawyersfirm.com/",
+		text: "Tax law and international tax planning, Paphos",
 		start: "2026-12-08",
 		end: "2027-02-08",
 	},

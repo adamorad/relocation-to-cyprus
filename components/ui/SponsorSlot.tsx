@@ -17,7 +17,7 @@ const BASE =
 	"flex items-center gap-4 rounded-card bg-white p-4 text-ink shadow-rc";
 /** Featured directory unit reads as a highlighted entry. */
 const KIND_CLASS: Record<SponsorUnit["kind"], string> = {
-	featured: "border-2 border-primary",
+	featured: "border border-line",
 	sponsored: "border border-line",
 };
 
@@ -63,7 +63,58 @@ export function SponsorSlot({
 	);
 }
 
+/** First letters of the first two words, used when there is no logo. */
+const initials = (name: string) =>
+	name
+		.split(/[^\p{L}]+/u)
+		.filter(Boolean)
+		.slice(0, 2)
+		.map((w) => w[0].toUpperCase())
+		.join("");
+
+function FeaturedBody({ sponsor }: { sponsor: SponsorUnit }) {
+	return (
+		<span className="block w-full">
+			<span className="flex items-start gap-4">
+				{sponsor.logo ? (
+					<Image
+						src={sponsor.logo.src}
+						alt={sponsor.logo.alt}
+						width={56}
+						height={56}
+						className="h-14 w-14 shrink-0 rounded-field object-contain"
+					/>
+				) : (
+					<span
+						aria-hidden="true"
+						className="flex h-14 w-14 shrink-0 items-center justify-center rounded-field bg-sky text-lg font-bold text-primary-hover"
+					>
+						{initials(sponsor.name)}
+					</span>
+				)}
+				<span className="min-w-0">
+					<span className="block text-sm font-semibold text-muted">
+						Featured
+					</span>
+					<span className="block text-lg font-bold leading-snug">
+						{sponsor.name}
+					</span>
+					{sponsor.text ? (
+						<span className="mt-1 block text-base leading-snug text-muted">
+							{sponsor.text}
+						</span>
+					) : null}
+				</span>
+			</span>
+			<span className="mt-4 flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-white sm:ml-[4.5rem] sm:inline-flex">
+				Visit website
+			</span>
+		</span>
+	);
+}
+
 function SlotBody({ sponsor, label }: { sponsor: SponsorUnit; label: string }) {
+	if (sponsor.kind === "featured") return <FeaturedBody sponsor={sponsor} />;
 	return (
 		<>
 			{sponsor.logo ? (
@@ -76,9 +127,7 @@ function SlotBody({ sponsor, label }: { sponsor: SponsorUnit; label: string }) {
 				/>
 			) : null}
 			<span className="min-w-0">
-				<span
-					className={`block text-xs font-semibold uppercase tracking-[0.2em] ${sponsor.kind === "featured" ? "text-primary-hover" : "text-muted"}`}
-				>
+				<span className="block text-xs font-semibold uppercase tracking-[0.2em] text-muted">
 					{label}
 				</span>
 				<span className="mt-1 block text-base font-bold">{sponsor.name}</span>
