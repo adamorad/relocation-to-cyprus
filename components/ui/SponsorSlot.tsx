@@ -8,7 +8,8 @@ export type SponsorUnit = {
 	name: string;
 	href: string;
 	text?: string;
-	logo?: { src: string; alt: string };
+	/** `stacked` gives a near-square logo a taller box on a featured unit. */
+	logo?: { src: string; alt: string; stacked?: boolean };
 	/** Extra contact buttons on a featured unit. */
 	phone?: string;
 	whatsapp?: string;
@@ -130,7 +131,7 @@ function FeaturedUnit({
 			</p>
 			<div className="lg:mt-4 lg:flex lg:items-center lg:gap-8">
 			{sponsor.logo ? (
-				<div className="relative mx-auto mt-4 h-24 w-full max-w-72 lg:mx-0 lg:mt-0 lg:w-60 lg:shrink-0">
+				<div className={`relative mx-auto mt-4 ${sponsor.logo.stacked ? "h-40" : "h-24"} w-full max-w-72 lg:mx-0 lg:mt-0 lg:w-60 lg:shrink-0`}>
 					<Image
 						src={sponsor.logo.src}
 						alt={sponsor.logo.alt}
