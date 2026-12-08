@@ -94,6 +94,7 @@ export function TopicIndexClient({
 			/>
 			<ChipGroup
 				label="Filter by topic"
+				scrollOnPhone
 				options={options}
 				value={active}
 				onChange={onChange}

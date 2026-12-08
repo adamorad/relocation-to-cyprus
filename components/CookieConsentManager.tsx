@@ -70,15 +70,16 @@ fbq('init','${pixelId}');fbq('track','PageView');`}
         </Script>
       )}
       {visible && (
-        <div data-pagefind-ignore className="fixed bottom-0 left-0 right-0 z-50 bg-ink border-t border-white/15 px-4 py-3 md:py-4">
-          <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center gap-3">
-            <p className="flex-1 text-xs text-white/85 leading-relaxed">
-              We use cookies for analytics (Google Analytics) and to measure ad performance (Meta Pixel).{" "}
+        <div data-pagefind-ignore className="fixed bottom-0 left-0 right-0 z-50 bg-ink border-t border-white/15 px-3 sm:px-4 py-1 sm:py-3 md:py-4">
+          <div className="max-w-6xl mx-auto flex flex-row items-center gap-2 sm:gap-3 h-11 sm:h-auto">
+            <p className="flex-1 min-w-0 text-[11px] sm:text-xs text-white/85 leading-tight sm:leading-relaxed line-clamp-2 sm:line-clamp-none">
+              <span className="sm:hidden">Cookies for analytics and ads. </span>
+              <span className="hidden sm:inline">We use cookies for analytics (Google Analytics) and to measure ad performance (Meta Pixel). </span>
               <Link href="/privacy/" className="underline hover:text-white">
-                Privacy Policy
+                Privacy<span className="hidden sm:inline"> Policy</span>
               </Link>
             </p>
-            <div className="flex gap-2 flex-shrink-0">
+            <div className="flex gap-1.5 sm:gap-2 flex-shrink-0">
               <button
                 type="button"
                 onClick={decline}

@@ -116,6 +116,18 @@ footer :focus-visible,
   to   { transform: translateX(0); opacity: 1; }
 }
 
+/* Filter chips: one scrolling row on phones (see ChipGroup scrollOnPhone). */
+@media (max-width: 639px) {
+  .chip-scroll {
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-right: 28px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+  }
+  .chip-scroll::-webkit-scrollbar { display: none; }
+}
+
 /* Guide article body: the Typography plugin is not installed, so type is set here.
    Scoped to the prose sections (section[id]) so embedded calculators keep their own utilities. */
 @layer components {
