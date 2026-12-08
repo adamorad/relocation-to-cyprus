@@ -1580,9 +1580,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 		],
 		category: "healthcare",
-		title: "Cyprus Pharmacies: Prescriptions, Price List & Home Medicines",
+		title: "Cyprus Medicine Price List, Antibiotics & Solpadeine",
 		description:
-			"Pharmacies in Cyprus: how prescriptions work, the official medicine price list, GeSY €1 generics and foreign prescription rules.",
+			"Official Cyprus medicine price list, plus what to know before you buy antibiotics, Solpadeine, codeine, paracetamol or ibuprofen at a pharmacy.",
 		sections: [
 			{
 				heading: "Can you buy antibiotics, codeine or painkillers over the counter in Cyprus?",
