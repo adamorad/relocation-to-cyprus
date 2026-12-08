@@ -13,6 +13,7 @@ export function SponsorLink({
 	spot,
 	placement,
 	sponsor,
+	action,
 	className,
 	children,
 }: {
@@ -20,18 +21,25 @@ export function SponsorLink({
 	spot: string;
 	placement: string;
 	sponsor: string;
+	/** Which button was pressed, when a unit has several. */
+	action?: string;
 	className: string;
 	children: ReactNode;
 }) {
 	return (
 		<a
 			href={href}
-			target="_blank"
+			target={href.startsWith("http") ? "_blank" : undefined}
 			rel="sponsored noopener noreferrer"
 			data-pagefind-ignore
 			data-sponsor-spot={spot}
 			className={className}
-			onClick={() => trackEvent("sponsor_click", { spot, sponsor, placement })}
+			onClick={() => trackEvent("sponsor_click", {
+					spot,
+					sponsor,
+					placement,
+					...(action ? { action } : {}),
+				})}
 		>
 			{children}
 		</a>

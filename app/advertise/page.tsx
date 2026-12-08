@@ -39,7 +39,7 @@ const SPOTS = [
 		price: "From €80/month",
 		where: `Any of our ${SECTIONS_INDEX.length} local directories, for example accountants, property lawyers or specialist doctors.`,
 		description:
-			"Your business is the first entry in the directory, above the standard listings, with a Featured label, your logo, a longer description and a direct link to your website.",
+			"Your business is the first entry in the directory, above the standard listings, marked Recommended by RealCy and Sponsored, with your logo, a short description and buttons for your website and contact details.",
 		includes: [
 			"First position in your category",
 			"Logo and extended description",
@@ -90,7 +90,7 @@ const STATS = [
 const RULES = [
 	{
 		title: "Always labelled",
-		text: "Every paid spot says Featured or Sponsored, so readers know what they are looking at.",
+		text: "Every paid spot says Sponsored, so readers know what they are looking at.",
 	},
 	{
 		title: "One sponsor per spot",
