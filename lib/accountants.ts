@@ -185,6 +185,15 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     email: "info@cyprustaxaccounting.com",
     specializations: [],
   },
+  {
+    name: "CORPERA ACCOUNTANTS LIMITED",
+    city: "Limassol",
+    address: "196 Ayias Fylaxeos Street, CONSTANTIA COURT, Office 202, 3083 Limassol, Cyprus",
+    phone: "+357 25 000046",
+    website: "https://www.corpera.eu",
+    email: "info@corpera.eu",
+    specializations: [],
+  },
 ];
 
 // ---------------------------------------------------------------------------
