@@ -9,6 +9,7 @@ import { SponsorSlot } from "@/components/ui/SponsorSlot";
 import { directorySponsor } from "@/lib/sponsors";
 import type { DirectorySlug } from "@/lib/topic-map";
 import { DirectoryFeaturedProvider } from "./DirectoryFeatured";
+import { GuidesForSection } from "./SectionGuideLinks";
 import { TemplateMain, type TemplateMainProps } from "./TemplateMain";
 
 export { InfoCards, type InfoItem };
@@ -45,6 +46,7 @@ export function DirectoryTemplate({
 		<TemplateMain {...main}>
 			<PageHeader {...header} width="wide" />
 			<Container width="wide" className="pt-6 md:pt-8">
+				{slug ? <GuidesForSection section={slug} /> : null}
 				<DirectoryFeaturedProvider
 					unit={
 						sponsor ? (

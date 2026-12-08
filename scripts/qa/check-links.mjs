@@ -210,6 +210,18 @@ const incoming = spawnSync(
 	[join(ROOT, "scripts", "qa", "check-incoming-links.mjs")],
 	{ stdio: "inherit" },
 );
+// Section <-> guide link gate (lib/section-guide-map.ts).
+const sectionGuide = spawnSync(
+	process.execPath,
+	[join(ROOT, "scripts", "qa", "check-section-guide-links.mjs")],
+	{ stdio: "inherit" },
+);
 process.exit(
-	rows.length || brokenAnchors.size || redirectFail || incoming.status ? 1 : 0,
+	rows.length ||
+		brokenAnchors.size ||
+		redirectFail ||
+		incoming.status ||
+		sectionGuide.status
+		? 1
+		: 0,
 );

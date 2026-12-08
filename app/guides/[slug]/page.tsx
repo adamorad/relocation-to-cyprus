@@ -11,6 +11,7 @@ import { EmbeddedTool } from "@/components/EmbeddedTool";
 import { MetaPixelEvent } from "@/components/MetaPixelEvent";
 import { ShareBar } from "@/components/ShareBar";
 import { ArticleTemplate } from "@/components/templates/ArticleTemplate";
+import { SectionsForGuide } from "@/components/templates/SectionGuideLinks";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { guideSponsorUnit } from "@/components/templates/sponsor-units";
 import { Container } from "@/components/ui/Container";
@@ -342,6 +343,7 @@ export default async function GuidePage({
 							/>
 						</Section>
 					) : null}
+					<SectionsForGuide guide={g.slug} />
 					{g.lastChecked && g.sources ? (
 						<SourcesNote
 							lastChecked={g.lastChecked}
