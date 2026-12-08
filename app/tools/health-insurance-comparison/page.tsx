@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { ToolTemplate } from "@/components/templates/ToolTemplate";
 import { SourcesNote } from "@/components/ui/SourcesNote";
@@ -9,9 +10,9 @@ import HealthInsuranceComparisonClient from "./client";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
-const title = "Private Health Insurance for Cyprus Residents";
+const title = "Compare Health Insurance Plans: Cyprus Comparison Tool";
 const description =
-	"Compare private health insurance for Cyprus residents from AXA, Bupa, Cigna, and Allianz , premiums, coverage, and GeSY compatibility.";
+	"Compare health insurance plans for Cyprus residents side by side: AXA, Bupa, Cigna, and Allianz premiums, coverage, and GeSY compatibility.";
 
 export const metadata: Metadata = {
 	title,
@@ -56,9 +57,21 @@ export default function HealthInsuranceComparisonClientPage() {
 					{ label: "Health Insurance Comparison" },
 				],
 				eyebrow: getTopicForTool("health-insurance-comparison").name,
-				title: "Private Health Insurance for Cyprus",
-				intro:
-					"Compare 8 insurance providers including GeSY as a baseline. Filter by your needs, then get a personal quote from your shortlist.",
+				title: "Health Insurance Comparison Tool",
+				intro: (
+					<>
+						Compare 8 insurance providers including GeSY as a baseline. Filter
+						by your needs, then get a personal quote from your shortlist. For
+						how cover works, read our{" "}
+						<Link
+							href="/guides/private-health-insurance-cyprus/"
+							className="underline"
+						>
+							guide to private health insurance in Cyprus
+						</Link>
+						.
+					</>
+				),
 			}}
 			nextSteps={[
 				{

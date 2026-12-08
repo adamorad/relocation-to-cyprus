@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { SourcesNote } from "@/components/ui/SourcesNote";
@@ -9,9 +10,9 @@ import PropertyLawyersClient from "./client";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
-const title = "Property Lawyers in Cyprus: Vetted Directory";
+const title = "Property Lawyer Directory: Browse Firms by City";
 const description =
-	"Property lawyers in Cyprus for relocators: vetted conveyancing solicitors across Limassol, Paphos & Larnaca. Foreign buyer specialists.";
+	"Browse a directory of conveyancing solicitors across Limassol, Paphos & Larnaca, with firms experienced in foreign buyer purchases.";
 
 export const metadata: Metadata = {
 	title,
@@ -48,9 +49,18 @@ export default function PropertyLawyersPage() {
 					{ label: "Property Lawyers" },
 				],
 				eyebrow: "Professional Services",
-				title: "Property Lawyers in Cyprus: Vetted Directory",
-				intro:
-					"Conveyancing solicitors experienced with foreign buyers, title deed transfers, and new-build contracts across all Cyprus cities.",
+				title: "Directory of Property Lawyers by City",
+				intro: (
+					<>
+						Conveyancing solicitors experienced with foreign buyers, title deed
+						transfers, and new-build contracts across all Cyprus cities. New to
+						hiring one? Read our{" "}
+						<Link href="/guides/property-lawyers-cyprus/" className="underline">
+							guide to choosing a property lawyer in Cyprus
+						</Link>
+						.
+					</>
+				),
 			}}
 			info={LAWYER_TIPS.map((t) => ({ heading: t.heading, body: t.body }))}
 			infoTitle="Before you engage a property lawyer"
