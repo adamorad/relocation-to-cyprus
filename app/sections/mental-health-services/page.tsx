@@ -15,7 +15,6 @@ const description =
 export const metadata: Metadata = {
 	title,
 	description,
-	robots: { index: false, follow: true },
 	alternates: { canonical: "/sections/mental-health-services/" },
 	openGraph: {
 		images: [DEFAULT_OG_IMAGE],
