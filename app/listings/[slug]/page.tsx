@@ -79,6 +79,25 @@ export default async function ListingPage({
 		? DEVELOPERS.find((d) => d.name === l.developer?.name)
 		: undefined;
 
+	// Related listings: same developer first, then same location, then same
+	// region. Candidates are taken in list order starting after this listing
+	// (wrapping), so incoming links spread across all listings.
+	const all = allListings();
+	const selfIdx = all.findIndex((x) => x.slug === l.slug);
+	const rotated = [...all.slice(selfIdx + 1), ...all.slice(0, selfIdx)];
+	const tier = (x: (typeof all)[number]) =>
+		l.developer?.name && x.developer?.name === l.developer.name
+			? 0
+			: l.location && x.location === l.location
+				? 1
+				: l.regionCity && x.regionCity === l.regionCity
+					? 2
+					: 3;
+	const relatedListings = rotated
+		.filter((x) => tier(x) < 3)
+		.sort((a, b) => tier(a) - tier(b))
+		.slice(0, 4);
+
 	const livingAreas = offers
 		.map((o) => {
 			const raw =
@@ -306,6 +325,17 @@ export default async function ListingPage({
 						</aside>
 					) : null}
 				</div>
+
+				{relatedListings.length > 0 ? (
+					<RelatedContent
+						heading="More new-builds nearby or from the same developer"
+						guides={relatedListings.map((r) => ({
+							href: `/listings/${r.slug}/`,
+							title: titleCaseName(r.title),
+							desc: r.location ?? r.regionCity ?? undefined,
+						}))}
+					/>
+				) : null}
 
 				<RelatedContent
 					heading="Buying a new-build in Cyprus? Start here"
