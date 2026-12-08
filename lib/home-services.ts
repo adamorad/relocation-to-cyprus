@@ -160,7 +160,7 @@ export const HOME_SERVICES: ReadonlyArray<HomeService> = [
 	// Kivotos: file gave website "www.kivotosshipping.com" (https:// added).
 	{ ...row("Kivotos Moving", "Removals", ["Limassol"], "https://www.kivotosshipping.com", "+357 25256401"), address: "31 Stratigou Macriyianni str., CY-3022, Limassol, Cyprus", email: "info@kivotosmoving.com" },
 	// Added 2026-11-03 (REA-325, owner-approved, business-supplied details). Island-wide businesses use the city in their address.
-	{ ...row("Eletoyia Photovoltaics", "Solar / photovoltaics", ["Nicosia"], "http://www.eletoyia.com", "+357 70088555"), address: "Kappadokias 9, Strovolos, Nicosia, PC 2028", email: "info@eletoyia.com" },
+	{ ...row("Eletoyia Photovoltaics", "Solar / photovoltaics", ["Nicosia", "Limassol", "Larnaca", "Paphos", "Ayia Napa", "Protaras", "Paralimni"], "http://www.eletoyia.com", "+357 70088555"), address: "Kappadokias 9, Strovolos, Nicosia, PC 2028", email: "info@eletoyia.com" },
 	{ ...row("Pansat Security LTD", "Security systems", ["Nicosia"], "https://pansatsecurity.com/", "70 000 199"), address: "86 Digeni Akrita Avenue, 1061 Nicosia, Cyprus", email: "info@pansatsecurity.com" },
 	{ ...row("AMC Security Cyprus", "Security systems", ["Nicosia"], "https://www.amc-security.com/", "70 000 199"), address: "86 Digeni Akrita Avenue, 1061 Nicosia, Cyprus", email: "info@pansatsecurity.com" },
 	{ ...row("altlab.", "Water filtration & treatment", ["Limassol"], "https://altlab.cy", "+357 95 515103"), address: "Limassol, Cyprus", email: "info@altlab.cy" },
