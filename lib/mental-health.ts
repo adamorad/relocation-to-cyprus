@@ -110,11 +110,10 @@ export const MENTAL_HEALTH_PROVIDERS: ReadonlyArray<MentalHealthProvider> = [
   },
   {
     name: "Dr Maria Markou",
-    title:
-      "Clinical Psychologist (Specialising in the evidence-based treatment of OCD, anxiety and related disorders)",
+    title: "Licensed Clinical Psychologist",
     city: "Nicosia",
     type: "psychologist",
-    approaches: [],
+    approaches: ["Evidence-based treatment of OCD, anxiety and related disorders"],
     address: "46 Ilia Papakyriacou, Engomi, 2415 Nicosia, Cyprus",
     phone: "99720580",
     website: "https://www.mariamarkou.com",
