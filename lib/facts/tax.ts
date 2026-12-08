@@ -387,7 +387,7 @@ export const TD1_STATUTORY_DEADLINE = "31 July";
 
 /**
  * Individual return (TD1) for tax year 2025: deadline extended first to 31 October 2026, then to 30 November 2026
- * (ISO date; that date has passed). STATUS: unverified, secondary sources only (Cyprus Mail 2026-10-20 quoting the Tax Commissioner; RSM). Primary not yet found (REA-481). Wording must stay past tense and attributed.
+ * (ISO date; that date has passed). Source: Tax Department news list at https://www.gov.cy/mof-tax/ (28 October 2026 item: Tax Commissioner, no interest or charges until 30/11), seen 2026-12-08. Wording must stay past tense.
  * Checked 2026-11-16 (unchanged).
  */
 export const TD1_DEADLINE_TAX_YEAR_2025 = "2026-11-30";
