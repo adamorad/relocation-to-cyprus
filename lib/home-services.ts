@@ -166,6 +166,7 @@ export const HOME_SERVICES: ReadonlyArray<HomeService> = [
 	{ ...row("altlab.", "Water filtration & treatment", ["Limassol"], "https://altlab.cy", "+357 95 515103"), address: "Limassol, Cyprus", email: "info@altlab.cy" },
 	// Added 2026-11-10 (REA-374, owner-approved). Limassol without a street address, approved by Adam.
 	{ ...row("CN Garden Care", "Gardening / landscaping", ["Limassol"], "https://www.cngardencare.com", "96956898"), address: "Limassol", email: "xristosdimitriou31@gmail.com" },
+	{ ...row("Smart Security Systems", "Security systems", ["Paphos"], "https://www.smartsecuritysystems.eu", "+357 97 801317"), address: "53 Nikolaou I. Nikolaidi Avenue, 8010 Paphos, Cyprus", email: "info@smartsecuritysystems.eu" },
 ];
 
 /** Distinct businesses (the same website can be listed under several trades). */
