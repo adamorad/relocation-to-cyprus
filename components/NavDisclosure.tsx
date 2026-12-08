@@ -71,7 +71,7 @@ export function NavDisclosure({
 				aria-expanded={open}
 				aria-controls={open ? panelId : undefined}
 				onClick={() => setOpen((v) => !v)}
-				className={`inline-flex min-h-11 items-center gap-1 whitespace-nowrap rounded-field px-2.5 text-base font-semibold hover:bg-sky hover:text-ink lg:px-3 ${
+				className={`rc-pill inline-flex min-h-11 items-center gap-1 whitespace-nowrap rounded-full px-2.5 text-base font-semibold hover:text-ink focus-visible:text-ink lg:px-3 ${
 					active || open ? "bg-sky text-ink" : "text-muted"
 				}`}
 			>

@@ -151,6 +151,87 @@ footer :focus-visible,
 .guide-body > section[id] hr { border: 0; border-top: 1px solid var(--rc-border); margin: 2rem 0; }
 }
 
+/* Calm interaction feedback (REA-469). Link cards lift 4px with a soft shadow,
+   card art zooms 1.04 inside its overflow-hidden frame, titles underline.
+   Keyboard focus-visible gets the same visual. Header items get a pill. */
+.rc-card {
+  transition: transform 180ms ease-out, box-shadow 180ms ease-out,
+    border-color 180ms ease-out;
+}
+.rc-card:hover,
+.rc-card:focus-visible {
+  border-color: var(--rc-primary);
+  box-shadow: 0 12px 28px rgb(25 85 112 / 14%);
+}
+.rc-card-art {
+  overflow: hidden;
+}
+.rc-card-art > img {
+  transition: transform 180ms ease-out;
+}
+.rc-card-title {
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: text-decoration-color 180ms ease-out;
+}
+.rc-card:hover .rc-card-title,
+.rc-card:focus-visible .rc-card-title {
+  text-decoration-color: currentColor;
+}
+.rc-pill {
+  transition: background-color 180ms ease-out, color 180ms ease-out;
+}
+.rc-pill:hover,
+.rc-pill:focus-visible {
+  background-color: var(--rc-sky);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .rc-card:hover,
+  .rc-card:focus-visible {
+    transform: translateY(-4px);
+  }
+  .rc-card:hover .rc-card-art > img,
+  .rc-card:focus-visible .rc-card-art > img {
+    transform: scale(1.04);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rc-card,
+  .rc-card-art > img,
+  .rc-card-title,
+  .rc-pill {
+    transition: none !important;
+  }
+}
+
+/* Page crossfade: View Transitions API where supported (cross-document),
+   plain navigation with no animation elsewhere. */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+  animation-timing-function: ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+/* Category vignettes: reserve the box and show a tint until decoded. */
+.rc-vignette {
+  background: radial-gradient(closest-side, var(--rc-sky) 60%, transparent);
+}
+
 /* Primary teal text on the sky or slate-50 tints is 4.3 to 4.5:1; use the darker primary there to pass AA. */
 .bg-sky.text-primary,
 .bg-sky .text-primary,

@@ -5,7 +5,7 @@ export function Brand() {
 	return (
 		<Link
 			href="/"
-			className="flex min-h-11 shrink-0 items-center gap-2.5 rounded-field text-ink"
+			className="rc-pill -mx-2 flex min-h-11 shrink-0 items-center gap-2.5 rounded-full px-2 text-ink"
 		>
 			{/* biome-ignore lint/performance/noImgElement: static export, tiny decorative SVG */}
 			<img

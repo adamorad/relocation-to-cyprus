@@ -79,9 +79,8 @@ export function LogoTile({
 	);
 }
 
-const BASE =
-	"rounded-card border border-line bg-white text-ink shadow-rc transition-colors";
-const LINK = "hover:border-primary";
+const BASE = "rounded-card border border-line bg-white text-ink shadow-rc";
+const LINK = "rc-card";
 
 function IconTile({
 	name,
@@ -121,7 +120,9 @@ export function Card({
 }: CardProps) {
 	const H = headingLevel;
 	const heading = (
-		<H className="text-base font-bold leading-snug text-ink">{title}</H>
+		<H className="rc-card-title text-base font-bold leading-snug text-ink">
+			{title}
+		</H>
 	);
 	const body = text ? (
 		<p className="mt-1 text-base leading-normal text-muted">{text}</p>
@@ -151,7 +152,7 @@ export function Card({
 			layout = "flex flex-col overflow-hidden";
 			inner = (
 				<>
-					<div className="relative aspect-video w-full shrink-0 bg-sky-strong">
+					<div className="rc-card-art relative aspect-video w-full shrink-0 bg-sky-strong">
 						{image ? (
 							<Image
 								src={image.src}
