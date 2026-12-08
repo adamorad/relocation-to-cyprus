@@ -210,4 +210,12 @@ export const IMMIGRATION_LAWYERS: ReadonlyArray<ImmigrationLawyer> = [
     website: "https://lplawyersfirm.com/",
     specializations: [],
   },
+  {
+    name: "IP S&C SMART & COMPLIANT ADVISORS LTD",
+    city: "Limassol",
+    address: "28 Oktovriou 317A, Block B, Kanika Business Centre, Office 101, 3105 Limassol, Cyprus",
+    phone: "+357 25 261708",
+    website: "https://www.sc-advisors.com.cy",
+    specializations: [],
+  },
 ];
