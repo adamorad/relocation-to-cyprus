@@ -41,7 +41,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Importing and Registering a Car in Cyprus](/guides/car-import-registration/) | Getting around | Moving to Cyprus |  |  |
 | [Cycling in Cyprus: Best Routes & Infrastructure](/guides/cycling-guide/) | Getting around | Community & leisure |  |  |
 | [Converting Your Driving Licence in Cyprus](/guides/driving-licence-conversion/) | Getting around | Money & paperwork |  |  |
-| [Cyprus Ferries 2026: Piraeus Route, Egypt and Israel Status](/guides/ferry-routes-guide/) | Getting around |  |  |  |
+| [Cyprus Ferries 2026: Greece Only, No Egypt or Israel Ferry](/guides/ferry-routes-guide/) | Getting around |  |  |  |
 | [Getting Around Cyprus Without a Car (2026)](/guides/getting-around-cyprus-no-car/) | Getting around |  |  |  |
 | [Long Term Car Rental Cyprus: Monthly Rates 2026](/guides/long-term-car-rental-cyprus/) | Getting around |  |  | Old category Lifestyle; it is about getting a car for daily use. |
 | [Driving in Cyprus: Road Safety & Culture Guide](/guides/road-safety-driving/) | Getting around |  |  |  |
@@ -71,7 +71,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Cyprus Yellow Slip (MEU1): 2026 Complete Guide](/guides/yellow-slip-meu1-guide/) | Money & paperwork | Moving to Cyprus |  | Residency admin that people already living here also need (renewals, changes). |
 | [Coffee Culture in Cyprus: Freddo & Third Wave](/guides/coffee-culture-guide/) | Food & shopping | Community & leisure |  |  |
 | [Cypriot Food Culture: Eating Like a Local](/guides/cypriot-cuisine-guide/) | Food & shopping | Community & leisure |  |  |
-| [Food Delivery in Cyprus: Wolt, Bolt Food and Foody Apps](/guides/food-delivery-apps/) | Food & shopping |  |  |  |
+| [Food Delivery in Cyprus 2026: Wolt, Bolt Food, Foody](/guides/food-delivery-apps/) | Food & shopping |  |  |  |
 | [Finding International Ingredients in Cyprus](/guides/home-cooking-ingredients/) | Food & shopping |  |  |  |
 | [Booking Restaurants in Cyprus: How It Works](/guides/restaurant-reservations/) | Food & shopping | Community & leisure |  |  |
 | [Registering Your Child in Cyprus: School & ARC](/guides/child-registration-guide/) | Family & schools | Money & paperwork |  |  |
