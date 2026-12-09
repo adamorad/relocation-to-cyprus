@@ -106,7 +106,7 @@ const NON_EU_PATHWAYS: Record<NonNullable<NonEuPurpose>, Pathway> = {
 		name: "Digital Nomad Visa",
 		description:
 			"Cyprus's Digital Nomad Visa (DNV) is designed for non-EU nationals who work remotely for foreign employers or serve non-Cypriot clients as freelancers. Issued for 1 year and can be renewed for up to two more years. Covers spouse and dependent children.",
-		keyRequirement: `Minimum net monthly income of ${eur(DNV_NET_MONTHLY_INCOME)} (€4,200 with a spouse, +15% per dependent child). Employment contract or freelance contracts with non-Cyprus clients. No working for Cyprus-based employers.`,
+		keyRequirement: `Minimum net monthly income of ${eur(DNV_NET_MONTHLY_INCOME)} (the Migration Department publishes no separate figure for family members; confirm with it). Employment contract or freelance contracts with non-Cyprus clients. No working for Cyprus-based employers.`,
 		processingTime: `${DNV_EXAMINATION_WEEKS.from} to ${DNV_EXAMINATION_WEEKS.to} weeks from a complete application (official examination time)`,
 		guideSlug: "residency-and-visas",
 		guideLabel: "Residency & Visas guide",
