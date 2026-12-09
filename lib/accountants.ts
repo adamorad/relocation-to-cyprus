@@ -217,6 +217,14 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     email: "info@corpera.eu",
     specializations: [],
   },
+  {
+    name: "Royal Pine",
+    city: "Limassol",
+    address: "115B Spyrou Araouzou, 3036 Limassol, Cyprus",
+    phone: "+357 25 040404",
+    website: "https://royalpine.com",
+    specializations: [],
+  },
 ];
 
 // ---------------------------------------------------------------------------
