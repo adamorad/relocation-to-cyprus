@@ -217,6 +217,14 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     email: "info@corpera.eu",
     specializations: [],
   },
+  {
+    name: "Doviandi Ltd",
+    city: "Nicosia",
+    address: "16 Charalampou Kalaitzi, 2015 Nicosia, Cyprus",
+    phone: "+357 22 424050",
+    website: "https://doviandi.com",
+    specializations: [],
+  },
 ];
 
 // ---------------------------------------------------------------------------
