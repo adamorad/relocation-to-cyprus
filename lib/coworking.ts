@@ -296,4 +296,11 @@ export const COWORK_SPACES: ReadonlyArray<CoworkSpace> = [
     phone: "+357 97 854057",
     website: "https://bokawork.space",
   },
+  {
+    name: "Ohouse Coworking",
+    city: "Larnaca",
+    address: "91 Agiou Lazarou, 6020 Larnaca, Cyprus",
+    phone: "+357 24 343451",
+    website: "https://ohousecoworking.com",
+  },
 ];
