@@ -64,10 +64,10 @@ const DEADLINES: Deadline[] = [
 		year: Number(TD1_DEADLINE_TAX_YEAR_2025.slice(0, 4)),
 		month: Number(TD1_DEADLINE_TAX_YEAR_2025.slice(5, 7)),
 		day: Number(TD1_DEADLINE_TAX_YEAR_2025.slice(8, 10)),
-		title: "Individual Income Tax Return for tax year 2025: extended deadline",
+		title: "Individual Income Tax Return for tax year 2025: extended deadline (passed)",
 		formRef: "TD1",
 		description:
-			"The Tax Department extended the deadline for the individual return (TD1) for tax year 2025 to 30 November 2026, with no interest or charges if you file by then.",
+			"The 2025 individual return (TD1) deadline was extended to 30 November 2026 (reported by the Tax Commissioner). That date has passed. If you have not filed, file now; late-filing penalties and interest may apply. Check tax.gov.cy for any further announcement.",
 		taxpayer: "individual",
 	},
 	{
