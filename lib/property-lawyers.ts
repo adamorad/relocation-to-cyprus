@@ -41,7 +41,7 @@ export type PropertyLawyerTip = {
 export const LAWYER_TIPS: ReadonlyArray<PropertyLawyerTip> = [
   {
     heading: "Verify Cyprus Bar Association registration",
-    body: "All practising lawyers in Cyprus must be registered with the Cyprus Bar Association (CBA). Before engaging any property lawyer, confirm their registration at cyprusbar.org. An unregistered practitioner cannot legally sign deeds or appear in court on your behalf.",
+    body: "The Cyprus Bar Association (cyprusbarassociation.org) keeps the Register of Practising Advocates and issues the annual practising licence. Before engaging any property lawyer, check that they appear on that register.",
   },
   {
     heading: "Escrow is essential — never pay the developer directly",
