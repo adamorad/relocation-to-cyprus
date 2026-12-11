@@ -2159,6 +2159,10 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 				label: "Foody app listing (Google Play)",
 				url: "https://play.google.com/store/apps/details?id=com.ideas2life.foodymobile&hl=en",
 			},
+			{
+				label: "Wolt blog: Wolt launches in Cyprus (March 2020)",
+				url: "http://blog.wolt.com/hq/2020/03/05/hello-cyprus/",
+			},
 		],
 		category: "lifestyle",
 		title: "Food Delivery in Cyprus 2026: Wolt, Bolt Food, Foody",
@@ -2171,7 +2175,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "The three main apps and how they divide the market",
-				body: "Cyprus has three meaningful food delivery platforms. Bolt Food is the dominant player with the widest restaurant selection in the three main cities — Limassol, Paphos, and Larnaca. It entered the Cyprus market around 2020 and has been aggressive in signing up restaurants, giving it the broadest coverage for both international cuisine and local Cypriot restaurants. Wolt has a smaller restaurant catalogue but strong quality curation — it tends to onboard restaurants that present well and deliver consistently, so average order quality is often better even if selection is narrower. Foody is the local Cypriot alternative, launched by a Cypriot company, with particular strength in signing up independent Cypriot restaurants that the international platforms have not yet reached. For a relocator, the practical strategy is to have all three installed: use Bolt Food for selection and speed, Wolt when you want a reliable result from a known restaurant, and Foody to discover local spots not listed elsewhere.",
+				body: "Cyprus has three food delivery platforms: Wolt, Foody and Bolt Food. We found no independent figures on which one has the most restaurants or the largest share of orders, so treat any claim that one app dominates with caution. Foody is the Cyprus-only platform, owned by Delivery Hero, and its app listing says it delivers from 2,100+ stores in all cities of Cyprus. Wolt launched in Cyprus in early 2020 and lists Limassol, Larnaca, Paphos, the capital and the Famagusta district. Bolt, which runs ride-hailing and Bolt Food on the island, lists Limassol, Larnaca, Paphos, the capital, Famagusta and Ayia Napa among its Cyprus cities. Restaurant line-ups differ from app to app and from town to town, so the practical approach is to install all three and compare what each one shows for your address.",
 			},
 			{
 				heading: "Coverage by city: where it works and where it doesn't",
@@ -2183,7 +2187,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "Delivery times and late-night options",
-				body: "Expected delivery time for a prepared order is 25–45 minutes in the main cities under normal conditions. This stretches to 45–60 minutes during peak hours (Friday and Saturday 7–9pm in Limassol particularly) and can exceed 60 minutes on public holidays or during storms. Bolt Food typically gives the most accurate real-time tracking. Late-night delivery is available but limited: most Cypriot restaurants stop taking delivery orders by 10pm or 11pm. The apps continue to operate until midnight–1am in the larger cities, but the available restaurants after 10pm are largely fast food chains, pizza outlets, and a small number of late-service restaurants. Genuine late-night food variety (post-midnight) is effectively only available in Limassol. Ayia Napa in summer is an exception: July–August late-night delivery coverage briefly improves due to seasonal restaurant activity.",
+				body: "Expected delivery time for a prepared order is 25–45 minutes in the main cities under normal conditions. This stretches to 45–60 minutes during peak hours (Friday and Saturday 7–9pm in Limassol particularly) and can exceed 60 minutes on public holidays or during storms. Late-night delivery is available but limited: most Cypriot restaurants stop taking delivery orders by 10pm or 11pm. The apps continue to operate until midnight–1am in the larger cities, but the available restaurants after 10pm are largely fast food chains, pizza outlets, and a small number of late-service restaurants. Genuine late-night food variety (post-midnight) is effectively only available in Limassol. Ayia Napa in summer is an exception: July–August late-night delivery coverage briefly improves due to seasonal restaurant activity.",
 			},
 			{
 				heading: "Grocery delivery: Bolt Market and Wolt Market",
@@ -2197,11 +2201,11 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		faqs: [
 			{
 				q: "What is the best food delivery app in Cyprus?",
-				a: "Bolt Food is the best all-round option in Cyprus: it has the largest restaurant selection across Limassol, Larnaca, and Paphos, the most accurate tracking, and a Bolt Plus subscription that covers delivery fees up to €3 per order. Wolt is the better choice when you want a reliably good result from a curated restaurant. Foody is worth installing specifically to find independent Cypriot restaurants not listed on the other two platforms.",
+				a: "There is no clear winner: we found no independent data ranking Wolt, Foody or Bolt Food by restaurants or orders in Cyprus. Foody says it covers 2,100+ stores in all cities of Cyprus, Wolt offers Wolt+ at €5.99 a month after a 30-day free trial, and Bolt Plus covers Bolt Food delivery fees up to €3 on restaurant orders of €8 or more. Install all three and compare what each one shows for your address.",
 			},
 			{
 				q: "Does Deliveroo operate in Cyprus?",
-				a: "No. Deliveroo does not operate in Cyprus. The three platforms active in Cyprus are Wolt, Foody and Bolt Food. efood, common in Greece, does not deliver in Cyprus either. UK expats relocating to Cyprus should expect Bolt Food to be the closest functional equivalent to Deliveroo in terms of coverage and app experience.",
+				a: "No. Deliveroo does not operate in Cyprus. The three platforms active in Cyprus are Wolt, Foody and Bolt Food. efood, common in Greece, does not deliver in Cyprus either.",
 			},
 			{
 				q: "Is there 24-hour food delivery in Cyprus?",
