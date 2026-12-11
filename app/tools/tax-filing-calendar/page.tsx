@@ -78,7 +78,7 @@ export default function TaxFilingCalendarPage() {
 				{ href: "/tools/", label: "All tools" },
 			]}
 			disclaimer={
-				"Deadlines change year to year and depend on your specific tax situation. Verify all deadlines with a Cyprus accountant. Late filing penalties apply, typically 5% of the tax due, with additional interest. Dates shown apply to electronic submissions where applicable; paper deadlines may differ."
+				"Deadlines change year to year and depend on your specific tax situation. Verify all deadlines with a Cyprus accountant. Per the Tax Department, from 1 January 2026 a late personal return carries a fine of €150 (€300 if you still do not file after a notice), and late payment carries a 5% charge, plus another 5% after two months, and default interest (3.50% a year in 2026); the fine does not apply if you file by a later deadline the Tax Commissioner announces. Check the Tax Department's page on penalties for your case. Dates shown apply to electronic submissions where applicable; paper deadlines may differ."
 			}
 		>
 			<script
