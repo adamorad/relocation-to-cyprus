@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
-import { SPORTS_TIPS } from "@/lib/sports-clubs";
+import { SPORTS_CLUBS, SPORTS_TIPS } from "@/lib/sports-clubs";
 import { topicCrumb } from "@/lib/topic-map";
 import SportsClubsClient from "./client";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
-const title = "Sports & Recreation Clubs in Cyprus";
-const description =
-	"Tennis, golf, sailing, padel, hiking groups, and more, with membership fees.";
+const CLUB_COUNT = SPORTS_CLUBS.length;
+const title = `Sports Clubs in Cyprus: ${CLUB_COUNT} Clubs to Join, by City`;
+const description = `${CLUB_COUNT} sports clubs to join in Limassol, Paphos, Larnaca and the capital: tennis, padel, golf, sailing, rugby and more, with fees and contacts.`;
 
 export const metadata: Metadata = {
 	title,
@@ -46,9 +46,26 @@ export default function SportsClubsPage() {
 					{ label: "Sports & Recreation Clubs" },
 				],
 				eyebrow: "Sports & Recreation",
-				title: "Sports & Recreation Clubs in Cyprus",
-				intro:
-					"Tennis, padel, golf, sailing, running, rugby and more, across all four cities. Most clubs have strong expat memberships and English-speaking coaches.",
+				title: "Sports Clubs in Cyprus",
+				intro: (
+					<>
+						<strong>Short answer:</strong> we list {CLUB_COUNT} clubs you can
+						join in Limassol, Paphos, Larnaca and the capital, from tennis,
+						padel and golf to sailing, rugby, cricket and running. Pick a city
+						and sport below, then contact the club; fees are approximate, so
+						confirm before you join. Looking for professional football teams
+						instead? See the{" "}
+						<a
+							href="https://www.cfa.com.cy/"
+							className="underline"
+							rel="noopener noreferrer"
+							target="_blank"
+						>
+							Cyprus Football Association
+						</a>
+						.
+					</>
+				),
 			}}
 			info={SPORTS_TIPS.map((t) => ({ heading: t.heading, body: t.body }))}
 			infoTitle="What to know first"
