@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- GeSY registration guide: removed claims that no source we could read supports (the hio.org.cy and gesyportal.hio.org.cy addresses, the 5-step SMS flow with a 5-minute code, the card posted in 2-4 weeks, the 30-day deadline for choosing a doctor, employer and state contribution split, co-payments for physio and mental health). Rewritten from Cyprus Mail and Zeno Legal, pointing to gesy.org.cy and the 17000 contact centre. gesy.org.cy could not be opened from our network, so the guide says so.
+
 - ISP comparison tool: removed claims that could not be verified (Cyta and MTN partnership, coverage by city, mobile prices, coverage percentages, eSIM flags, "third-largest" provider). Cyta and Epic (the former MTN Cyprus) are now shown as separate companies; mobile tab lists the carriers with links to current plans.
 
 - New guide /guides/best-internet-providers-cyprus/: Cyta, Epic, Cablenet and Primetel compared on plans, prices, contracts, support numbers and speed tests, all checked on the providers' own sites in December 2026, how to check your address, what to bring, and how to complain to OCECPR. Links to the ISP comparison tool.
