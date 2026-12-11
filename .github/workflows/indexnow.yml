@@ -1,0 +1,44 @@
+name: IndexNow
+
+# After each production deploy, tell Bing (and so ChatGPT search) which pages
+# changed. The build writes out/indexnow-manifest.json (a fingerprint per
+# sitemap page); this run compares the live one with the manifest kept from
+# the last successful run and posts only the differences.
+on:
+  deployment_status:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Live manifest
+        run: node scripts/indexnow/cli.mjs fetch "${{ github.event.deployment.sha }}" indexnow-manifest.json
+      - name: Manifest from the last successful run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh run list -R "$GITHUB_REPOSITORY" -w indexnow.yml -s success -L 1 --json databaseId -q '.[0].databaseId')
+          if [ -n "$id" ]; then gh run download "$id" -R "$GITHUB_REPOSITORY" -n indexnow-manifest -D prev || true; fi
+      - name: Submit changed URLs
+        run: node scripts/indexnow/cli.mjs submit prev/indexnow-manifest.json indexnow-manifest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-manifest
+          path: indexnow-manifest.json
+          retention-days: 90
