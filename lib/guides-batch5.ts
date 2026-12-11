@@ -1064,4 +1064,112 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "property-management-cyprus",
+		datePublished: "2026-12-11",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{
+				label: "Real Estate Agents Law 71(I)/2010, official English text (Business in Cyprus, gov.cy)",
+				url: "https://www.businessincyprus.gov.cy/wp-content/uploads/2020/07/Real-Estate-Agents-Law-71I-2010-20171.pdf",
+			},
+			{
+				label: "Maximus: short-term rental management",
+				url: "https://maximuscyprus.com/en/short-term-rental-management",
+			},
+			{
+				label: "Maximus: long-term rental management",
+				url: "https://maximuscyprus.com/en/long-term-rental-management",
+			},
+			{
+				label: "STAY Short Lets: property management and FAQ",
+				url: "https://stayshortlets.com/property-management/",
+			},
+			{
+				label: "STAY Short Lets: guaranteed income programme",
+				url: "https://stayshortlets.com/guaranteed-income-program/",
+			},
+			{
+				label: "BluCove Stays: owner fees",
+				url: "https://blucovestays.com/owners/fees",
+			},
+			{
+				label: "BluCove Stays: owner FAQ",
+				url: "https://blucovestays.com/owners/faq",
+			},
+			{
+				label: "Pafilia: services (Blue Orange property management and rentals)",
+				url: "https://www.pafilia.com/services/",
+			},
+			{
+				label: "Aristo Developers: services (rentals programme)",
+				url: "https://www.aristodevelopers.com/about-aristo-developers/services",
+			},
+			{
+				label: "DOM Real Estate: home page",
+				url: "https://www.dom.com.cy/",
+			},
+			{
+				label: "NiSea: home page",
+				url: "https://nisea.cy/",
+			},
+			{
+				label: "Ledra Estates: home page",
+				url: "https://www.ledraestates.com/",
+			},
+			{
+				label: "RE/MAX Cyprus: home page",
+				url: "https://www.remax.com.cy/",
+			},
+		],
+		category: "property",
+		title: "Property Management in Cyprus 2026: What Managers Do, What They Charge and What to Check",
+		description:
+			"Property management in Cyprus: what managers do, the fees companies publish (10% to 25% for holiday lets), registration checks, contract terms, and Limassol and Larnaca notes.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "A property manager in Cyprus looks after a home for an owner who is not there: finding guests or tenants, collecting rent, arranging cleaning and repairs, and reporting the money. Almost none of the companies in our [property management directory](/sections/property-management/) publish a price for long-term lets. The ones that publish a fee all do short-term holiday lets, and they quote 10% to 25% of booking income.\n\nThis guide is built from the companies' own pages, read on 11 December 2026, and from the Real Estate Agents Law on an official gov.cy page. Where a page says nothing, the guide says so. It does not compare service quality, because we read no reviews and tested no one.\n\nTwo things to settle before signing: whether the company is a registered real estate agent if it finds you a tenant, and what the written contract says about fees, notice and what is not covered.",
+			},
+			{
+				heading: "What Property Managers Do",
+				body: "The services named on the pages we read:\n\nShort-term (holiday) lets. Maximus lists Airbnb and Booking.com setup, pricing, cleaning and guest support, with a monthly income and expense report in English. STAY lists listing creation, dynamic pricing, guest rental agreements and damage deposit collection, registration in the Self Catering Accommodation Register, owner payment reporting and maintenance. BluCove lists cleaning, guest communication, listing management, maintenance coordination and regulatory compliance support.\n\nLong-term lets. Maximus lists tenant sourcing and screening, contracts, rent monitoring, repairs, deposits and end-of-tenancy settlements, with periodic reports in English. STAY runs a guaranteed income programme in which it rents the property long term and pays the owner a fixed amount. The amount is not published.\n\nDeveloper arms. Aristo Developers lists a rentals programme with online promotion and a booking system. Pafilia says its subsidiary Blue Orange manages 50 projects for over 2,000 clients, with landscaping, gardening, pool upkeep, general maintenance and property insurance. Neither page states a fee.\n\nServices differ by company, and Pafilia's own FAQ says what is available depends on the property and the arrangement. Ask for the service list in writing.",
+			},
+			{
+				heading: "What the Providers Say About Fees",
+				body: "Fees published on the companies' own pages, as read on 11 December 2026:\n\nBluCove (Paphos district): the full-service model is 15% to 25% of booking revenue, deducted from bookings, with no setup fee. It also offers a fixed monthly income model with no management fee. The percentage varies by property type and services.\n\nSTAY: its listing management agreement is a fixed 10% commission. Its FAQ says the commission depends on the property profile, including location, number of bedrooms and guest amenities.\n\nMaximus (Paphos and Peyia): for short-term lets the management fee is worked out monthly on the booking payments it receives, before property expenses. The written proposal sets out the fee, VAT and any separate setup costs. For long-term lets the page says the fee depends on the property and the scope of work.\n\nNo fee was published on the pages we read for Aristo Developers, Pafilia and NiSea. For DOM Real Estate, Ledra Estates and RE/MAX Cyprus we found no management page at all, and the Danos site blocked us. So there is no price to quote for a typical long-term management contract. Get at least two written quotes.\n\nCheck what the percentage is taken from (booking income or rent), whether VAT is added, and what is excluded. BluCove says major structural repairs, property insurance and utility bills are not included.",
+			},
+			{
+				heading: "What to Check Before You Hire",
+				body: "Registration. Under the Real Estate Agents Law 71(I)/2010 (official English text consolidated to 2017; later amendments may exist), a real estate agent is a person who is paid for mediating a real estate transaction, and a transaction includes a lease of more than one month. The law bars anyone from acting as an agent, or claiming or collecting remuneration for agent work, unless they are registered and hold a valid annual licence. Under Article 27 an agency agreement with an unregistered or unlicensed agent is invalid. The law does not mention property management as such, so a firm that only collects rent and arranges repairs may fall outside it, but a firm that finds you a tenant is mediating a lease. Ask which applies, and ask for the registration number. Several agencies print theirs on their sites: DOM Real Estate shows registration no. 1100 and licence 338/E, and NiSea shows R.N. 1378 and L.N. 690/E. Check any number with the Real Estate Agents Registry Council.\n\nContract terms. Ask in writing for: the fee and what it is a percentage of; the minimum term; the notice period (STAY says 30 days, the other pages say nothing); who holds deposits and rent, and how fast it is paid to you; how often you get reports and in which language (Maximus says its reports are in English); who pays for repairs and above what amount you must approve them; and what happens to the booking calendar or tenant if you leave.\n\nExclusions. Ask what is not covered, such as structural repairs, insurance and utilities.\n\nShort-term lets. A holiday let needs its own registration. BluCove says it handles registration with the Deputy Ministry of Tourism for its owners, and STAY lists registration in the Self Catering Accommodation Register as a service. See our [short-term rental guide](/guides/airbnb-short-term-rental-cyprus/) for the rules.",
+			},
+			{
+				heading: "Limassol and Larnaca",
+				body: "Limassol. Aristo Developers' home page names Limassol and Paphos, and its services page lists a rentals programme but no fees. Pafilia's resale arm names the Limassol district, while its Blue Orange rentals page names no city. NiSea is a licensed agency with a Limassol office address and lists properties in Limassol, Paphos, Larnaca, Famagusta and the capital, but the pages we read describe sales, not management. DOM Real Estate lists Limassol among its markets but describes no management service on its home page.\n\nLarnaca. We found no company whose own page describes a management service in Larnaca. DOM Real Estate names Larnaca among its markets, and RE/MAX Cyprus lets you search Larnaca properties, but neither page we read describes management. Danos lists Larnaca in our directory, but its site blocked our reading, so we could not check it. If you own in Larnaca, ask any company where its staff and contractors are based and how quickly they can reach the property.\n\nOur directory entries for some of these companies are broader than their own pages. Treat the directory as a list of companies to contact, not as proof of a service.",
+			},
+			{
+				heading: "Tax and Rules for Owners",
+				body: "Rent from a Cyprus property is taxable income in Cyprus, including for non-resident owners. Our [rental income tax guide](/guides/rental-income-tax-cyprus/) covers the 2026 rules, including the electronic rent payment rule from 1 July 2026, and our [rental transition guide](/guides/rental-transition-guide/) covers moving from one tenancy to another. A manager does not file your return for you unless the contract says it does, so ask whether tax filing is included.",
+			},
+		],
+		faqs: [
+			{
+				q: "How much does property management cost in Cyprus?",
+				a: "The companies that publish a fee all manage short-term holiday lets: BluCove says 15% to 25% of booking revenue, and STAY says a fixed 10% commission in its listing management agreement. Maximus sets the fee in a written proposal. No company we read published a long-term management fee, so ask for written quotes.",
+			},
+			{
+				q: "Does my property manager need to be a licensed real estate agent?",
+				a: "If the company finds you a tenant, it is mediating a lease of more than one month, which the Real Estate Agents Law treats as a real estate transaction, so it must be registered with a valid annual licence. The law says nothing about management as such. Ask for the registration number and check it with the Real Estate Agents Registry Council.",
+			},
+			{
+				q: "Can I cancel a management contract?",
+				a: "STAY says you can cancel at any time with 30 days' notice. The other companies we read do not state a minimum term or notice period, so get both in the contract before you sign.",
+			},
+			{
+				q: "Do I still pay tax if a manager handles everything?",
+				a: "Yes. The rent is your income. See our [rental income tax guide](/guides/rental-income-tax-cyprus/), and ask the company whether any tax filing is part of its service.",
+			},
+		],
+	},
 ];

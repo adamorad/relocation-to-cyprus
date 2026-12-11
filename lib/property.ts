@@ -33,6 +33,7 @@ export const PROPERTY_ITEMS: ReadonlyArray<PropertyItemRef> = [
 		section: "guides",
 	},
 	{ type: "guide", slug: "rental-income-tax-cyprus", section: "guides" },
+	{ type: "guide", slug: "property-management-cyprus", section: "guides" },
 
 	// Property tools
 	{ type: "tool", slug: "mortgage-calculator", section: "tools" },
