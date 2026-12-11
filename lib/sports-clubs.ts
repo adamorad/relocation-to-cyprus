@@ -60,12 +60,12 @@ export const ALL_SPORTS: ReadonlyArray<string> = [
 
 export const SPORTS_TIPS: ReadonlyArray<SportsTip> = [
   {
-    heading: "Most clubs are welcoming to expats",
-    body: "Cyprus has a large, well-established expat community and most sports clubs actively recruit international members. Showing up at a session and introducing yourself is the norm — cold emails are rarely necessary.",
+    heading: "How do I join a sports club in Cyprus?",
+    body: "Pick a club below and contact it by phone, email or its website to ask about a trial session, membership and fees. Clubs marked English welcome run sessions in English. Fees shown are approximate yearly amounts and change, so confirm them with the club.",
   },
   {
-    heading: "Tennis and padel infrastructure is excellent",
-    body: "Cyprus has invested heavily in tennis and padel facilities. Most clubs have multiple lit courts, coaching programmes, and regular leagues. Padel in particular has boomed since 2021 — new courts are opening across all cities.",
+    heading: "Where are the professional football clubs?",
+    body: "Professional football clubs and the league are run under the Cyprus Football Association (cfa.com.cy). This page lists clubs adults can join to play, not teams to follow.",
   },
   {
     heading: "Sailing from Limassol and St. Raphael Marina",
