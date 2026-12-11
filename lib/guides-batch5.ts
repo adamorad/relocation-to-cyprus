@@ -372,4 +372,108 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "english-speaking-therapists-cyprus",
+		datePublished: "2026-12-11",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{
+				label: "Cyprus Psychological Association: list of member psychologists",
+				url: "https://cypsa.org.cy/gia-to-koino/psycologist-list/",
+			},
+			{
+				label: "Cyprus Psychologists Registration Board: register of registered psychologists",
+				url: "https://www.seps.org.cy/en/mitroa/mitroo-engegrammenon-psychologon/",
+			},
+			{
+				label: "Business in Cyprus (gov.cy): psychologist, Registration of Psychologists Law 68(I)/1995",
+				url: "https://www.businessincyprus.gov.cy/business-sectors/psychologist/",
+			},
+			{
+				label: "Cyprus Medical Council: members register",
+				url: "https://www.gov.cy/moh-cmc/en/documents/members-register/",
+			},
+			{
+				label: "GeSY: access to allied health professionals",
+				url: "https://www.gesy.org.cy/en-us/hionurses-midwives-alliedhealthprofessionalsaccess",
+			},
+			{
+				label: "GeSY: access to outpatient specialists",
+				url: "https://www.gesy.org.cy/en-us/hiospecialistsaccess",
+			},
+			{
+				label: "State Health Services Organisation: mental health services",
+				url: "https://shso.org.cy/en/hospital/iperisies-psixikis-igeias/",
+			},
+			{
+				label: "Pancyprian Association for Psychotherapists: members",
+				url: "https://www.papsychotherapy.com/team-1",
+			},
+			{
+				label: "Cyprus Samaritans",
+				url: "https://cyprussamaritans.org/",
+			},
+			{
+				label: "SPAVO: emotional support line 116 123",
+				url: "https://domviolence.org.cy/en/grammi-synaisthimatikis-stirixis-116123/",
+			},
+			{
+				label: "SPAVO: 1440 helpline",
+				url: "https://domviolence.org.cy/en/1440-2/",
+			},
+		],
+		category: "healthcare",
+		title: "English-Speaking Therapists in Cyprus: How to Find and Check One",
+		description:
+			"Where to find an English-speaking psychologist or therapist in Cyprus, how to check they are registered, what GeSY covers, public mental health services and who to call in a crisis.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "The quickest route is the Cyprus Psychological Association's list of member psychologists. You can filter it by district, by language and by whether the psychologist works with GeSY. Before you book, look the name up on the Cyprus Psychologists Registration Board register: in Cyprus only registered people may call themselves a psychologist (Law 68(I)/1995).\n\nUnder GeSY you can see a clinical psychologist only with a referral from your personal doctor or a specialist. If you need medication, you need a psychiatrist, who is a medical doctor.\n\nIf you or someone else is in danger now, call 112. Every source below was checked on 11 December 2026.",
+			},
+			{
+				heading: "Where to Find an English-Speaking Therapist",
+				body: "Cyprus Psychological Association list: about 100 member psychologists, with filters for district, language, services, age group and GeSY. It covers only the association's members, not every registered psychologist in Cyprus.\n\nPancyprian Association for Psychotherapists: lists its member psychotherapists, including accredited ones, on its website.\n\nOur own list of checked practitioners: [mental health services](/sections/mental-health-services/).\n\nMany therapists in Cyprus also work online by video call, which widens the choice if you live outside Nicosia or Limassol. When you first get in touch, ask whether sessions can be in English and whether they are in person, online or both.",
+			},
+			{
+				heading: "How to Check a Therapist Is Registered",
+				body: "Psychologists: the Cyprus Psychologists Registration Board publishes the register of registered psychologists on its website, with each person's degrees and specialty (clinical, counselling, school and educational, forensic, or work psychology). Search the page for the name. Using the title psychologist without registration is against the law.\n\nPsychiatrists: they are doctors, so they appear in the Cyprus Medical Council's members register, which shows each doctor's specialty and the town where they work.\n\nPsychotherapists and counsellors: we found no official source saying these titles are protected in Cyprus. Ask about their training, how many years they have practised and which professional association they belong to, then check that association's member list.",
+			},
+			{
+				heading: "Therapy Under GeSY",
+				body: "Clinical psychologists: GeSY covers visits to a clinical psychologist of your choice, but only with a referral from your personal doctor or an outpatient specialist. You cannot book one directly through GeSY. There is a co-payment per visit and a maximum number of covered visits per year, so ask your personal doctor how many sessions the referral gives you.\n\nPsychiatrists: psychiatry is a GeSY specialty. A visit costs a 6 euro co-payment with a referral, or 25 euro if you go directly without one. A referral is valid for two visits within six months.\n\nTo find GeSY providers near you, use the GeSY provider search on gesy.org.cy. If you have not registered yet, start with our [GeSY registration guide](/guides/gesy-registration-guide/).",
+			},
+			{
+				heading: "Public Mental Health Services",
+				body: "The State Health Services Organisation (SHSO) runs the public mental health services: outpatient clinics and community mental health centres in each district, with teams of psychiatrists, psychologists, occupational therapists and mental health nurses, plus specialist services for adolescents, eating disorders and addiction.\n\nThe Nicosia community centres take calls on 22402162 and 22871929, and the Limassol community centre on 25305092. Larnaca, Paphos and Famagusta have their own outpatient clinics; contact details are on the SHSO website.",
+			},
+			{
+				heading: "If You Need Help Now",
+				body: "Emergency: call 112 (199 also works) or go to the nearest hospital emergency department.\n\nCyprus Samaritans: 8000 7773, every day from 16:00 to midnight, for anyone 18 or over who needs to talk.\n\nSPAVO emotional support line: 116 123, Monday to Friday, 8:30 to 16:00, for loneliness or a psychological crisis.\n\nSPAVO 1440: free, 24 hours a day, for domestic, partner and gender-based violence.\n\nWe found no general emotional support line in Cyprus that answers 24 hours a day, so at night outside the Samaritans' hours, call 112.",
+			},
+			{
+				heading: "What It Costs",
+				body: "Private fees are set by each therapist, and we found no official or reliable price list, so ask for the fee and the cancellation terms before the first session. Through GeSY you pay only the co-payment per visit. If you have private health insurance, check your policy for mental health cover, as many plans limit it.\n\nMore on the health system: [healthcare in Cyprus](/guides/healthcare-in-cyprus/).",
+			},
+		],
+		faqs: [
+			{
+				q: "How do I find an English-speaking therapist in Cyprus?",
+				a: "Use the Cyprus Psychological Association's list of member psychologists and filter by language and district. Then check the name on the Cyprus Psychologists Registration Board register before you book.",
+			},
+			{
+				q: "Does GeSY cover therapy?",
+				a: "Yes, for clinical psychologists, but only with a referral from your personal doctor or an outpatient specialist. There is a co-payment per visit and a yearly maximum number of visits. Psychiatrist visits cost 6 euro with a referral or 25 euro without one.",
+			},
+			{
+				q: "How do I check if a psychologist in Cyprus is registered?",
+				a: "Search for their name on the register of registered psychologists published by the Cyprus Psychologists Registration Board (seps.org.cy). Only registered people may use the title psychologist, under Law 68(I)/1995.",
+			},
+			{
+				q: "Is there a 24-hour mental health helpline in Cyprus?",
+				a: "We found none for general emotional support. The Cyprus Samaritans answer 8000 7773 every day from 16:00 to midnight, and SPAVO's 116 123 line answers on weekdays from 8:30 to 16:00. In an emergency, call 112 at any time.",
+			},
+		],
+	},
 ];

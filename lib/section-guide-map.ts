@@ -32,7 +32,7 @@ export const SECTION_GUIDES: Record<string, ReadonlyArray<string>> = {
 	"international-grocery": ["home-cooking-ingredients"],
 	"laser-tag": [],
 	"long-term-rentals": ["rental-transition-guide", "buying-vs-renting-cyprus"],
-	"mental-health-services": [],
+	"mental-health-services": ["english-speaking-therapists-cyprus"],
 	photographers: [],
 	"property-lawyers": ["property-lawyers-cyprus"],
 	"property-management": [],
