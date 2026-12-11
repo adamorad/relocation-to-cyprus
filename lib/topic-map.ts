@@ -304,6 +304,11 @@ export const GUIDE_TOPICS = {
 	"retiring-in-cyprus": { topic: "moving-here" },
 	"moving-to-cyprus-from-uk": { topic: "moving-here" },
 	"moving-to-cyprus-from-israel": { topic: "moving-here" },
+	"expats-in-larnaca": {
+		topic: "community-and-leisure",
+		also: ["moving-here"],
+		why: "Groups, clubs and church for newcomers in one city; also a first step after a move.",
+	},
 	"moving-to-cyprus-from-germany": { topic: "moving-here" },
 	"moving-to-cyprus-with-pets": {
 		topic: "moving-here",

@@ -292,4 +292,84 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "expats-in-larnaca",
+		datePublished: "2026-12-11",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{
+				label: "CYSTAT: Census of Population 2021, final results (9 August 2024)",
+				url: "https://census.cystat.mof.gov.cy/Announements/09%20%ce%91%cf%85%ce%b3%ce%bf%cf%8d%cf%83%cf%84%ce%bf%cf%85%202024%20%ce%91%ce%a0%ce%9f%ce%93%ce%a1%ce%91%ce%a6%ce%97%20%ce%a0%ce%9b%ce%97%ce%98%ce%a5%ce%a3%ce%9c%ce%9f%ce%a5%202021%20-%20%ce%a4%ce%95%ce%9b%ce%99%ce%9a%ce%91%20%ce%91%ce%a0%ce%9f%ce%a4%ce%95%ce%9b%ce%95%ce%a3%ce%9c%ce%91%ce%a4%ce%91.pdf",
+			},
+			{
+				label: "Diocese of Cyprus and the Gulf: churches in Cyprus",
+				url: "https://www.cypgulf.org/cyprus-churches/",
+			},
+			{
+				label: "St Helena's Church, Larnaca",
+				url: "http://sainthelenaschurch.com/",
+			},
+			{
+				label: "Larnaca Hash House Harriers",
+				url: "https://sites.google.com/view/larnaca-hash-house-harriers/the-larnaca-hash",
+			},
+			{
+				label: "Dhekelia Hash House Harriers",
+				url: "https://dhekelia-h3.com/",
+			},
+			{
+				label: "Larnaka Tennis Club",
+				url: "https://larnakatennisclub.com/",
+			},
+			{
+				label: "Toastmasters: Limassol Toastmasters Club",
+				url: "https://www.toastmasters.org/Find-a-Club/00001768-00001768",
+			},
+		],
+		category: "lifestyle",
+		title: "Expats in Larnaca: Groups, Clubs and an English Church",
+		description:
+			"How many foreigners live in Larnaca, the online groups to join first, clubs that welcome newcomers every week, the English-language Anglican church and where to find services.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "About 1 in 5 people in Larnaca district are not Cypriot citizens. The 2021 census counted 155,765 residents in the district, and 19.2% held a foreign citizenship, slightly below the 22.1% for Cyprus as a whole.\n\nTo meet people fast: join the Expats in Larnaca Facebook group, go to one Monday walk or run with the Larnaca Hash House Harriers, and, if you want an English-language church, try the Sunday 10:00 service at St Helena's Anglican Church. Every group below was checked on its own website on 11 December 2026.",
+			},
+			{
+				heading: "Online Groups to Join First",
+				body: "Expats in Larnaca is the city's main Facebook group for English-speaking residents. Newcomers use it to ask about rentals, schools, doctors and paperwork, and most members answer questions posted before you arrive.\n\nUkrainian families can follow Obiimy Cyprus, the public Telegram channel of a Ukrainian cultural centre in Larnaca that posts community events.\n\nFor groups by nationality and island-wide chats on WhatsApp, Telegram and Meetup, see our expat community directory: /sections/expat-communities/",
+			},
+			{
+				heading: "Clubs That Welcome Newcomers",
+				body: "Larnaca Hash House Harriers: a family-friendly club running since 1987, with trails for runners and walkers. It meets on Mondays.\n\nDhekelia Hash House Harriers: a weekly Wednesday run within about 20 km of Dhekelia, east of Larnaca. Founded in 1967, it calls itself the oldest hash in Europe, and the venue is sent by email each week.\n\nLarnaka Tennis Club: the city's tennis club, open to new members.\n\nThe Cyprus Strollers: an island-wide hiking club whose walks often start within an easy drive of Larnaca.\n\nThere is no Toastmasters public-speaking club in Larnaca that we could find; the nearest is Limassol Toastmasters, which meets in Mesa Geitonia, Limassol.\n\nMore teams and clubs: /sections/sports-clubs/",
+			},
+			{
+				heading: "English-Language Church",
+				body: "St Helena's Church is the Anglican church in Larnaca and part of the Diocese of Cyprus and the Gulf. Its Sunday service is Holy Communion at 10:00 (as listed on the church's website in December 2026; check before you go, as times change around holidays).\n\nOther faiths and languages are listed in our religious services directory: /sections/religious-services/",
+			},
+			{
+				heading: "Next Steps",
+				body: "Once you know people, the next questions are usually where to live and who to call. Compare the districts in [best areas to live in Cyprus](/guides/best-areas-to-live-cyprus/), find English-speaking help in [accountants](/sections/accountants/) and [immigration lawyers](/sections/immigration-lawyers/), and look for ways to give back in [volunteering](/sections/volunteering/).",
+			},
+		],
+		faqs: [
+			{
+				q: "How many expats live in Larnaca?",
+				a: "The 2021 census counted 155,765 residents in Larnaca district, and 19.2% held a non-Cypriot citizenship, about 30,000 people. Across Cyprus the share was 22.1%.",
+			},
+			{
+				q: "How do I meet people in Larnaca?",
+				a: "Join the Expats in Larnaca Facebook group, then go to one in-person club. The Larnaca Hash House Harriers meet on Mondays with trails for both runners and walkers, and the Dhekelia Hash runs on Wednesdays.",
+			},
+			{
+				q: "Is there an English-speaking church in Larnaca?",
+				a: "Yes. St Helena's Church is the Anglican church in Larnaca, part of the Diocese of Cyprus and the Gulf. Its Sunday service is Holy Communion at 10:00, as listed on its website in December 2026.",
+			},
+			{
+				q: "Is there a Toastmasters club in Larnaca?",
+				a: "We could not find one. The nearest English-speaking club is Limassol Toastmasters, which meets in Mesa Geitonia, Limassol.",
+			},
+		],
+	},
 ];
