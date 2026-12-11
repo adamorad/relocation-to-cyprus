@@ -720,4 +720,104 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "dental-insurance-cyprus",
+		datePublished: "2026-12-11",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{
+				label: "Politis: Oral health in Cyprus remains out of reach for many (13 June 2026)",
+				url: "https://en.politis.com.cy/news/health/1012206/oral-health-in-cyprus-remains-out-of-reach-for-many",
+			},
+			{
+				label: "Cyprus Profile: additional health services including dental care now under GESY (1 December 2020)",
+				url: "https://cyprusprofile.com/articles/additional-health-services-including-dental-care-now-under-gesy",
+			},
+			{
+				label: "HIO (GeSY): dentists' services",
+				url: "https://www.gesy.org.cy/en-us/hiodentistsservices",
+			},
+			{
+				label: "Universal Life: MultiCare International Health Plan, table of benefits (PDF, January 2026)",
+				url: "https://www.universallife.com.cy/storage/library/6968b83fcb967.pdf",
+			},
+			{
+				label: "Universal Life: MultiCare Elite",
+				url: "https://www.universallife.com.cy/en/products/multicare-elite",
+			},
+			{
+				label: "Cosmos Insurance: Cyprus Choice, table of benefits (PDF, hosted by Abbeygate, March 2026)",
+				url: "https://www.abbeygate.cy/files/policies/Health_Insurance/Cosmos_Medical_Table.pdf",
+			},
+			{
+				label: "Bupa Global: plan comparison for Cyprus",
+				url: "https://www.bupaglobal.com/en/private-health-insurance/cy/product-comparison",
+			},
+			{
+				label: "Eurolife: Medica Newcomer, insurance product information document (PDF)",
+				url: "https://eurolife.com.cy/contentassets/c718b6248e1b4bbda509629d0a7155c0/en_ipid_-medica-newcomer.pdf",
+			},
+			{
+				label: "Business in Cyprus: dentists and the Cyprus Dental Council",
+				url: "https://www.businessincyprus.gov.cy/business-sectors/dentist-specialised-dentist/",
+			},
+		],
+		category: "healthcare",
+		title: "Dental Insurance in Cyprus 2026: What GeSY and Private Plans Cover",
+		description:
+			"Does GeSY pay for dentists in Cyprus? What the dental cover in Universal Life, Cosmos and Bupa plans actually includes, the waiting periods, the limits and what some plans exclude.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "Dental care in Cyprus is still mostly paid for by the patient. Politis reported in June 2026 that public dental coverage stays below 15 per cent and that, even under GeSY, dental care remains largely a private expense. GeSY's dental benefit is small: a yearly check-up and cleaning.\n\nPrivate insurance helps only a little. In the plans below, dental cover is an extra inside a health policy, not a separate dental insurance, and the yearly limits are small: from €500 to about €2,000 for the main benefits. Some plans have no dental cover at all, and the first dental claim can be 6 to 12 months away. Read the table of benefits before you buy, and get written quotes from clinics for any big work.",
+			},
+			{
+				heading: "What GeSY Covers",
+				body: "The GeSY dental benefit is a yearly check-up and teeth cleaning. Politis says 32.7 per cent of beneficiaries used the annual dental service in 2024 and 34.1 per cent in 2025. Cyprus Profile reported in 2020 that children get a free check and cleaning once a year, and that a referral from a personal or specialist doctor is needed for the newer services. We could not open the official HIO dentists' page (gesy.org.cy) when we wrote this, so check it for the current list, and ask your personal doctor or the GeSY contact centre on 17000.\n\nWe did not find any announced date for wider GeSY dental cover, so plan to pay for fillings, root canals, crowns and implants yourself. For indicative clinic prices, see the guide on dentist costs in Cyprus.",
+			},
+			{
+				heading: "Plans With Dental Cover: Universal Life, Cosmos and Bupa",
+				body: "Universal Life, MultiCare International Health Plan (table of benefits, January 2026). Dental is built into the higher tiers: Elite includes teeth cleaning, €500 of routine dental care, 80% of major restorative work up to €2,000 and accidental damage to teeth. Premiere has teeth cleaning up to €50, routine dental care of €500 only as an optional extra at an extra charge, 70% of major restorative work up to €300, and accidental damage. Value Plus covers accidental damage to teeth only. SmartStart and StudentCare have no dental cover. The table shows no waiting periods or prices.\n\nCosmos Insurance, Cyprus Choice (table of benefits, March 2026). Dental is an optional module. Routine dental is €550 a year, with a 6-month waiting period and 20% co-insurance. It covers check-ups every six months (oral check, hygienist and x-ray), fillings, basic extractions other than wisdom teeth, and root canal. Restorative dental is €1,000 on the higher option only, with a 12-month waiting period and 20% co-insurance. It covers bridges and crowns, dentures, wisdom-tooth removal and implants where medically necessary rather than cosmetic. The €50 yearly deductible does not apply to the dental module. Accidental dental treatment is covered at €150 to €1,000 depending on the plan, and you must contact Cosmos within 48 hours and be treated within 7 days.\n\nBupa Global (plan comparison page). Optical and dental cover is part of the Premier and Elite plans, not Major Medical or Select. Routine treatment (fillings, root canal, extraction) is covered after 6 months, and major restorative work such as bridges, crowns, implants and dentures is also listed. The page gives no dental limit, co-payment or price, so ask Bupa for the policy schedule.",
+			},
+			{
+				heading: "Plans That Exclude Dental",
+				body: "Not every health plan covers dental. Eurolife's Medica Newcomer plan, aimed at people new to Cyprus, lists dental treatment as not covered unless it follows an accident covered under its in-patient benefits. We did not check Eurolife's other plans, or the products of other insurers whose websites do not publish dental terms. If you already hold a health policy, look for the words dental, routine dental, restorative and accidental in the table of benefits, not only in the marketing page.",
+			},
+			{
+				heading: "Is It Worth It?",
+				body: "Compare the limit with the work you expect. A €500 routine limit with 20% co-insurance and a 6-month wait covers check-ups, cleaning and a few fillings. It will not pay for a crown or an implant, and the restorative benefits that do exist have 12-month waits, limits of €1,000 to €2,000 and, in one case, a cap of €300. Take the plan for dental alone only if the rest of the policy is also what you want. If you need major work soon, a waiting period means insurance will not help, so get itemised quotes from two or three clinics instead.\n\nPre-existing problems are the other catch. We could not see how each insurer treats dental work already needed when you join, so ask in writing before you buy.",
+			},
+			{
+				heading: "Check Your Dentist",
+				body: "Dentists in Cyprus are registered with the Cyprus Dental Council (www.dental.org.cy, tel +357 22819819). Ask the clinic for its registration, and ask for a written, itemised quote before treatment. Ask your insurer in advance whether it needs a treatment plan before it will pay, and keep the receipts and X-rays for the claim.",
+			},
+		],
+		faqs: [
+			{
+				q: "Does GeSY cover dental treatment in Cyprus?",
+				a: "Only a little. The GeSY dental benefit is a yearly check-up and cleaning, and Politis reported in June 2026 that public dental coverage stays below 15 per cent. Fillings, crowns, implants and most other treatment are paid privately. Check gesy.org.cy or call 17000 for the current list.",
+			},
+			{
+				q: "Can I buy dental insurance on its own in Cyprus?",
+				a: "We did not find a standalone dental insurance in the plans we checked. Dental is an optional module or part of a higher tier of a health plan, as in Cosmos Cyprus Choice, Universal Life MultiCare and Bupa Global.",
+			},
+			{
+				q: "How much does dental insurance pay in Cyprus?",
+				a: "In the plans we read: Cosmos pays €550 a year for routine dental and €1,000 for restorative on its higher option, both with 20% co-insurance. Universal Life Elite pays €500 for routine dental and 80% of major work up to €2,000. Premiere pays 70% of major work up to €300. These are plan limits, not what a clinic charges.",
+			},
+			{
+				q: "Is there a waiting period for dental cover?",
+				a: "Cosmos has a 6-month wait for routine dental and 12 months for restorative dental. Bupa Global lists routine treatment as covered after 6 months. Universal Life's table does not show waiting periods, so ask the insurer.",
+			},
+			{
+				q: "Does health insurance in Cyprus cover accidents to teeth?",
+				a: "Often yes, in a limited way. Universal Life's Elite, Premiere and Value Plus tiers cover accidental damage to teeth, and Cosmos pays €150 to €1,000 depending on the plan if you tell it within 48 hours and are treated within 7 days. Eurolife's Medica Newcomer covers dental treatment only if it follows an accident covered by its in-patient benefits.",
+			},
+			{
+				q: "How do I check that a dentist in Cyprus is registered?",
+				a: "Contact the Cyprus Dental Council (www.dental.org.cy, tel +357 22819819), which keeps the register of dentists. We did not find a public online search on the page we checked, so ask the Council or the clinic.",
+			},
+		],
+	},
 ];

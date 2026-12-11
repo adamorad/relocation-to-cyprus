@@ -103,6 +103,7 @@ export const GUIDE_TOPICS = {
 	"gesy-registration-guide": { topic: "health", also: ["money-and-paperwork"] },
 	"pharmacies-medication": { topic: "health" },
 	"dental-care-guide": { topic: "health" },
+	"dental-insurance-cyprus": { topic: "health", also: ["money-and-paperwork"] },
 	"english-speaking-therapists-cyprus": { topic: "health" },
 	"emergency-services-guide": { topic: "health" },
 	"storm-flood-alerts-cyprus": { topic: "health" },

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New guide /guides/dental-insurance-cyprus/: what GeSY covers for dental (a yearly check-up and cleaning, public cover below 15 per cent per Politis, June 2026), and what Universal Life MultiCare, Cosmos Cyprus Choice and Bupa Global dental cover includes, with the published limits, 6 and 12 month waiting periods and co-insurance, plans that exclude dental (Eurolife Medica Newcomer), and how to check a dentist with the Cyprus Dental Council. Built for the dental insurance searches (about 600 Google impressions in 8 weeks at position 2-8, no click) that had no page of their own. gesy.org.cy could not be opened, so GeSY facts come from Politis and Cyprus Profile and are labelled that way. Linked from the dental care guide.
+
 - GeSY registration guide: removed claims that no source we could read supports (the hio.org.cy and gesyportal.hio.org.cy addresses, the 5-step SMS flow with a 5-minute code, the card posted in 2-4 weeks, the 30-day deadline for choosing a doctor, employer and state contribution split, co-payments for physio and mental health). Rewritten from Cyprus Mail and Zeno Legal, pointing to gesy.org.cy and the 17000 contact centre. gesy.org.cy could not be opened from our network, so the guide says so.
 
 - ISP comparison tool: removed claims that could not be verified (Cyta and MTN partnership, coverage by city, mobile prices, coverage percentages, eSIM flags, "third-largest" provider). Cyta and Epic (the former MTN Cyprus) are now shown as separate companies; mobile tab lists the carriers with links to current plans.
