@@ -9,9 +9,9 @@ import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title =
-	"Cyprus Internet & Mobile Providers Compared: Cyta, Epic, Primetel, Cablenet";
+	"Cablenet vs Cyta vs Epic vs Primetel: Cyprus Internet 2026";
 const description =
-	"Compare 4 broadband providers and 3 mobile carriers in Cyprus side by side: coverage by city, technology and links to each provider's current plans. Verify prices before signing.";
+	"Which internet or mobile provider for Limassol, Larnaca or elsewhere in Cyprus? Cyta, Epic, Primetel and Cablenet side by side: coverage, fibre and links to current plans.";
 
 export const metadata: Metadata = {
 	title,

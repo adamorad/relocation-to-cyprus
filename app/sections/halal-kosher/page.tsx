@@ -19,8 +19,8 @@ const cityList = (venues: ReadonlyArray<{ city: string }>) => {
 		? `${cities.slice(0, -1).join(", ")} and ${cities[cities.length - 1]}`
 		: cities[0];
 };
-const metaTitle = "Halal Food Cyprus: Restaurants, Butcher & Kosher";
-const description = `Halal restaurants and a halal butcher in ${cityList(halalVenues)}, plus kosher outlets in Limassol. Each venue lists its source; confirm certification before you go.`;
+const metaTitle = "Halal Food in Cyprus: Restaurants and Halal Butcher by City";
+const description = `Where to find halal food in Cyprus: halal restaurants and a halal meat butcher with delivery in ${cityList(halalVenues)}, plus kosher shops in Limassol. Confirm certification before you go.`;
 
 export const metadata: Metadata = {
 	title: metaTitle,

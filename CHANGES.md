@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Search titles and descriptions rewritten for 5 pages with many Google impressions but a low click rate (Search Console 11 November to 8 December 2026): internet providers, GeSY registration, property management, halal food and kids camps. Each now names the searches people actually type (provider comparisons, GeSY portal login, apartment management, halal butcher, kids camps by city).
+
 - Pharmacies guide: title is now "Cyprus Medicine Price List, Antibiotics & Solpadeine" with a matching meta description, after the most shown searches in Search Console (9 November to 6 December 2026).
 - Ferry routes guide fact-checked (2 October 2026): the 2026 passenger ferry was the AF Marina (Scandro Holding), Limassol to Piraeus, 29 May to 1 September; Grimaldi Lines and other operators with no Cyprus route removed; fares, embarkation, pets and vehicles corrected from operator and ministry sources (`lib/facts/ferry.ts`); neutral note on ports in the north; title now "Cyprus Ferry Routes 2026: Limassol to Piraeus (Greece)".
 - Sponsored spots (Phase 5): the three units sold on /advertise/ are now built and placed: Featured at the top of each directory (after the filters), "Sponsored by" under the header of guides and topic hubs. They are configured in `lib/sponsors.ts` (empty, typed by slug, with start and end dates evaluated at build) and render nothing until a sponsor is added; links use rel="sponsored" and fire a `sponsor_click` GA4 event. Directories without a sponsor show a quiet "Want your business featured here?" link to /advertise/. How-to: `docs/sponsors.md`.
