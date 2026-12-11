@@ -22,7 +22,7 @@ export const SECTION_GUIDES: Record<string, ReadonlyArray<string>> = {
 	coworking: [],
 	"cyprus-influencers": [],
 	"ev-charging": [],
-	"expat-communities": ["expats-in-larnaca"],
+	"expat-communities": ["expats-in-larnaca", "cyprus-whatsapp-telegram-groups"],
 	"farmers-markets": ["home-cooking-ingredients"],
 	"fitness-wellness": [],
 	food: ["cypriot-cuisine-guide", "restaurant-reservations"],

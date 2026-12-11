@@ -18,10 +18,10 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | Money & paperwork | `/money-and-paperwork/` | 16 | 5 | 10 | 31 | 43 |
 | Food & shopping | `/food-and-shopping/` | 5 | 5 | 0 | 10 | 11 |
 | Family & schools | `/family-and-schools/` | 7 | 3 | 1 | 11 | 13 |
-| Community & leisure | `/community-and-leisure/` | 6 | 14 | 2 | 22 | 27 |
-| Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 46 |
+| Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
+| Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 47 |
 | Property | `/property/` | 9 | 2 | 5 | 16 | 16 |
-| **All** | | 84 | 37 | 31 | 152 | |
+| **All** | | 85 | 37 | 31 | 153 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -85,6 +85,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Cyprus Beach Guide: Best Beaches by District](/guides/beach-guide-by-district/) | Community & leisure |  |  |  |
 | [Cyprus Climate Month by Month: Seasonal Guide](/guides/climate-zones-seasonal/) | Community & leisure | Moving to Cyprus |  | Old category Environment; month-by-month living and what to do, so leisure first. |
 | [Cypriot Culture & Social Etiquette Guide](/guides/cultural-etiquette-guide/) | Community & leisure |  |  |  |
+| [Cyprus WhatsApp and Telegram Expat Groups: Which Ones Are Real](/guides/cyprus-whatsapp-telegram-groups/) | Community & leisure | Moving to Cyprus |  | Where expats talk online; also a first step after a move. |
 | [Expats in Larnaca: Groups, Clubs and an English Church](/guides/expats-in-larnaca/) | Community & leisure | Moving to Cyprus |  | Groups, clubs and church for newcomers in one city; also a first step after a move. |
 | [Hiking in Cyprus: Troodos, Akamas & Coastal Trails](/guides/hiking-trails-guide/) | Community & leisure |  |  |  |
 | [Learning Greek in Cyprus: Schools & Resources](/guides/language-learning-cyprus/) | Community & leisure |  |  |  |
