@@ -476,4 +476,120 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "cyprus-whatsapp-telegram-groups",
+		datePublished: "2026-12-11",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{
+				label: "Telegram: Українці на Кіпрі (@uacyprus)",
+				url: "https://t.me/uacyprus",
+			},
+			{
+				label: "Telegram: КИПР ЧАТ (@cyprus_chat)",
+				url: "https://t.me/cyprus_chat",
+			},
+			{
+				label: "Telegram: Кипр экспаты (@cyprus_expats)",
+				url: "https://t.me/cyprus_expats",
+			},
+			{
+				label: "Telegram: Лимасол | Limassol chat (@limassol_chat)",
+				url: "https://t.me/limassol_chat",
+			},
+			{
+				label: "Telegram: Пафос chat (@pafos_chat)",
+				url: "https://t.me/pafos_chat",
+			},
+			{
+				label: "Telegram: Ларнака chat (@larnaka_chat)",
+				url: "https://t.me/larnaka_chat",
+			},
+			{
+				label: "Telegram: Никосия chat (@nikosia_chat)",
+				url: "https://t.me/nikosia_chat",
+			},
+			{
+				label: "Telegram: Real Estate Cyprus (@arenda_limassol)",
+				url: "https://t.me/arenda_limassol",
+			},
+			{
+				label: "Telegram: Вакансии & Услуги & Кипр (@cyprusvacancies)",
+				url: "https://t.me/cyprusvacancies",
+			},
+			{
+				label: "Telegram: CY IT HR Vacancy (@cyithr)",
+				url: "https://t.me/s/cyithr",
+			},
+			{
+				label: "Telegram: Cyprus_iT (@cyprusit)",
+				url: "https://t.me/s/cyprusit",
+			},
+			{
+				label: "Telegram: Obiimy cultural center (@obiimy_cyprus)",
+				url: "https://t.me/s/obiimy_cyprus",
+			},
+			{
+				label: "GDG Cyprus (WhatsApp group link on its site)",
+				url: "https://gdgcyprus.dev",
+			},
+			{
+				label: "Sigmalive: police urge caution with online accommodation bookings (12 August 2026)",
+				url: "https://en.sigmalive.com/?p=77598",
+			},
+			{
+				label: "Politis: warning over property market scams (1 December 2025)",
+				url: "https://en.politis.com.cy/economy/economy-business-finance/971730/warning-over-property-market-scams",
+			},
+		],
+		category: "lifestyle",
+		title: "Cyprus WhatsApp and Telegram Expat Groups: Which Ones Are Real",
+		description:
+			"The biggest Telegram groups for expats in Cyprus with checked member counts, groups by city, housing and job channels, how to find WhatsApp groups and how to avoid rental scams.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "Most Cyprus expat groups on Telegram are in Russian or Ukrainian. The two biggest we found are Українці на Кіпрі (Ukrainians in Cyprus, about 24,800 members) and КИПР ЧАТ (Cyprus Chat, about 18,600 members). English speakers mostly use Facebook groups instead, which are listed in our expat community directory: /sections/expat-communities/\n\nWhatsApp groups in Cyprus are private and invite-only, with no public directory. You usually get added through a club, school, church, coworking space or employer.\n\nEvery group below was checked on its Telegram page on 11 December 2026, with the member count shown there. Counts change daily.",
+			},
+			{
+				heading: "Island-Wide Telegram Groups",
+				body: "Українці на Кіпрі (@uacyprus): the main Ukrainian community chat, about 24,800 members.\n\nКИПР ЧАТ (@cyprus_chat): a general Russian-language chat for people living in Cyprus, about 18,600 members.\n\nКипр экспаты (@cyprus_expats): a smaller Russian-language group for questions from people who live here, about 1,200 members. Tourist questions and adverts are not allowed.\n\nTo join, search the handle in Telegram or open t.me/ followed by the handle, for example t.me/uacyprus.",
+			},
+			{
+				heading: "Telegram Groups by City",
+				body: "Limassol: Лимасол | Limassol (@limassol_chat), chat, listings and events, about 400 members.\n\nPaphos: @pafos_chat, about 3,400 members. Larnaca: @larnaka_chat, about 3,100 members. Nicosia: @nikosia_chat, about 2,500 members. These three are general Russian-language chats run by the same chat network.\n\nFor Larnaca in English, see [expats in Larnaca](/guides/expats-in-larnaca/).",
+			},
+			{
+				heading: "Housing, Jobs and IT Channels",
+				body: "Rentals and sales: Real Estate Cyprus (@arenda_limassol), about 13,100 members, posts in Russian and English, mostly Limassol.\n\nJobs and services: Вакансии & Услуги & Кипр (@cyprusvacancies), about 540 members.\n\nIT jobs: CY IT HR Vacancy (@cyithr), about 21,900 subscribers, office and remote roles, mostly Limassol. IT community news: Cyprus_iT (@cyprusit), about 17,700 subscribers, in Russian.\n\nEvents for Ukrainians in Larnaca: Obiimy (@obiimy_cyprus), the channel of a Ukrainian cultural centre.",
+			},
+			{
+				heading: "WhatsApp Groups",
+				body: "There is no public list of Cyprus WhatsApp groups, and the invite links shared on link-collection websites are often dead, spam or adverts. The safer way in is through an organisation you already know: ask your child's school, your church, your coworking space, your sports club or your employer whether they run a group.\n\nSome groups publish their invite on their own website. For example, GDG Cyprus, the Google Developer Group for people working in tech, has a Join Our WhatsApp Group button on gdgcyprus.dev.\n\nClubs that welcome newcomers in person are in our expat community directory: /sections/expat-communities/",
+			},
+			{
+				heading: "Stay Safe in Rental Groups",
+				body: "Housing groups attract fake landlords. Cyprus Police have urged people to take particular caution with accommodation bookings made online and not to pay through links sent by message or email. The Council of Registration of Estate Agents has warned about fraudsters who advertised other people's homes for rent, took deposits and disappeared.\n\nBefore you pay anything, view the property in person or by live video, check who owns it, and pay a deposit only against a signed contract. More on finding a home: [long-term rentals](/sections/long-term-rentals/) and [moving from a short-term to a long-term rental](/guides/rental-transition-guide/).",
+			},
+		],
+		faqs: [
+			{
+				q: "Are there English-speaking Telegram groups for expats in Cyprus?",
+				a: "We found no large English-language general group. Cyprus Telegram groups are mostly Russian or Ukrainian. English speakers mainly use Facebook groups such as Expats in Cyprus and city groups for Limassol, Paphos and Larnaca.",
+			},
+			{
+				q: "What is the biggest Telegram group in Cyprus?",
+				a: "Of the expat groups we checked, Українці на Кіпрі (@uacyprus) is the biggest, with about 24,800 members on 11 December 2026, followed by КИПР ЧАТ (@cyprus_chat) with about 18,600.",
+			},
+			{
+				q: "How do I find WhatsApp groups in Cyprus?",
+				a: "WhatsApp groups are private, so there is no directory. Ask a school, church, club, coworking space or employer you are part of. Avoid invite links from link-collection websites.",
+			},
+			{
+				q: "Are rental posts in Telegram groups safe?",
+				a: "Some are scams. Never pay a deposit before you have seen the property, checked who owns it and signed a contract.",
+			},
+		],
+	},
 ];

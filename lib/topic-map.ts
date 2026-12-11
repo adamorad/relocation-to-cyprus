@@ -305,6 +305,11 @@ export const GUIDE_TOPICS = {
 	"retiring-in-cyprus": { topic: "moving-here" },
 	"moving-to-cyprus-from-uk": { topic: "moving-here" },
 	"moving-to-cyprus-from-israel": { topic: "moving-here" },
+	"cyprus-whatsapp-telegram-groups": {
+		topic: "community-and-leisure",
+		also: ["moving-here"],
+		why: "Where expats talk online; also a first step after a move.",
+	},
 	"expats-in-larnaca": {
 		topic: "community-and-leisure",
 		also: ["moving-here"],
