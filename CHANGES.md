@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- DESIGN.md brand kit at the repo root (Google design.md format): colors, type, spacing, radii, motion, voice and do's and don'ts, from globals.css and the live site. Design work for this site reads it first. Docs only, no site change.
 - IndexNow: after each production deploy a GitHub Action tells Bing (which feeds ChatGPT search) which pages changed. The build fingerprints every sitemap page (title, description, JSON-LD, text and links in the main area) into `out/indexnow-manifest.json`; the workflow `.github/workflows/indexnow.yml` compares the live manifest with the one from the last successful run and posts only new, changed or removed URLs. Key file: `public/aa37ab6a9ce394d27cebac2263043e83.txt`. Tests: `pnpm test:indexnow`.
 
 - Recycling guide: title is now "Recycling in Cyprus: Green Dot Bins, Collection Days, Glass" with a matching description. Click rate fell from about 2.4% to 1.4% from mid-November at a steady position 6; current searches name Green Dot and collection days.
