@@ -12,16 +12,16 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 
 | Topic | Hub | Guides | Directories | Tools | Total primary | Listed on hub (incl. secondary) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Health | `/health/` | 9 | 3 | 1 | 13 | 14 |
+| Health | `/health/` | 10 | 3 | 1 | 14 | 15 |
 | Getting around | `/getting-around/` | 8 | 1 | 2 | 11 | 11 |
 | Home & bills | `/home-and-bills/` | 9 | 3 | 3 | 15 | 19 |
-| Money & paperwork | `/money-and-paperwork/` | 16 | 5 | 10 | 31 | 43 |
+| Money & paperwork | `/money-and-paperwork/` | 16 | 5 | 10 | 31 | 44 |
 | Food & shopping | `/food-and-shopping/` | 5 | 5 | 0 | 10 | 11 |
 | Family & schools | `/family-and-schools/` | 7 | 3 | 1 | 11 | 13 |
 | Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
 | Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 47 |
 | Property | `/property/` | 9 | 2 | 5 | 16 | 16 |
-| **All** | | 86 | 37 | 31 | 154 | |
+| **All** | | 87 | 37 | 31 | 155 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -31,6 +31,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | --- | --- | --- | --- | --- |
 | [Air Quality & Allergens in Cyprus: Expat Guide](/guides/air-quality-allergens/) | Health | Home & bills |  | Old category Environment; the practical advice is about allergies and breathing. |
 | [Dentist Costs in Cyprus 2026: Prices and GeSY Cover](/guides/dental-care-guide/) | Health |  |  |  |
+| [Dental Insurance in Cyprus 2026: What GeSY and Private Plans Cover](/guides/dental-insurance-cyprus/) | Health | Money & paperwork |  |  |
 | [Ambulance Number Cyprus: Call 112 (Free) or 22887171](/guides/emergency-services-guide/) | Health |  |  |  |
 | [English-Speaking Therapists in Cyprus: How to Find and Check One](/guides/english-speaking-therapists-cyprus/) | Health |  |  |  |
 | [GeSY Portal Login and Registration: Cyprus 2026 Guide](/guides/gesy-registration-guide/) | Health | Money & paperwork |  |  |

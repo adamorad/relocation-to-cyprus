@@ -1693,7 +1693,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "Private dental insurance options",
-				body: "Private dental insurance in Cyprus is available but relatively limited compared to the UK market. Dental cover, where offered, is usually an optional extra on a general private health policy rather than a standalone product. Benefit levels, annual limits, excesses and waiting periods differ by insurer and plan, and we have not verified any insurer's current terms, so ask each insurer for its policy schedule before buying. Some clinics also run their own membership or discount plans; ask for the terms in writing. For anyone planning significant dental work, getting quotes from 2–3 clinics before committing is standard practice.",
+				body: "Private dental insurance in Cyprus is available but relatively limited compared to the UK market. Dental cover, where offered, is usually an optional extra on a general private health policy rather than a standalone product. Benefit levels, annual limits, excesses and waiting periods differ by insurer and plan; see our guide Dental Insurance in Cyprus 2026 for what three insurers' published tables of benefits include, and ask each insurer for its policy schedule before buying. Some clinics also run their own membership or discount plans; ask for the terms in writing. For anyone planning significant dental work, getting quotes from 2–3 clinics before committing is standard practice.",
 			},
 			{
 				heading: "Dental tourism context: Cyprus as a destination",
