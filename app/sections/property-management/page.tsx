@@ -10,8 +10,8 @@ import PropertyManagementClient from "./client";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
-const title = `Property Management Cyprus: ${PROPERTY_MANAGERS.length} Companies by City`;
-const description = `Property management in Cyprus: ${PROPERTY_MANAGERS.length} companies in Limassol, Paphos and Larnaca, what each offers, and what to check in a management agreement before you sign.`;
+const title = `Property and Apartment Management Cyprus: ${PROPERTY_MANAGERS.length} Companies`;
+const description = `Looking for a property or apartment manager in Cyprus? ${PROPERTY_MANAGERS.length} management companies in Limassol, Paphos and Larnaca compared: what each offers and what to check before you sign.`;
 
 export const metadata: Metadata = {
 	title,

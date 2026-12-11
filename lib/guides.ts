@@ -1506,9 +1506,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 		],
 		category: "healthcare",
-		title: "How to Register for GeSY in Cyprus (2026 Guide)",
+		title: "GeSY Portal Login and Registration: Cyprus 2026 Guide",
 		description:
-			"How to register for GeSY, Cyprus's public healthcare system: who can enrol, documents, and choosing a personal doctor.",
+			"Where to log in to the GeSY beneficiary portal, how to register step by step, get your beneficiary number and choose a personal doctor. Who can enrol.",
 		sections: [
 			{
 				heading: "Who must register and why it matters",
