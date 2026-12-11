@@ -20,7 +20,7 @@ const cityList = (venues: ReadonlyArray<{ city: string }>) => {
 		: cities[0];
 };
 const metaTitle = "Halal Food in Cyprus: Restaurants and Halal Butcher by City";
-const description = `Where to find halal food in Cyprus: halal restaurants and a halal meat butcher with delivery in ${cityList(halalVenues)}, plus kosher shops in Limassol. Confirm certification before you go.`;
+const description = `Where to find halal food in Cyprus: halal restaurants and a halal meat butcher with delivery in ${cityList(halalVenues)}, plus kosher shops and restaurants in Limassol. Confirm certification before you go.`;
 
 export const metadata: Metadata = {
 	title: metaTitle,
@@ -59,7 +59,7 @@ export default function HalalKosherPage() {
 				eyebrow: "Food & Dining",
 				title,
 				intro:
-					"Halal and kosher food in Cyprus for Muslim and Jewish residents. Every halal venue below has a current listing we checked on 2 October 2026: Syrian, Lebanese and Arabic halal kitchens in all four cities and a halal butcher in Paphos, plus the kosher outlets listed by Chabad of Limassol.",
+					"Halal and kosher food in Cyprus for Muslim and Jewish residents. Every halal venue below has a current listing we checked on 2 October 2026: Syrian, Lebanese and Arabic halal kitchens in all four cities and a halal butcher in Paphos, plus the kosher places listed by Chabad of Limassol, checked on 11 December 2026.",
 			}}
 			info={[
 				{
@@ -125,7 +125,7 @@ export default function HalalKosherPage() {
 							},
 							{
 								label: "Chabad of Limassol: kosher food",
-								url: "https://chabadlimassol.com/en/c/food/",
+								url: "https://chabadlimassol.com/kosher-in-limassol",
 							},
 						]}
 					/>
