@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New guide /guides/halal-kosher-food-cyprus/: the six kosher places Chabad of Limassol lists (and the one with a named supervisor), kosher supermarket tips from Chabad's guide, which halal venues say halal on their own pages, and what Regulation 1099/2009 says about religious slaughter. Read on 11 December 2026. No Cyprus halal certifier or Cyprus slaughter rules were found, and the guide says so. Links to the halal and kosher directory section.
+
 - New guide /guides/cyprus-tax-deadlines/: Cyprus tax deadlines for the end of 2026 and 2027 taken from the Tax Department's own calendar (gov.cy/mof-tax, entries in Greek) and its individual return page: the 2025 return (30 November 2026, with the page still showing 31 October), the 2026 return (Tax For All, statutory 31 July 2027, no calendar date yet), provisional tax and GHS instalments, Special Defence Contribution on foreign income, PAYE, VAT and the 2026 reform changes. No penalty amounts, because none were found on the pages read. Links to the tax filing calendar tool and the tax return filing guide, and the filing guide links back. Built for the 'cyprus tax deadlines' searches that only the calendar tool ranked for (about 335 impressions in 8 weeks at position 37, no click).
 
 - New guide /guides/best-mobile-providers-cyprus/: Cyta, Epic, Cablenet and Primetel monthly plans and prepaid SIMs compared on prices, contract length, connection and termination fees, speed caps, roaming and the ID you need, all read on the providers' own sites on 11 December 2026. Network coverage and independent speed tests are not covered. Links to the ISP comparison tool and the best internet providers guide. Built for 'best mobile provider cyprus' and 'cyprus sim card' searches.

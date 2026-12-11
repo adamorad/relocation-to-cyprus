@@ -16,12 +16,12 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | Getting around | `/getting-around/` | 8 | 1 | 2 | 11 | 11 |
 | Home & bills | `/home-and-bills/` | 10 | 3 | 3 | 16 | 20 |
 | Money & paperwork | `/money-and-paperwork/` | 17 | 5 | 10 | 32 | 45 |
-| Food & shopping | `/food-and-shopping/` | 5 | 5 | 0 | 10 | 11 |
+| Food & shopping | `/food-and-shopping/` | 6 | 5 | 0 | 11 | 12 |
 | Family & schools | `/family-and-schools/` | 7 | 3 | 1 | 11 | 13 |
 | Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
 | Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 47 |
 | Property | `/property/` | 10 | 2 | 5 | 17 | 17 |
-| **All** | | 90 | 37 | 31 | 158 | |
+| **All** | | 91 | 37 | 31 | 159 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -77,6 +77,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Coffee Culture in Cyprus: Freddo & Third Wave](/guides/coffee-culture-guide/) | Food & shopping | Community & leisure |  |  |
 | [Cypriot Food Culture: Eating Like a Local](/guides/cypriot-cuisine-guide/) | Food & shopping | Community & leisure |  |  |
 | [Food Delivery in Cyprus 2026: Wolt, Bolt Food, Foody](/guides/food-delivery-apps/) | Food & shopping |  |  |  |
+| [Halal and Kosher Food in Cyprus 2026: What the Venues Say and What to Ask](/guides/halal-kosher-food-cyprus/) | Food & shopping |  |  | Finding halal and kosher food; companion to the halal and kosher directory. |
 | [Finding International Ingredients in Cyprus](/guides/home-cooking-ingredients/) | Food & shopping |  |  |  |
 | [Booking Restaurants in Cyprus: How It Works](/guides/restaurant-reservations/) | Food & shopping | Community & leisure |  |  |
 | [Registering Your Child in Cyprus: School & ARC](/guides/child-registration-guide/) | Family & schools | Money & paperwork |  |  |

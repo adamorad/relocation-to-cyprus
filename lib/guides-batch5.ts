@@ -1172,4 +1172,104 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "halal-kosher-food-cyprus",
+		datePublished: "2026-12-11",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{
+				label: "Regulation (EC) No 1099/2009 on the protection of animals at the time of killing, EUR-Lex (Articles 4 and 26)",
+				url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1099",
+			},
+			{
+				label: "Chabad of Limassol: kosher restaurants and food",
+				url: "https://chabadlimassol.com/kosher-in-limassol",
+			},
+			{
+				label: "Chabad of Limassol: kosher supermarket guide",
+				url: "https://chabadlimassol.com/kosher-in-limassol/supermarket-guide",
+			},
+			{
+				label: "Chabad of Limassol: Allenby",
+				url: "https://chabadlimassol.com/kosher/allenby",
+			},
+			{
+				label: "Chabad of Limassol: Kosher Limassol (grocery)",
+				url: "https://chabadlimassol.com/kosher/kosher-limassol",
+			},
+			{
+				label: "Watar Ziryab (Larnaca): home page",
+				url: "https://www.watarziryab-cyprus.com/",
+			},
+			{
+				label: "Cairo Food Halal (Limassol) on Wolt",
+				url: "https://wolt.com/en/cyp/limassol/restaurant/cairo",
+			},
+			{
+				label: "Amir Butchery Halal (Paphos) on Wolt",
+				url: "https://wolt.com/en/cyp/paphos/venue/amir-butchery",
+			},
+			{
+				label: "Maqam Al-Sultan (Larnaca): home page",
+				url: "https://maqamalsultan.com/",
+			},
+			{
+				label: "ZAATAR Food Arts (Ayia Napa): home page",
+				url: "https://www.zaatarfoodarts.com/",
+			},
+		],
+		category: "lifestyle",
+		title: "Halal and Kosher Food in Cyprus 2026: What the Venues Say and What to Ask",
+		description:
+			"Halal and kosher food in Cyprus: the kosher restaurants and grocery Chabad of Limassol lists and who supervises them, which halal venues say so themselves, and what to ask before you eat.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "Kosher food in Cyprus is concentrated in Limassol. Chabad of Limassol lists six kosher places on its own pages: a grocery, restaurants and a deli, and it names the supervisor for only one of them (Allenby). Halal food is mostly Arabic, Lebanese and Syrian restaurants and butchers in Limassol, Larnaca, Paphos and Ayia Napa. We found no Cyprus halal certifier named on any page we read, so halal status comes from the venue's own word.\n\nThis guide was built from the venues' own pages and Chabad of Limassol's pages, read on 11 December 2026, plus the EU slaughter regulation on EUR-Lex. It does not rate food quality, and we did not visit or taste anything. For a full list by city, use our [halal and kosher directory](/sections/halal-kosher/).",
+			},
+			{
+				heading: "Kosher in Limassol: What Chabad Lists",
+				body: "Chabad of Limassol keeps a page of kosher establishments in Limassol, each with a kosher level and an address. Here is what the pages say, as read on 11 December 2026:\n\nAllenby, Porfyriou Dikaiou 5. A meat and fish restaurant at the Mehadrin level, the stricter standard. The page names Rabbi Yair Baitz as supervisor, gives Chabad Limassol as the certification and links a kosher certificate. Phone +357 25363770. It lists no reservations, walk-in only.\n\nKosher Limassol, Porfuriou Dikaiou 5. A kosher grocery at the Mehadrin level that sells challah, dairy, meat, pantry staples and holiday specials, with delivery on Wolt. Phone +357 95 167764. The page does not name a supervisor.\n\nMoses Kosher, Theklas Lysioti 23. One family-style restaurant with two entries: a dairy one at the Mehadrin level and a meat one at the standard level. Phone +357 94 624103.\n\nAsado kosher, Dimitri Mitropoulou 10. A kosher meat restaurant with grilled steaks, burgers and Israeli dishes, at the standard level. Phone +357 99 774414.\n\nDelicateso, Georgiou Griva Digeni 5. A kosher meat deli with sandwiches, salads and meals, at the standard level. Phone +357 99 991225.\n\nHoni Poke & Sushi Makariou, Archbishop Makarios III Avenue 201, shop E. Kosher poke bowls and sushi, at the standard level, with delivery and takeaway. Phone +357 70 000221.\n\nChabad describes the standard level as \"standard rabbinic supervision\" and Mehadrin as the stricter standard. Except for Allenby, the pages we read do not say which rabbi or body supervises each place, so ask Chabad if that matters to you. The pages also show opening hours for some places, with Shabbat closed. Hours change, so check before a trip.",
+			},
+			{
+				heading: "Kosher Shopping and Packaged Food",
+				body: "Chabad's supermarket guide says Cyprus has no local kosher-certified factories, and that Limassol's larger supermarkets carry imported certified products. It names Alphamega (the largest kosher-friendly selection, with an Israeli and imports aisle), Sklavenitis (European kosher biscuits and chocolates, with a check of the bottle for olive oil) and Papantoniou (Israeli imports with Rabbanut or Badatz marks).\n\nIts rules of thumb: for processed food, look for a recognised certifier's symbol on the pack, such as OU, OK, Star-K, KLBD, Badatz or the Israeli Rabbanut. A plain letter K on its own is not a certification. Supermarket own brands are almost never certified. Stock changes week to week, and manufacturers can drop a certification without notice, so check the current pack. Chabad invites people to send a photo of a label on WhatsApp before buying.",
+			},
+			{
+				heading: "Halal: What the Venues Say Themselves",
+				body: "We could not find a Cyprus halal certifier named on any venue page, so treat every halal claim below as the venue's own statement, not a certificate we have seen.\n\nWatar Ziryab, Larnaca. Its own home page calls itself the \"Best Halal Restaurant in Cyprus\" and says it serves halal food. It also describes Middle Eastern and Lebanese cooking.\n\nCairo Food Halal, Limassol. Halal is in the trading name on Wolt, where it is listed as an Arabic restaurant at 189 Christodoulou Chatzipavlou Street.\n\nAmir Butchery Halal, Paphos. Halal is in the trading name on Wolt, where it is listed as a meat and fish store at Arch. Makariou III Avenue 1e, with delivery.\n\nSome venues in our directory do not say halal on their own home pages. We read the home pages of the Syrian Restaurant in Limassol, Maqam Al-Sultan in Larnaca and ZAATAR Food Arts in Ayia Napa and found no halal statement on them. Our directory lists them from third-party listings, and the Maqam Al-Sultan directory entry notes that the staff gave a verbal assurance. For these, ask the staff directly.\n\nAlcohol is served at some restaurants that cook Arabic food, and the pages we read do not say which. If that matters, ask when you book.",
+			},
+			{
+				heading: "What the EU Rules Say About Religious Slaughter",
+				body: "Under EU Regulation 1099/2009, animals must be stunned before slaughter. Article 4(4) says that for animals killed under religious rites, the stunning requirement does not apply if the slaughter takes place in a slaughterhouse. Article 26(2)(c) lets each member state adopt stricter national rules for religious slaughter. We did not find or read Cyprus's own rules, so we cannot say what Cyprus requires. If the source of the meat matters to you, ask the butcher or restaurant where the animals were slaughtered and who supervised it.",
+			},
+			{
+				heading: "What to Ask Before You Eat",
+				body: "For kosher: which supervisor or rabbi certifies the place, whether the certificate is current, and whether the kitchen is meat or dairy. Ask Chabad of Limassol if you need to know who stands behind a venue, because most of its pages do not say.\n\nFor halal: whether the meat itself is halal, who supplies it, and whether there is any certificate they can show. A halal name or a halal statement on a home page is not the same as a certificate, and we found no certifier named on the pages we read.\n\nFor both: confirm opening hours and delivery on the day, because the pages we read can be out of date. Our directory lists places we could find, and it is not an endorsement.",
+			},
+			{
+				heading: "Beyond Limassol",
+				body: "The kosher places Chabad lists are all in Limassol. We found no kosher venue page for Larnaca, Paphos or Ayia Napa. The halal venues we found are in Limassol, Larnaca, Paphos and Ayia Napa. For groceries, our [international grocery guide](/sections/international-grocery/) covers where to find imported food, and our [religious services section](/sections/religious-services/) lists places of worship.",
+			},
+		],
+		faqs: [
+			{
+				q: "Where can I find kosher food in Cyprus?",
+				a: "Chabad of Limassol lists six kosher places in Limassol: the grocery Kosher Limassol, the restaurants Allenby, Moses Kosher, Asado kosher, Honi Poke & Sushi, and the deli Delicateso. Their pages name a supervisor only for Allenby (Rabbi Yair Baitz). We found no kosher venue page outside Limassol.",
+			},
+			{
+				q: "Is there kosher food in the supermarkets?",
+				a: "Chabad's supermarket guide says Alphamega, Sklavenitis and Papantoniou in Limassol carry imported certified products, and that Cyprus has no local kosher-certified factories. Check each pack for a recognised certifier's symbol, because a plain K is not a certification and stock changes.",
+			},
+			{
+				q: "Is halal food certified in Cyprus?",
+				a: "We found no Cyprus halal certifier named on any page we read. Watar Ziryab in Larnaca says on its own site that it serves halal food, and two Wolt listings carry halal in their names. That is the venue's own statement, so ask whether they have a certificate.",
+			},
+			{
+				q: "Does EU law require animals to be stunned before slaughter?",
+				a: "Yes, Regulation 1099/2009 requires stunning, but Article 4(4) exempts slaughter under religious rites if it takes place in a slaughterhouse. Article 26 lets member states add stricter national rules. We did not read Cyprus's own rules.",
+			},
+		],
+	},
 ];
