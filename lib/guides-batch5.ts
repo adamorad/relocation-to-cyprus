@@ -951,6 +951,14 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		lastChecked: "2026-12-11",
 		sources: [
 			{
+				label: "Tax Department: default interest, monetary charges, administrative fines and additional tax, direct taxation (Greek)",
+				url: "https://www.gov.cy/mof-tax/documents/tokos-yperimerias-chrimatikes-epivarynseis-dioikitika-prostima-prosthetos-foros/tokos-yperimerias-chrimatikes-epivarynseis-dioikitika-prostima-prosthetos-foros-amesis-forologias/",
+			},
+			{
+				label: "Tax Department: default interest, general information (English)",
+				url: "https://www.gov.cy/mof-tax/en/documents/default-interest-monetary-charges-administrative-fines-additional-tax/default-interest-monetary-charges-administrative-fines-additional-tax-general-information/",
+			},
+			{
 				label: "Tax Department: Calendar of deadlines (event pages are in Greek)",
 				url: "https://www.gov.cy/mof-tax/en/calendar/",
 			},
@@ -1002,7 +1010,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 			{
 				heading: "Individual Income Tax Return",
-				body: "By law the deadline for a return is 31 July of the following year (Article 5 of the Tax Assessment and Collection Law). The Council of Ministers can extend it by decree on the Tax Commissioner's recommendation (Article 13(1)), and it often does. The Department's return page lists these deadlines: tax year 2024, 15 October 2025; 2023, 30 November 2024; 2022, 31 October 2023; 2021, 31 August 2022.\n\nTax year 2025: the calendar lists 30 November 2026 for the individual return, and the same date for self-employed people who do not need audited accounts. The return page itself still says 31 October 2026, so the calendar entry, which was updated on 6 November 2026, is the later one. Both dates have passed. If you have not filed the 2025 return, file now through TAXISnet. This guide does not give a penalty amount, because we did not find one on the Department's pages we read, so ask the Department or an accountant. Before the 2026 reform you had to file for 2025 if your gross income was over €19,500.\n\nTax year 2026: the return is filed only on the new Tax For All platform. The statutory date is 31 July 2027 unless it is extended, and the calendar has no 2027 date for it yet. Since 2026 you must file if you are a Cyprus tax resident with taxable income, or if you are a resident aged 25 to 70, even with no income. Residents under 25 or over 70 with no income do not have to file.",
+				body: "By law the deadline for a return is 31 July of the following year (Article 5 of the Tax Assessment and Collection Law). The Council of Ministers can extend it by decree on the Tax Commissioner's recommendation (Article 13(1)), and it often does. The Department's return page lists these deadlines: tax year 2024, 15 October 2025; 2023, 30 November 2024; 2022, 31 October 2023; 2021, 31 August 2022.\n\nTax year 2025: the calendar lists 30 November 2026 for the individual return, and the same date for self-employed people who do not need audited accounts. The return page itself still says 31 October 2026, so the calendar entry, which was updated on 6 November 2026, is the later one. Both dates have passed. If you have not filed the 2025 return, file now through TAXISnet. The fines and interest the Department lists are in the penalties section below. Before the 2026 reform you had to file for 2025 if your gross income was over €19,500.\n\nTax year 2026: the return is filed only on the new Tax For All platform. The statutory date is 31 July 2027 unless it is extended, and the calendar has no 2027 date for it yet. Since 2026 you must file if you are a Cyprus tax resident with taxable income, or if you are a resident aged 25 to 70, even with no income. Residents under 25 or over 70 with no income do not have to file.",
 			},
 			{
 				heading: "Self-Employed and People With Audited Accounts",
@@ -1021,6 +1029,10 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				body: "Employers file a monthly PAYE return by the last day of the following month, for example 30 November 2026 for October, 31 December 2026 for November and 31 January 2027 for December. The annual PAYE return for 2025 was due 30 November 2026, and the one for 2026 is due 31 March 2027.\n\nVAT returns are quarterly and the payment is due with the return. The calendar lists most quarters for the 10th of the month, for example 10 December 2026 for August to October 2026, and a few for the 20th, for example 20 January 2026. No 2027 VAT dates are published yet, so check the calendar for yours.",
 			},
 			{
+				heading: "Penalties and Interest for Late Filing or Payment",
+				body: "The Tax Department lists its fines, charges and interest on one page for direct taxes. The page is in Greek and was read on 11 December 2026. It lists the amounts in two periods, up to 31 December 2025 and from 1 January 2026, and does not say which one applies to a 2025 return filed now, so confirm with the Department.\n\nLate return (personal income tax): a fine of €100 up to 31 December 2025, and €150 for an individual from 1 January 2026. If you still do not file after the Department sends a notice, the fine is €100 or €200 up to 31 December 2025 and €300 for an individual from 1 January 2026. The fine is not charged if you file by a later deadline the Tax Commissioner announced publicly. The conditions and exceptions are in Article 50A of Law 4/1978.\n\nLate payment of tax: a 5% charge, and another 5% if it is still unpaid after two months.\n\nDefault interest: the Single Public Default Rate is 3.50% a year from 1 January 2026. It applies where the tax law provides for it, and some taxes have their own rate or charge. The rate was 5.50% in 2025 and 5.00% in 2024.\n\nEmployers: tax withheld under PAYE but not paid carries interest after one month from the end of the month of withholding, plus 1% for each month of delay. Late health contributions withheld and paid through the Department carry 1% a month plus interest.",
+			},
+			{
 				heading: "Dates at a Glance",
 				body: "31 December 2026: second provisional tax instalment; provisional GHS for the second half of 2026 (self-employed); SDC on foreign rent, dividends and interest for July to December 2026; PAYE for November 2026.\n\n31 January 2027: PAYE for December 2026.\n\n28 February 2027: company return (TF4) and individual return with accounts (TF1Log) for 2024.\n\n31 March 2027: annual PAYE return for 2026; individual return for 2025 for people with audited accounts.\n\n31 July 2027: statutory deadline for the 2026 individual return, unless extended. Not yet in the calendar.\n\nDates move: the Council of Ministers extends return deadlines most years, so check gov.cy/mof-tax before you rely on any date here.",
 			},
@@ -1036,7 +1048,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 			{
 				q: "Can I still file my 2025 Cyprus tax return?",
-				a: "Yes, you can still file it, but the deadline was 30 November 2026 and has passed. The Tax Department's return page still showed 31 October 2026. Ask the Department or an accountant what penalty and interest apply.",
+				a: "Yes, you can still file it, but the deadline was 30 November 2026 and has passed. The Tax Department's return page still showed 31 October 2026. The Department lists a fine for a late return and interest and a charge on late payment, set out in the penalties section of this guide. It does not say which amount applies to a 2025 return filed now, so confirm with the Department.",
 			},
 			{
 				q: "When is provisional tax due in Cyprus?",
