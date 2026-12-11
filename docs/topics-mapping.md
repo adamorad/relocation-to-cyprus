@@ -50,7 +50,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Short-Term to Long-Term Rental in Cyprus](/guides/rental-transition-guide/) | Home & bills | Moving to Cyprus |  | Old category Property; it is about renting a home, not buying. |
 | [Solar Panels in Cyprus: Self-Consumption Rules & Costs](/guides/solar-energy-guide/) | Home & bills |  |  | Old category Environment; it is about cutting the electricity bill. |
 | [Cyprus Utilities Setup 2026: Electricity & Water](/guides/utilities-setup-guide/) | Home & bills |  |  |  |
-| [Recycling in Cyprus: Bins, Drop-Offs and What Goes Where](/guides/waste-recycling-guide/) | Home & bills | Community & leisure |  | Bins and collections are a household chore; also covers sustainable living (Beyond the bins). |
+| [Recycling in Cyprus: Green Dot Bins, Collection Days, Glass](/guides/waste-recycling-guide/) | Home & bills | Community & leisure |  | Bins and collections are a household chore; also covers sustainable living (Beyond the bins). |
 | [Water Quality & Scarcity in Cyprus: Key Facts](/guides/water-quality-scarcity/) | Home & bills |  |  | Old category Environment; tap water, filters and supply at home. |
 | [Wildfire Risk in Cyprus: How to Prepare](/guides/wildfire-risk-guide/) | Home & bills |  |  | Old category Environment; preparing the home, alerts and insurance. |
 | [Opening a Bank Account in Cyprus 2026](/guides/banking-in-cyprus/) | Money & paperwork |  |  |  |

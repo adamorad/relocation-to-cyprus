@@ -2459,9 +2459,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		datePublished: "2026-05-29",
 		dateModified: "2026-10-01",
 		category: "environment",
-		title: "Recycling in Cyprus: Bins, Drop-Offs and What Goes Where",
+		title: "Recycling in Cyprus: Green Dot Bins, Collection Days, Glass",
 		description:
-			"How recycling works in Cyprus: what goes in the blue bin, where glass goes, and where to drop off electronics, batteries and textiles.",
+			"Green Dot recycling in Cyprus: what goes in the blue bin, how to find your collection day, where glass goes, and Green Point drop-offs for bulky items and electronics.",
 		sections: [
 			{
 				heading: "Kerbside bins: what goes where",

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Recycling guide: title is now "Recycling in Cyprus: Green Dot Bins, Collection Days, Glass" with a matching description. Click rate fell from about 2.4% to 1.4% from mid-November at a steady position 6; current searches name Green Dot and collection days.
+
 - Search titles and descriptions rewritten for 5 pages with many Google impressions but a low click rate (Search Console 11 November to 8 December 2026): internet providers, GeSY registration, property management, halal food and kids camps. Each now names the searches people actually type (provider comparisons, GeSY portal login, apartment management, halal butcher, kids camps by city).
 
 - Pharmacies guide: title is now "Cyprus Medicine Price List, Antibiotics & Solpadeine" with a matching meta description, after the most shown searches in Search Console (9 November to 6 December 2026).
