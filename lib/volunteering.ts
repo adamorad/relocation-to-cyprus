@@ -112,14 +112,6 @@ export const VOLUNTEER_ORGS: ReadonlyArray<VolunteerOrg> = [
     why: "Paphos's main animal welfare charity. Runs a busy rehoming centre and relies heavily on volunteer dog walkers, cat socialisation helpers, and event assistants. Long-established British expat volunteer base — excellent for newcomers to Paphos looking to integrate.",
     website: "https://pawsdogshelter.com",
   },
-  {
-    name: "Larnaca Animal Welfare (LAW)",
-    city: "Larnaca",
-    focus: "animals",
-    languages: ["English", "Greek"],
-    timeCommitment: "ad-hoc",
-    why: "Community group focused on the large stray cat and dog population in the Larnaca area. Volunteers assist with TNR (trap-neuter-return) programmes, temporary fostering, and rehoming events. Good for expats who want flexible, practical animal welfare work.",
-  },
 
   // ── Environment ──────────────────────────────────────────────────────────
   {
