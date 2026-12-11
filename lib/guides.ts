@@ -1925,7 +1925,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "ferry-routes-guide",
 		datePublished: "2026-05-29",
-		dateModified: "2026-10-02",
+		dateModified: "2026-12-11",
 		lastChecked: "2026-10-02",
 		sources: FERRY_SOURCES,
 		category: "transport",
@@ -1933,6 +1933,10 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		description:
 			"We found no published 2026 ferry from Cyprus to Egypt or Israel. The only route is Limassol to Piraeus, summer only. Fares, cars and 2027 status.",
 		sections: [
+			{
+				heading: "Short answer",
+				body: `The only scheduled passenger ferry from the Republic of Cyprus is the summer link between Limassol and Piraeus (Athens), run by ${FERRY_OPERATOR} on the ${FERRY_VESSEL}. In 2026 it sailed from ${FERRY_2026_FIRST} to ${FERRY_2026_LAST}, took about ${FERRY_CROSSING_HOURS} hours each way, and cost from ${eur(FERRY_ADULT_ONE_WAY.seat)} for a seat and ${eur(FERRY_VEHICLE_ONE_WAY.car)} for a car, one way. There is no winter service, and we found no published passenger ferry to Egypt, Israel or Lebanon. On 11 December 2026 the operator's site still showed only the 2026 season; in 2026 the dates were announced on 16 April.\n\nNext step: outside summer, flying is the only way off the island, so compare routes with the [flight connectivity tool](/tools/flight-connectivity/). Moving with a pet? Read the [pet import guide](/guides/moving-to-cyprus-with-pets/) first.`,
+			},
 			{
 				heading: "The state of Cyprus ferry services",
 				body: `Cyprus is an island, and for most residents flying is the normal way off it. In 2026 the only scheduled passenger ferry from the Republic of Cyprus was the seasonal link between Limassol and Piraeus (the port of Athens), set up by the Republic of Cyprus and announced each year by the Shipping Deputy Ministry. It ran for its fifth year in 2026, operated by ${FERRY_OPERATOR} with the ship ${FERRY_VESSEL}. It is a summer-only route: the first sailing left Limassol on ${FERRY_2026_FIRST} and the last left Piraeus on ${FERRY_2026_LAST}. There is no winter service, so from September until the next season starts there is no passenger ferry between Cyprus and Greece. The ship sails direct between Limassol and Piraeus with no calls in Crete or anywhere else, and there is no scheduled passenger ferry from Larnaca port. Cruise ships do call at Limassol, but those are holidays sold by cruise lines, not point-to-point transport.\n\nPlanning for 2027: the route is confirmed year by year, and at the time of checking (October 2026) the operator's website showed only the 2026 schedule. Watch for the Shipping Deputy Ministry's announcement in spring (in 2026 it came on 16 April, and bookings opened on ${FERRY_2026_BOOKINGS_OPENED}) and check the timetable and price list at scandroholding.com. The ship, dates and fares can all change from one year to the next.`,
@@ -2886,7 +2890,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "long-term-car-rental-cyprus",
 		datePublished: "2026-06-18",
-		dateModified: "2026-10-02",
+		dateModified: "2026-12-11",
 		lastChecked: "2026-10-02",
 		sources: [
 			HT_SRC.astra,
@@ -2902,6 +2906,10 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		description:
 			"Long term car rental in Cyprus from about €450/month: provider rates, what is included, deposits and contract checks for Paphos, Limassol and Larnaca.",
 		sections: [
+			{
+				heading: "Short answer",
+				body: "Long-term car rental in Cyprus starts at about €450 a month for an economy car (MAS Cars, Priority Rentals) and about €680 for a small SUV (MAS Cars), going by the prices providers publish on their own pages (checked 2 October 2026). Before you sign, check three things: whether the price includes 19% VAT, the monthly mileage limit (Priority Rentals and Hertz allow 2,000 km), and the deposit, which ranges from €300 (Infinite Car Rentals) to an advance of three months' rent (Hertz, 12-month rentals).\n\nNext step: ask two or three providers for a written quote on the same terms (mileage, excess, VAT). Staying longer than a year? Compare with [buying and registering a car](/guides/car-import-registration/).",
+			},
 			{
 				heading:
 					"Monthly car rental vs daily hire: they are different products",
