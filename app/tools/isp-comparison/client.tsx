@@ -1,21 +1,13 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { Badge } from "@/components/ui/Badge";
 import { ChipGroup } from "@/components/ui/Chip";
 import { DataTable } from "@/components/ui/DataTable";
 
-type CoverageCity =
-	| "Limassol"
-	| "Paphos"
-	| "Larnaca"
-	| "Ayia Napa"
-	| "Island-wide";
-
 type BroadbandISP = {
 	name: string;
 	type: "fibre" | "cable";
-	coverage: CoverageCity[];
 	englishSupport: boolean;
 	notes: string;
 	website: string;
@@ -23,96 +15,68 @@ type BroadbandISP = {
 
 type MobileCarrier = {
 	name: string;
-	unlimitedDataPlan: number; // €/mo
-	prepay10GBCost: number; // €
-	coverage: number; // percent
-	eSIM: boolean;
-	internationalRoaming: boolean;
 	notes: string;
 	website: string;
 };
 
 const BROADBAND: BroadbandISP[] = [
 	{
-		name: "Cyta (Cytanet)",
+		name: "Cyta",
 		type: "fibre",
-		coverage: ["Limassol", "Paphos", "Larnaca", "Ayia Napa"],
 		englishSupport: true,
 		notes:
-			"State-owned incumbent. Largest coverage including rural areas. VDSL widely available; FTTH (fibre-to-the-home) rolling out fast in urban centres. Reliable customer service with English support. Bundle discounts available with Cyta mobile (MTN partnership).",
+			"State-owned incumbent. Sells fibre to the home from 200 Mbps to 2 Gbps, plus TV (Cytavision) and mobile. Has its own fibre availability checker. Cyta is a separate company from Epic.",
 		website: "https://www.cyta.com.cy",
 	},
 	{
 		name: "Epic",
 		type: "fibre",
-		coverage: ["Limassol", "Paphos", "Larnaca"],
 		englishSupport: true,
 		notes:
-			"Private telecoms company offering competitive fibre speeds in major cities. Generally regarded as slightly more agile than Cyta on pricing and customer support. Strong presence in Limassol. FTTH available in urban areas. No Ayia Napa coverage. Bundle with Epic mobile for additional savings.",
+			"Formerly MTN Cyprus, renamed Epic in 2019. Separate from Cyta. Sells fibre, mobile and TV, with bundle discounts if you take mobile as well.",
 		website: "https://www.epic.com.cy",
 	},
 	{
 		name: "Primetel",
 		type: "fibre",
-		coverage: ["Limassol", "Larnaca"],
 		englishSupport: true,
 		notes:
-			"Third-largest provider, operating in the main cities only. TV bundle (Primetel TV) popular with expat households wanting international channels. Fibre coverage more limited than Cyta or Epic; check availability at your specific address before signing.",
+			"Sells fibre to the home and gives a discount to its mobile customers. Check availability at your specific address before signing.",
 		website: "https://www.primetel.com.cy",
 	},
 	{
 		name: "Cablenet",
 		type: "cable",
-		coverage: ["Limassol", "Paphos", "Larnaca", "Ayia Napa"],
 		englishSupport: true,
 		notes:
-			"Cable-based provider (DOCSIS 3.1) with an island-wide network including tourist areas. Upload speeds are asymmetric on the cable technology (lower than download).",
+			"Cable-based network (DOCSIS), so upload speeds are much lower than fibre. Also sells 5G mobile and TV. Has its own coverage checker.",
 		website: "https://www.cablenet.com.cy",
 	},
 ];
 
 const MOBILE: MobileCarrier[] = [
 	{
-		name: "Cyta (MTN Cyprus)",
-		unlimitedDataPlan: 22,
-		prepay10GBCost: 12,
-		coverage: 98,
-		eSIM: true,
-		internationalRoaming: true,
+		name: "Cyta",
 		notes:
-			"Largest network coverage including rural and mountain areas. The Cyta and MTN networks are now operated together. Best for those spending time outside the main cities. Unlimited plans start at €22/mo; family plans available. Good roaming across EU (standard EU roaming rules apply). eSIM available.",
-		website: "https://www.mtn.com.cy",
+			"Sells mobile alongside its home internet and TV. Cyta is not the same company as Epic (the former MTN Cyprus).",
+		website: "https://www.cyta.com.cy",
 	},
 	{
 		name: "Epic",
-		unlimitedDataPlan: 20,
-		prepay10GBCost: 10,
-		coverage: 95,
-		eSIM: true,
-		internationalRoaming: true,
 		notes:
-			"Strong urban coverage with competitive pricing. The cheapest unlimited data option at €20/mo. Slightly lower rural coverage than Cyta/MTN. 5G available in parts of Limassol. eSIM available. EU roaming included. Popular among expats for value-for-money.",
+			"Formerly MTN Cyprus, renamed Epic in 2019. Sells mobile plans and bundles them with fibre and TV.",
 		website: "https://www.epic.com.cy",
 	},
 	{
-		name: "Primetel Mobile",
-		unlimitedDataPlan: 25,
-		prepay10GBCost: 15,
-		coverage: 90,
-		eSIM: false,
-		internationalRoaming: true,
-		notes:
-			"Smallest of the three mobile operators. Coverage focused on urban areas and main roads; gaps in rural and mountain areas. No eSIM currently. Better known for broadband than mobile. Worth considering for bundle deals if you are already using Primetel broadband. EU roaming included.",
+		name: "Cablenet",
+		notes: "Sells 5G mobile plans and TV as well as cable internet.",
+		website: "https://www.cablenet.com.cy",
+	},
+	{
+		name: "Primetel",
+		notes: "Gives a discount on home internet to its mobile customers.",
 		website: "https://www.primetel.com.cy",
 	},
-];
-
-const COVERAGE_CITIES: CoverageCity[] = [
-	"Limassol",
-	"Paphos",
-	"Larnaca",
-	"Ayia Napa",
-	"Island-wide",
 ];
 
 const TYPE_LABEL = {
@@ -122,16 +86,6 @@ const TYPE_LABEL = {
 
 export default function ISPComparisonPage() {
 	const [tab, setTab] = useState<"broadband" | "mobile">("broadband");
-	const [cityFilter, setCityFilter] = useState<CoverageCity | "all">("all");
-
-	const filteredBroadband = useMemo(() => {
-		if (cityFilter === "all" || cityFilter === "Island-wide") return BROADBAND;
-		return BROADBAND.filter(
-			(isp) =>
-				isp.coverage.includes(cityFilter) ||
-				isp.coverage.includes("Island-wide"),
-		);
-	}, [cityFilter]);
 
 	const providerLink = (name: string, website: string) => (
 		<a
@@ -159,25 +113,13 @@ export default function ISPComparisonPage() {
 
 			{tab === "broadband" && (
 				<>
-					<ChipGroup
-						label="Filter by city coverage"
-						options={[
-							{ value: "all" as const, label: "All areas" },
-							...COVERAGE_CITIES.filter((c) => c !== "Island-wide").map(
-								(c) => ({ value: c, label: c }),
-							),
-						]}
-						value={cityFilter}
-						onChange={setCityFilter}
-					/>
-
 					<h2 className="text-xl font-semibold text-ink">
 						Fastest home internet in Cyprus: 1 Gbps plans compared
 					</h2>
 					<p className="text-sm leading-relaxed text-muted">
-						Speeds, prices and contract terms change often and depend on
-						bundles and promotions, so this page does not quote them. Use the
-						links below to see current plans on each provider site.
+						Speeds, prices and contract terms change often and depend on bundles
+						and promotions, so this page does not quote them. Use the links
+						below to see current plans on each provider site.
 					</p>
 					<DataTable
 						caption="Home broadband providers in Cyprus"
@@ -189,13 +131,8 @@ export default function ISPComparisonPage() {
 							{ header: "Current plans and prices" },
 							{ header: "English" },
 						]}
-						rows={filteredBroadband.map((isp) => [
-							<>
-								{providerLink(isp.name, isp.website)}
-								<span className="mt-0.5 block text-xs font-normal text-muted">
-									{isp.coverage.join(", ")}
-								</span>
-							</>,
+						rows={BROADBAND.map((isp) => [
+							providerLink(isp.name, isp.website),
 							<Badge key="t">{TYPE_LABEL[isp.type]}</Badge>,
 							<a
 								key="l"
@@ -219,7 +156,7 @@ export default function ISPComparisonPage() {
 						signing.
 					</p>
 					<div className="space-y-4">
-						{filteredBroadband.map((isp) => (
+						{BROADBAND.map((isp) => (
 							<div
 								key={isp.name}
 								className="rounded-card border border-line bg-white p-4"
@@ -244,21 +181,19 @@ export default function ISPComparisonPage() {
 						zebra
 						columns={[
 							{ header: "Carrier" },
-							{ header: "Unlimited plan", align: "right" },
-							{ header: "Prepay 10 GB", align: "right" },
-							{ header: "Coverage", align: "right" },
-							{ header: "eSIM" },
-							{ header: "EU roaming" },
+							{ header: "Current plans and prices" },
 						]}
 						rows={MOBILE.map((c) => [
 							providerLink(c.name, c.website),
-							<span key="p" className="font-bold text-primary-hover">
-								€{c.unlimitedDataPlan}/mo
-							</span>,
-							`€${c.prepay10GBCost}`,
-							`${c.coverage}%`,
-							c.eSIM ? "Yes" : "No",
-							c.internationalRoaming ? "Yes" : "No",
+							<a
+								key="l"
+								href={c.website}
+								target="_blank"
+								rel="noopener noreferrer"
+								className="text-primary hover:underline"
+							>
+								Check plans
+							</a>,
 						])}
 					/>
 
