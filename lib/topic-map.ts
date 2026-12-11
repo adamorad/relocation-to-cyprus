@@ -184,6 +184,7 @@ export const GUIDE_TOPICS = {
 		why: "How tax works for residents day to day, including non-dom status; also a moving decision.",
 	},
 	"cyprus-tax-return-filing": { topic: "money-and-paperwork" },
+	"cyprus-tax-deadlines": { topic: "money-and-paperwork" },
 	"self-employed-tax-cyprus": { topic: "money-and-paperwork" },
 	"vat-registration-guide": { topic: "money-and-paperwork" },
 	"crypto-tax-cyprus": { topic: "money-and-paperwork" },

@@ -15,13 +15,13 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | Health | `/health/` | 10 | 3 | 1 | 14 | 15 |
 | Getting around | `/getting-around/` | 8 | 1 | 2 | 11 | 11 |
 | Home & bills | `/home-and-bills/` | 10 | 3 | 3 | 16 | 20 |
-| Money & paperwork | `/money-and-paperwork/` | 16 | 5 | 10 | 31 | 44 |
+| Money & paperwork | `/money-and-paperwork/` | 17 | 5 | 10 | 32 | 45 |
 | Food & shopping | `/food-and-shopping/` | 5 | 5 | 0 | 10 | 11 |
 | Family & schools | `/family-and-schools/` | 7 | 3 | 1 | 11 | 13 |
 | Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
 | Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 47 |
 | Property | `/property/` | 9 | 2 | 5 | 16 | 16 |
-| **All** | | 88 | 37 | 31 | 156 | |
+| **All** | | 89 | 37 | 31 | 157 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -62,6 +62,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Cyprus Ltd vs Sole Trader vs Partnership](/guides/company-types-comparison/) | Money & paperwork | Moving to Cyprus |  | Work and business admin sits in Money & paperwork (there is no Work topic). |
 | [Cost of Living in Cyprus 2026: City Budgets](/guides/cost-of-living/) | Money & paperwork | Moving to Cyprus |  | Monthly household budgets are useful to residents; also listed for movers. |
 | [Cryptocurrency Tax in Cyprus (2026): The 8% Rule](/guides/crypto-tax-cyprus/) | Money & paperwork |  |  |  |
+| [Cyprus Tax Deadlines 2026 and 2027: Return, Provisional Tax, GHS and Special Defence Contribution](/guides/cyprus-tax-deadlines/) | Money & paperwork |  |  |  |
 | [Cyprus Tax Return 2026: Filing Your TD1 Form](/guides/cyprus-tax-return-filing/) | Money & paperwork |  |  |  |
 | [Hiring Employees in Cyprus 2026: Costs & Law](/guides/hiring-in-cyprus/) | Money & paperwork |  |  | Work and business admin sits in Money & paperwork. |
 | [Cyprus IP Box Regime: 3% Effective Tax on IP](/guides/ip-box-regime/) | Money & paperwork |  |  | Business tax for people already running a company here. |

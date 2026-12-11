@@ -63,6 +63,14 @@ export default function TaxFilingCalendarPage() {
 			}}
 			nextSteps={[
 				{
+					href: "/guides/cyprus-tax-deadlines/",
+					label: "Cyprus Tax Deadlines 2026 and 2027",
+				},
+				{
+					href: "/guides/cyprus-tax-return-filing/",
+					label: "Read: Cyprus Tax Return Filing Guide",
+				},
+				{
 					href: "/guides/taxes-for-expats/",
 					label: "Read: Taxes for Expats in Cyprus",
 				},
