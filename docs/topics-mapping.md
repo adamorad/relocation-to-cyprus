@@ -12,7 +12,7 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 
 | Topic | Hub | Guides | Directories | Tools | Total primary | Listed on hub (incl. secondary) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Health | `/health/` | 8 | 3 | 1 | 12 | 13 |
+| Health | `/health/` | 9 | 3 | 1 | 13 | 14 |
 | Getting around | `/getting-around/` | 8 | 1 | 2 | 11 | 11 |
 | Home & bills | `/home-and-bills/` | 8 | 3 | 3 | 14 | 18 |
 | Money & paperwork | `/money-and-paperwork/` | 16 | 5 | 10 | 31 | 43 |
@@ -21,7 +21,7 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | Community & leisure | `/community-and-leisure/` | 6 | 14 | 2 | 22 | 27 |
 | Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 46 |
 | Property | `/property/` | 9 | 2 | 5 | 16 | 16 |
-| **All** | | 83 | 37 | 31 | 151 | |
+| **All** | | 84 | 37 | 31 | 152 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -32,6 +32,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Air Quality & Allergens in Cyprus: Expat Guide](/guides/air-quality-allergens/) | Health | Home & bills |  | Old category Environment; the practical advice is about allergies and breathing. |
 | [Dentist Costs in Cyprus 2026: Prices and GeSY Cover](/guides/dental-care-guide/) | Health |  |  |  |
 | [Ambulance Number Cyprus: Call 112 (Free) or 22887171](/guides/emergency-services-guide/) | Health |  |  |  |
+| [English-Speaking Therapists in Cyprus: How to Find and Check One](/guides/english-speaking-therapists-cyprus/) | Health |  |  |  |
 | [GeSY Portal Login and Registration: Cyprus 2026 Guide](/guides/gesy-registration-guide/) | Health | Money & paperwork |  |  |
 | [Healthcare in Cyprus 2026: GeSY & Private Guide](/guides/healthcare-in-cyprus/) | Health | Moving to Cyprus |  |  |
 | [Cyprus Medicine Price List, Antibiotics & Solpadeine](/guides/pharmacies-medication/) | Health |  |  |  |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New guide /guides/english-speaking-therapists-cyprus/: where to find an English-speaking psychologist (Cyprus Psychological Association list), how to check registration (Psychologists Registration Board, Law 68(I)/1995; Medical Council for psychiatrists), what GeSY covers (clinical psychologists by referral; psychiatrists 6 or 25 euro), SHSO public services and crisis lines with their real hours. Built for searches such as 'english speaking expat therapist in cyprus' and 'gesy psychologists list' (about 150 Google impressions in 8 weeks, all on the mental health directory, 1 click). Linked from the mental health directory.
+
 - New guide /guides/expats-in-larnaca/: census share of foreign citizens in Larnaca district (CYSTAT 2021), the online groups to join first, clubs that welcome newcomers (Larnaca and Dhekelia Hash, Larnaka Tennis Club, Cyprus Strollers), St Helena's Anglican church and next steps. Built for the 'expats in larnaca' search (191 Google impressions in 8 weeks at position about 25, no dedicated page) and modelled on the expat communities page, which gets two-thirds of ChatGPT visits. Linked from the expat communities directory.
 
 - DESIGN.md brand kit at the repo root (Google design.md format): colors, type, spacing, radii, motion, voice and do's and don'ts, from globals.css and the live site. Design work for this site reads it first. Docs only, no site change.
