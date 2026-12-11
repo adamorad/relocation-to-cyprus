@@ -46,11 +46,11 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Getting Around Cyprus Without a Car (2026)](/guides/getting-around-cyprus-no-car/) | Getting around |  |  |  |
 | [Long Term Car Rental Cyprus: Monthly Rates 2026](/guides/long-term-car-rental-cyprus/) | Getting around |  |  | Old category Lifestyle; it is about getting a car for daily use. |
 | [Driving in Cyprus: Road Safety & Culture Guide](/guides/road-safety-driving/) | Getting around |  |  |  |
+| [Best Internet Providers in Cyprus 2026: Cyta vs Epic vs Cablenet vs Primetel](/guides/best-internet-providers-cyprus/) | Home & bills |  |  |  |
 | [Earthquake Risk in Cyprus: How to Prepare](/guides/earthquake-preparedness/) | Home & bills |  |  | Old category Environment; preparing the home and household. |
 | [Finding a Tradesperson in Cyprus: Licences, Checks and Quotes](/guides/finding-tradespeople-cyprus/) | Home & bills |  |  | Licences, checks and quotes before hiring a tradesperson for the home. |
 | [Short-Term to Long-Term Rental in Cyprus](/guides/rental-transition-guide/) | Home & bills | Moving to Cyprus |  | Old category Property; it is about renting a home, not buying. |
 | [Solar Panels in Cyprus: Self-Consumption Rules & Costs](/guides/solar-energy-guide/) | Home & bills |  |  | Old category Environment; it is about cutting the electricity bill. |
-| [Best Internet Providers in Cyprus 2026: Cyta vs Epic vs Cablenet vs Primetel](/guides/best-internet-providers-cyprus/) | Home & bills |  |  |  |
 | [Cyprus Utilities Setup 2026: Electricity & Water](/guides/utilities-setup-guide/) | Home & bills |  |  |  |
 | [Recycling in Cyprus: Green Dot Bins, Collection Days, Glass](/guides/waste-recycling-guide/) | Home & bills | Community & leisure |  | Bins and collections are a household chore; also covers sustainable living (Beyond the bins). |
 | [Water Quality & Scarcity in Cyprus: Key Facts](/guides/water-quality-scarcity/) | Home & bills |  |  | Old category Environment; tap water, filters and supply at home. |
