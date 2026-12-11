@@ -14,14 +14,14 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Health | `/health/` | 10 | 3 | 1 | 14 | 15 |
 | Getting around | `/getting-around/` | 8 | 1 | 2 | 11 | 11 |
-| Home & bills | `/home-and-bills/` | 9 | 3 | 3 | 15 | 19 |
+| Home & bills | `/home-and-bills/` | 10 | 3 | 3 | 16 | 20 |
 | Money & paperwork | `/money-and-paperwork/` | 16 | 5 | 10 | 31 | 44 |
 | Food & shopping | `/food-and-shopping/` | 5 | 5 | 0 | 10 | 11 |
 | Family & schools | `/family-and-schools/` | 7 | 3 | 1 | 11 | 13 |
 | Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
 | Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 47 |
 | Property | `/property/` | 9 | 2 | 5 | 16 | 16 |
-| **All** | | 87 | 37 | 31 | 155 | |
+| **All** | | 88 | 37 | 31 | 156 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -48,6 +48,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Long Term Car Rental Cyprus: Monthly Rates 2026](/guides/long-term-car-rental-cyprus/) | Getting around |  |  | Old category Lifestyle; it is about getting a car for daily use. |
 | [Driving in Cyprus: Road Safety & Culture Guide](/guides/road-safety-driving/) | Getting around |  |  |  |
 | [Best Internet Providers in Cyprus 2026: Cyta vs Epic vs Cablenet vs Primetel](/guides/best-internet-providers-cyprus/) | Home & bills |  |  |  |
+| [Best Mobile Providers and SIM Plans in Cyprus 2026: Cyta, Epic, Cablenet, Primetel](/guides/best-mobile-providers-cyprus/) | Home & bills |  |  |  |
 | [Earthquake Risk in Cyprus: How to Prepare](/guides/earthquake-preparedness/) | Home & bills |  |  | Old category Environment; preparing the home and household. |
 | [Finding a Tradesperson in Cyprus: Licences, Checks and Quotes](/guides/finding-tradespeople-cyprus/) | Home & bills |  |  | Licences, checks and quotes before hiring a tradesperson for the home. |
 | [Short-Term to Long-Term Rental in Cyprus](/guides/rental-transition-guide/) | Home & bills | Moving to Cyprus |  | Old category Property; it is about renting a home, not buying. |
