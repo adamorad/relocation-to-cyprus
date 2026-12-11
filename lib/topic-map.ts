@@ -350,6 +350,10 @@ export const GUIDE_TOPICS = {
 		topic: "property",
 		why: "Landlord tax; moved from Money & paperwork in Phase 4.",
 	},
+	"property-management-cyprus": {
+		topic: "property",
+		why: "Hiring a property manager; companion to the property management directory.",
+	},
 	"property-lawyers-cyprus": {
 		topic: "property",
 		why: "Choosing a conveyancing lawyer; shown under Professionals on /property/.",

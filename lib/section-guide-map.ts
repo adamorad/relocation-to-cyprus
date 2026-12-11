@@ -35,7 +35,7 @@ export const SECTION_GUIDES: Record<string, ReadonlyArray<string>> = {
 	"mental-health-services": ["english-speaking-therapists-cyprus"],
 	photographers: [],
 	"property-lawyers": ["property-lawyers-cyprus"],
-	"property-management": [],
+	"property-management": ["property-management-cyprus"],
 	"religious-services": [],
 	"rooftop-bars": [],
 	shopping: [],
