@@ -944,4 +944,112 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "cyprus-tax-deadlines",
+		datePublished: "2026-12-11",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{
+				label: "Tax Department: Calendar of deadlines (event pages are in Greek)",
+				url: "https://www.gov.cy/mof-tax/en/calendar/",
+			},
+			{
+				label: "Tax Department: Individual income tax return (deadline, who must file, past deadlines)",
+				url: "https://www.gov.cy/mof-tax/en/documents/forologiki-dilosi-eisodimatos-atomoy/",
+			},
+			{
+				label: "Tax Department: Tax Reform 2026",
+				url: "https://www.gov.cy/mof-tax/en/documents/forologiki-metarrythmisi-2026/",
+			},
+			{
+				label: "Calendar: 2025 individual return deadline, 30 November 2026 (Greek)",
+				url: "https://www.gov.cy/mof-tax/event/prothesmia-ypovolis-etisias-dilosis-eisodimatos-atomoy-ektos-aytoergodotoymenoy-2025/",
+			},
+			{
+				label: "Calendar: 2025 self-employed return without audited accounts, 30 November 2026 (Greek)",
+				url: "https://www.gov.cy/mof-tax/event/prothesmia-ypovolis-dilosis-eisodimatos-apo-aytoergodotoymeno-choris-ypochreosi-ypovolis-exelegmenon-oikonomikon-katastaseon-gia-to-etos-2025/",
+			},
+			{
+				label: "Calendar: provisional tax, second instalment, 31 December 2026 (Greek)",
+				url: "https://www.gov.cy/mof-tax/event/ypovoli-ypologismoy-prosorinis-forologias-kai-pliromi-tis-deyteris-apo-dyo-doseis-prosorinoy-foroy-gia-nomika-prosopa-kai-fysika-prosopa-poy-ypovalloyn-exelegmenoys-logariasmoys-i-einai-misthotoi-me/",
+			},
+			{
+				label: "Calendar: provisional GHS contribution for the self-employed, second half of 2026 (Greek)",
+				url: "https://www.gov.cy/mof-tax/event/prothesmia-ypovolis-prosorinis-forologias-gesy-se-eisodima-aytoergodotoymenoy-2o-examino-2026/",
+			},
+			{
+				label: "Calendar: Special Defence Contribution on foreign rent, dividends and interest, 1 July to 31 December 2026 (Greek)",
+				url: "https://www.gov.cy/mof-tax/event/prothesmia-pliromis-ektaktis-amyntikis-eisforas-eae-epi-ton-enoikion-merismaton-i-tokon-sta-opoia-den-egine-parakratisi-stin-pigi-apo-piges-ektos-tis-dimokratias-gia-tin-periodo-01-07-2026/",
+			},
+			{
+				label: "Calendar: return with audited accounts for 2025, 31 March 2027 (Greek)",
+				url: "https://www.gov.cy/mof-tax/en/calendar/",
+			},
+			{
+				label: "Calendar: PAYE return for December 2026, 31 January 2027 (Greek)",
+				url: "https://www.gov.cy/mof-tax/event/prothesmia-ypovolis-dilosis-paye-gia-ton-dekemvrio-2026/",
+			},
+		],
+		category: "tax",
+		title: "Cyprus Tax Deadlines 2026 and 2027: Return, Provisional Tax, GHS and Special Defence Contribution",
+		description:
+			"Cyprus tax deadlines for the end of 2026 and 2027, taken from the Tax Department's own calendar and pages: the 2025 return, provisional tax, GHS, Special Defence Contribution, PAYE and VAT.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "The Tax Department publishes a calendar of deadlines at gov.cy/mof-tax. This guide is built from that calendar and the Department's own return page, read on 11 December 2026. The calendar entries are written in Greek.\n\nWhat is still open: 31 December 2026 is the last day for the second provisional tax instalment, the provisional GHS (health contribution) payment for the self-employed, and Special Defence Contribution on foreign rent, dividends and interest for July to December 2026. The 2025 individual return is closed: its last day was 30 November 2026.\n\nWhat is next: PAYE for December on 31 January 2027, company returns for 2024 on 28 February 2027, and the annual PAYE return and the 2025 return for people with audited accounts on 31 March 2027. The 2026 individual return has no date in the calendar yet. For the step-by-step filing process, see our [Cyprus tax return filing guide](/guides/cyprus-tax-return-filing/), and for reminders use the [tax filing calendar tool](/tools/tax-filing-calendar/).",
+			},
+			{
+				heading: "Individual Income Tax Return",
+				body: "By law the deadline for a return is 31 July of the following year (Article 5 of the Tax Assessment and Collection Law). The Council of Ministers can extend it by decree on the Tax Commissioner's recommendation (Article 13(1)), and it often does. The Department's return page lists these deadlines: tax year 2024, 15 October 2025; 2023, 30 November 2024; 2022, 31 October 2023; 2021, 31 August 2022.\n\nTax year 2025: the calendar lists 30 November 2026 for the individual return, and the same date for self-employed people who do not need audited accounts. The return page itself still says 31 October 2026, so the calendar entry, which was updated on 6 November 2026, is the later one. Both dates have passed. If you have not filed the 2025 return, file now through TAXISnet. This guide does not give a penalty amount, because we did not find one on the Department's pages we read, so ask the Department or an accountant. Before the 2026 reform you had to file for 2025 if your gross income was over €19,500.\n\nTax year 2026: the return is filed only on the new Tax For All platform. The statutory date is 31 July 2027 unless it is extended, and the calendar has no 2027 date for it yet. Since 2026 you must file if you are a Cyprus tax resident with taxable income, or if you are a resident aged 25 to 70, even with no income. Residents under 25 or over 70 with no income do not have to file.",
+			},
+			{
+				heading: "Self-Employed and People With Audited Accounts",
+				body: "Self-employed people who do not need audited accounts: the 2025 return was due 30 November 2026. Their GHS self-assessment for 2025 was due 31 July 2026.\n\nPeople who prepare audited financial statements: the calendar lists 31 March 2027 for the 2025 individual return, and 1 August 2026 for the final 2025 tax payment under self-assessment, which has passed. The company return (TF4) and the return of an individual with accounts (TF1Log) for the year 2024 are due 28 February 2027.\n\nIf you also run a company, the calendar lists a separate self-assessment date for company tax, 1 August 2026 for the year 2025.",
+			},
+			{
+				heading: "Provisional Tax and GHS Instalments",
+				body: "Provisional tax is paid in two instalments. The calendar lists 31 July 2026 and 31 December 2026, each with a calculation of provisional tax to submit. It applies to companies and to individuals who submit audited accounts or who are employees with income from other sources as well. The titles of the 2026 entries name the year 2025, so check with the Department which year your instalment is for.\n\nSelf-employed people also pay provisional GHS (health system) contributions twice: for the first half of 2026 by 31 July 2026, and for the second half by 31 December 2026. Self-assessment of GHS on other income for 2025 was due 31 July 2026, and on interest and dividends received without GHS withheld at source, 30 June 2026.\n\nThe calendar has not published 2027 instalment dates yet.",
+			},
+			{
+				heading: "Special Defence Contribution on Foreign Income",
+				body: "Rent, dividends or interest you receive from sources outside Cyprus have no Special Defence Contribution (SDC) withheld at source. The SDC on them is paid in two half-year periods: for January to June 2026 by 30 June 2026, and for July to December 2026 by 31 December 2026.\n\nSDC withheld by a Cypriot payer on dividends or interest is due by the end of the following month, for example 31 December 2026 for payments made in November 2026. The same monthly pattern applies to GHS withheld on dividends, interest, officials' pensions and employee benefits.",
+			},
+			{
+				heading: "Employers and VAT",
+				body: "Employers file a monthly PAYE return by the last day of the following month, for example 30 November 2026 for October, 31 December 2026 for November and 31 January 2027 for December. The annual PAYE return for 2025 was due 30 November 2026, and the one for 2026 is due 31 March 2027.\n\nVAT returns are quarterly and the payment is due with the return. The calendar lists most quarters for the 10th of the month, for example 10 December 2026 for August to October 2026, and a few for the 20th, for example 20 January 2026. No 2027 VAT dates are published yet, so check the calendar for yours.",
+			},
+			{
+				heading: "Dates at a Glance",
+				body: "31 December 2026: second provisional tax instalment; provisional GHS for the second half of 2026 (self-employed); SDC on foreign rent, dividends and interest for July to December 2026; PAYE for November 2026.\n\n31 January 2027: PAYE for December 2026.\n\n28 February 2027: company return (TF4) and individual return with accounts (TF1Log) for 2024.\n\n31 March 2027: annual PAYE return for 2026; individual return for 2025 for people with audited accounts.\n\n31 July 2027: statutory deadline for the 2026 individual return, unless extended. Not yet in the calendar.\n\nDates move: the Council of Ministers extends return deadlines most years, so check gov.cy/mof-tax before you rely on any date here.",
+			},
+			{
+				heading: "What Changed From 2026",
+				body: "The 2026 tax reform changed three things that matter for deadlines. Returns for 2026 onwards go through Tax For All instead of TAXISnet. The filing duty now covers every resident with taxable income and every resident aged 25 to 70. The tax-free band rose from €19,500 to €22,000, and the bands above it are 20% to €32,000, 25% to €42,000, 30% to €72,000 and 35% above that.\n\nEmployees claim deductions on the 2026 form T.D.59A. See our [tax filing calendar tool](/tools/tax-filing-calendar/) to plan the year and the [Cyprus tax return filing guide](/guides/cyprus-tax-return-filing/) for the filing steps.",
+			},
+		],
+		faqs: [
+			{
+				q: "What is the deadline for the Cyprus tax return?",
+				a: "By law it is 31 July of the following year, but the Council of Ministers often extends it. The 2025 return was extended to 30 November 2026 in the Tax Department's calendar. The 2026 return has no date in the calendar yet, and the statutory date is 31 July 2027.",
+			},
+			{
+				q: "Can I still file my 2025 Cyprus tax return?",
+				a: "Yes, you can still file it, but the deadline was 30 November 2026 and has passed. The Tax Department's return page still showed 31 October 2026. Ask the Department or an accountant what penalty and interest apply.",
+			},
+			{
+				q: "When is provisional tax due in Cyprus?",
+				a: "The Tax Department's calendar lists two instalments, 31 July and 31 December 2026. The 31 December 2026 deadline is still open. The calendar titles name the year 2025, so confirm the year with the Department.",
+			},
+			{
+				q: "Do I have to file a Cyprus tax return if I have no income?",
+				a: "From tax year 2026, a Cyprus tax resident aged 25 to 70 must file even with no income. Residents under 25 or over 70 with no gross income are exempt.",
+			},
+			{
+				q: "Where do I find the official Cyprus tax deadlines?",
+				a: "The Tax Department's calendar at gov.cy/mof-tax/en/calendar lists them, but the entries are in Greek. The return page in English lists the individual return deadlines and the past years.",
+			},
+		],
+	},
 ];
