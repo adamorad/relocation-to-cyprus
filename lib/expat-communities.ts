@@ -161,13 +161,6 @@ export const EXPAT_COMMUNITIES: ReadonlyArray<ExpatCommunity> = [
     sizeApprox: "30,000+ members",
     why: "Limassol has one of the largest Israeli communities outside Israel. This group is essential for Limassol-specific questions: neighbourhood recommendations, Hebrew-speaking services, and social meetups. Very active.",
   },
-  {
-    name: "Israeli Community Cyprus",
-    city: "Limassol",
-    platform: "Telegram",
-    nationalityFocus: "Israeli",
-    why: "Telegram channel used alongside the Facebook group for faster Q&A and urgent announcements within the Israeli community. Good for real-time updates on bureaucracy changes and community events.",
-  },
   // ── Russian-speaking ─────────────────────────────────────────────────────
   {
     name: "Русские на Кипре (Russians in Cyprus)",
@@ -177,13 +170,6 @@ export const EXPAT_COMMUNITIES: ReadonlyArray<ExpatCommunity> = [
     sizeApprox: "40,000+ members",
     why: "The main Russian-language expat group covering all of Cyprus. Russian-speaking communities are large and well-organised in Limassol especially. Covers housing, schooling, services, and social life.",
     url: "https://www.facebook.com/groups/russianscyprus",
-  },
-  {
-    name: "Лимассол: наши люди (Limassol Russian Community)",
-    city: "Limassol",
-    platform: "Telegram",
-    nationalityFocus: "Russian-speaking",
-    why: "Active Telegram channel for Russian speakers in Limassol. Used for quick recommendations, buying/selling, and local news. Limassol has a substantial Russian-speaking business community that has grown significantly since 2022.",
   },
   // ── Other nationalities ──────────────────────────────────────────────────
   {
