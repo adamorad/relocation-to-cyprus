@@ -20,7 +20,8 @@ export type Platform =
   | "WhatsApp"
   | "Meetup"
   | "Telegram"
-  | "Forum";
+  | "Forum"
+  | "Club";
 
 export type ExpatCommunity = {
   name: string;
@@ -38,6 +39,7 @@ export const ALL_PLATFORMS: ReadonlyArray<Platform> = [
   "Meetup",
   "Telegram",
   "Forum",
+  "Club",
 ];
 
 export const PLATFORM_LABEL: Record<Platform, string> = {
@@ -46,6 +48,7 @@ export const PLATFORM_LABEL: Record<Platform, string> = {
   Meetup: "Meetup",
   Telegram: "Telegram",
   Forum: "Forum",
+  Club: "Club",
 };
 
 // ---------------------------------------------------------------------------
@@ -226,7 +229,6 @@ export const EXPAT_COMMUNITIES: ReadonlyArray<ExpatCommunity> = [
     city: "Limassol",
     platform: "Meetup",
     why: "Informal monthly meetup for English-speaking expats in Limassol. Rotating venues — bars, restaurants, rooftop spaces. No agenda, no pitch, just social. One of the easiest ways to meet people in your first month.",
-    url: "https://www.meetup.com/limassol-expats",
   },
   {
     name: "Cyprus Expat Forum",
@@ -240,6 +242,66 @@ export const EXPAT_COMMUNITIES: ReadonlyArray<ExpatCommunity> = [
     city: "Island-wide",
     platform: "Forum",
     why: "Expat.com's Cyprus forum has active threads on residency, banking, taxes, and daily life. International community — not just British-focused. Good for getting a second opinion on bureaucratic questions.",
-    url: "https://www.expat.com/forum/viewforum.php?id=297",
+  },
+  // -- Clubs and in-person meetups (links checked 2026-12-11) --
+  {
+    name: "Larnaca Hash House Harriers",
+    city: "Larnaca",
+    platform: "Club",
+    why: "A family-friendly hash club running since 1987, with trails for both runners and walkers. It meets on Mondays, plus some Sundays for special runs.",
+    url: "https://sites.google.com/view/larnaca-hash-house-harriers/the-larnaca-hash",
+  },
+  {
+    name: "Dhekelia Hash House Harriers",
+    city: "Larnaca",
+    platform: "Club",
+    why: "A weekly Wednesday run within about 20 km of Dhekelia, near Larnaca. Founded in 1967, it calls itself the oldest hash in Europe. The venue is sent by email each week.",
+    url: "https://dhekelia-h3.com/",
+  },
+  {
+    name: "The Cyprus Strollers",
+    city: "Island-wide",
+    platform: "Club",
+    why: "A hiking club with group walks across Cyprus, usually followed by a shared lunch. Newcomers are welcome, and walks are posted on the site.",
+    url: "https://cyprus-strollers.org",
+  },
+  {
+    name: "Limassol Toastmasters Club",
+    city: "Limassol",
+    platform: "Club",
+    why: "A public speaking and leadership club running since 1994. It meets on Thursday evenings, and guests can attend without being asked to speak.",
+    url: "https://www.toastmasters.org/Find-a-Club/00001768-00001768",
+  },
+  {
+    name: "Cyprus Third Age Association (C3A)",
+    city: "Limassol",
+    platform: "Club",
+    why: "A volunteer-run association for people not in full-time work, of any nationality. Interest groups include walking, Greek conversation and bridge. You can attend up to 3 meetings before joining.",
+    url: "https://c3a-cyprus.org/",
+  },
+  {
+    name: "Cyprus Behind the Code",
+    city: "Limassol",
+    platform: "Meetup",
+    sizeApprox: "1,500+ members",
+    why: "A meetup for information security people from Cyprus and abroad, with in-person evenings in Limassol that draw 70 to 130 attendees.",
+    url: "https://www.meetup.com/cyprus-behind-the-code/",
+  },
+  {
+    name: "Pafos Coders and Designers",
+    city: "Paphos",
+    platform: "Meetup",
+    sizeApprox: "400+ members",
+    why: "A monthly meetup for developers and designers in Paphos, also a recognised Kotlin User Group. A quick way to meet the local tech crowd.",
+    url: "https://www.meetup.com/pafos-coders-designers",
+  },
+  {
+    name: "Obiimy Cyprus (Ukrainian cultural center)",
+    city: "Larnaca",
+    platform: "Telegram",
+    nationalityFocus: "Ukrainian",
+    sizeApprox: "1,300+ subscribers",
+    why: "The public channel of a Ukrainian cultural center in Larnaca, posting regular community events.",
+    url: "https://t.me/s/obiimy_cyprus",
   },
 ];
