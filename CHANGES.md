@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New guide /guides/expats-in-larnaca/: census share of foreign citizens in Larnaca district (CYSTAT 2021), the online groups to join first, clubs that welcome newcomers (Larnaca and Dhekelia Hash, Larnaka Tennis Club, Cyprus Strollers), St Helena's Anglican church and next steps. Built for the 'expats in larnaca' search (191 Google impressions in 8 weeks at position about 25, no dedicated page) and modelled on the expat communities page, which gets two-thirds of ChatGPT visits. Linked from the expat communities directory.
+
 - DESIGN.md brand kit at the repo root (Google design.md format): colors, type, spacing, radii, motion, voice and do's and don'ts, from globals.css and the live site. Design work for this site reads it first. Docs only, no site change.
 - IndexNow: after each production deploy a GitHub Action tells Bing (which feeds ChatGPT search) which pages changed. The build fingerprints every sitemap page (title, description, JSON-LD, text and links in the main area) into `out/indexnow-manifest.json`; the workflow `.github/workflows/indexnow.yml` compares the live manifest with the one from the last successful run and posts only new, changed or removed URLs. Key file: `public/aa37ab6a9ce394d27cebac2263043e83.txt`. Tests: `pnpm test:indexnow`.
 
