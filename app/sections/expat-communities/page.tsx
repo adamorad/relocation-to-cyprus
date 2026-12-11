@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
+import { Callout } from "@/components/ui/Callout";
 import { COMMUNITY_TIPS } from "@/lib/expat-communities";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { topicCrumb } from "@/lib/topic-map";
 import ExpatCommunitiesClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Expat Community Groups in Cyprus";
@@ -49,7 +50,7 @@ export default function ExpatCommunitiesPage() {
 				eyebrow: "Community",
 				title: title,
 				intro:
-					"Facebook groups, WhatsApp chats, Meetup events and forums for English-speaking expats across Cyprus, organised by city and platform.",
+					"Facebook groups, WhatsApp chats, Meetup events, clubs and forums for English-speaking expats across Cyprus, organised by city and platform.",
 			}}
 			info={COMMUNITY_TIPS.map((t) => ({ heading: t.heading, body: t.body }))}
 			infoTitle="Good to know"
@@ -62,6 +63,40 @@ export default function ExpatCommunitiesPage() {
 				// biome-ignore lint/security/noDangerouslySetInnerHtml: SEO JSON-LD
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
 			/>
+			<Callout tone="info" title="Short answer" className="mb-6">
+				<p>
+					The fastest way to meet people in Cyprus is to join two online groups,
+					the main expat group for your city and one for your nationality, then
+					go to one in-person club. Weekly options include the
+					<a
+						href="https://dhekelia-h3.com/"
+						className="text-primary-hover underline underline-offset-2 hover:text-ink"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Dhekelia Hash
+					</a>
+					runs near Larnaca, the
+					<a
+						href="https://cyprus-strollers.org"
+						className="text-primary-hover underline underline-offset-2 hover:text-ink"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Cyprus Strollers
+					</a>
+					hiking club and
+					<a
+						href="https://www.toastmasters.org/Find-a-Club/00001768-00001768"
+						className="text-primary-hover underline underline-offset-2 hover:text-ink"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Limassol Toastmasters
+					</a>
+					. All three welcome newcomers.
+				</p>
+			</Callout>
 			<p className="mb-4 text-sm text-ink">
 				Also see{" "}
 				<Link
@@ -73,6 +108,20 @@ export default function ExpatCommunitiesPage() {
 				.
 			</p>
 			<ExpatCommunitiesClient />
+			<Callout tone="info" title="Next step" className="mt-10">
+				<p>
+					Once you have found your people, find the services they will
+					recommend: English-speaking doctors, lawyers, accountants and more in
+					our
+					<Link
+						href="/sections/"
+						className="text-primary-hover underline underline-offset-2 hover:text-ink"
+					>
+						local directories
+					</Link>
+					.
+				</p>
+			</Callout>
 		</DirectoryTemplate>
 	);
 }
