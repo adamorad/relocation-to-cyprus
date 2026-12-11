@@ -26,7 +26,7 @@ export const SECTION_GUIDES: Record<string, ReadonlyArray<string>> = {
 	"farmers-markets": ["home-cooking-ingredients"],
 	"fitness-wellness": [],
 	food: ["cypriot-cuisine-guide", "restaurant-reservations"],
-	"halal-kosher": [],
+	"halal-kosher": ["halal-kosher-food-cyprus"],
 	"home-services": ["finding-tradespeople-cyprus"],
 	"immigration-lawyers": ["residency-and-visas"],
 	"international-grocery": ["home-cooking-ingredients"],
