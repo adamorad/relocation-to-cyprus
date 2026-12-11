@@ -690,7 +690,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 			{
 				heading: "Which One Should You Pick?",
-				body: "Most people in a city: compare Cyta, Epic and Primetel fibre quotes, because fibre gives better upload speeds. If your address is only on cable, Cablenet's 1000M plan is the cheapest way to get gigabit download.\n\nIf you also need a mobile plan or TV, ask for the bundle price: Epic sells a fibre, mobile and TV bundle called Epic One from €39.99 a month, Cablenet sells 5G mobile from €15 a month and TV from €5, and Primetel gives a discount to its mobile customers.\n\nOutside the main cities, check all four addresses, because coverage is the deciding factor. Open the [ISP comparison tool](/tools/isp-comparison/) to see the four side by side.",
+				body: "Most people in a city: compare Cyta, Epic and Primetel fibre quotes, because fibre gives better upload speeds. If your address is only on cable, Cablenet's 1000M plan is the cheapest way to get gigabit download.\n\nIf you also need a mobile plan or TV, ask for the bundle price: Epic sells a fibre, mobile and TV bundle called Epic One from €39.99 a month, Cablenet sells 5G mobile from €15 a month and TV from €5, and Primetel gives a discount to its mobile customers. See our [best mobile providers and SIM plans guide](/guides/best-mobile-providers-cyprus/) for the mobile side.\n\nOutside the main cities, check all four addresses, because coverage is the deciding factor. Open the [ISP comparison tool](/tools/isp-comparison/) to see the four side by side.",
 			},
 		],
 		faqs: [
@@ -817,6 +817,130 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			{
 				q: "How do I check that a dentist in Cyprus is registered?",
 				a: "Contact the Cyprus Dental Council (www.dental.org.cy, tel +357 22819819), which keeps the register of dentists. We did not find a public online search on the page we checked, so ask the Council or the clinic.",
+			},
+		],
+	},
+	{
+		slug: "best-mobile-providers-cyprus",
+		datePublished: "2026-12-11",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{
+				label: "Cyta: FREEDOM pay monthly plans (prices, speeds, contract)",
+				url: "https://www.cyta.com.cy/az/freedom-plans?language=en",
+			},
+			{
+				label: "Cyta: information on FREEDOM pay monthly plans (terms, PDF)",
+				url: "https://www.cyta.com.cy/mp/informational/docs/freedom_terms_en.pdf",
+			},
+			{
+				label: "Cyta: soeasy prepaid (top-ups and combos)",
+				url: "https://www.cyta.com.cy/soeasy/en",
+			},
+			{
+				label: "Cyta: soeasy identification (registering a prepaid number)",
+				url: "https://www.cyta.com.cy/soeasy-identification/en",
+			},
+			{
+				label: "Epic: mobile plans and contract terms",
+				url: "https://www.epic.com.cy/en/page/H1Q5Ad3p/mobile-plans",
+			},
+			{
+				label: "Epic: Unlimited Plan (no contract, number transfer)",
+				url: "https://www.epic.com.cy/en/page/a~kp9kzNk/unlimited-plan",
+			},
+			{
+				label: "Epic: Pay As You Go (packs and top-ups)",
+				url: "https://www.epic.com.cy/en/page/BJyb176xx/pay-as-you-go",
+			},
+			{
+				label: "Epic: Pay As You Go registration (accepted ID documents)",
+				url: "https://www.epic.com.cy/en/page/Q8imUcTKe/payasyougo-registration",
+			},
+			{
+				label: "Cablenet: 5G mobile plans and terms",
+				url: "https://cablenet.com.cy/en/mobile/",
+			},
+			{
+				label: "Primetel: GIGA Unlimited and International Traveller plans",
+				url: "https://primetel.com.cy/giga-unlimited",
+			},
+			{
+				label: "Primetel: GIGA Unlimited and International Traveller terms",
+				url: "https://primetel.com.cy/giga-unlimited-and-international-traveller-mobile-plans-terms-conditions",
+			},
+			{
+				label: "Primetel: Black Friday 2026 mobile offer terms (10 November to 6 December)",
+				url: "https://primetel.com.cy/black-friday-2026-mobile-offer-terms-and-conditions",
+			},
+			{
+				label: "Primetel: Pay As You Go top-ups and eSIM pack",
+				url: "https://primetel.com.cy/payasyougo",
+			},
+			{
+				label: "Primetel: eSIM",
+				url: "https://primetel.com.cy/esim",
+			},
+		],
+		category: "lifestyle",
+		title: "Best Mobile Providers and SIM Plans in Cyprus 2026: Cyta, Epic, Cablenet, Primetel",
+		description:
+			"Cyta, Epic, Cablenet and Primetel mobile plans and prepaid SIMs compared with prices, contracts and fees read on their own sites in December 2026, plus what ID you need.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "Four companies sell mobile plans in Cyprus: Cyta, Epic, Cablenet and Primetel. All four sell 5G plans with unlimited minutes, SMS and data. Cyta, Epic and Primetel also sell prepaid SIMs; the Cablenet pages we read list only monthly plans.\n\nOn advertised prices in December 2026, the cheapest unlimited plans were Epic's Unlimited Plan (€14.99 a month, no contract, but speed capped at 10 Mbps and only for people who move their number from another provider), Primetel's GIGA Unlimited 5G (€14.99, and its discounted offers need 24 months) and Cablenet's 5G Unlimited (€15, 12 months). Cyta's FREEDOM starts at €22.40 a month in an online offer, with a 10 Mbps cap on the cheapest tier.\n\nThe small print matters more than the headline: speed caps, contract length, connection fees and whether the price jumps after a promotion. Prices below are those on each company's website on 11 December 2026 and change often. Compare the fixed-line side in our [best internet providers guide](/guides/best-internet-providers-cyprus/) and the [ISP comparison tool](/tools/isp-comparison/).",
+			},
+			{
+				heading: "Monthly Plans Compared",
+				body: "Cablenet: 5G Unlimited is €15 a month including VAT, with unlimited 5G data, minutes and SMS, no speed throttling and a 12-month contract that you can end with 30 days' notice. International calls are not included; an EU Bundle 200 costs €5 a month. 5G Max is €25 a month and adds 500 minutes a month to European destinations, up to 65 GB of EU roaming data, a 10% discount on devices bought in Cablenet shops and a free 12-month Bolt+ subscription. Until 28 February 2027 it was offered with the first 6 months at €0 on a 24-month contract.\n\nPrimetel: GIGA Unlimited 5G is €14.99 a month, GIGA Unlimited 5G Max €18.99 (adds 200 minutes to 47 countries) and International Traveller 5G €22.99 (500 minutes to 47 countries and 3 GB a month in 30 non-EU countries). A 50% discount for the first 6 months ran from 10 November to 6 December 2026 and has ended, although the plan page still showed it. All prices include VAT. A €9 connection fee applies to new subscribers.\n\nEpic: 5G Max Value (5 GB), 5G Unlimited Max and 5G Unlimited Max Plus have list prices of €19.99, €39.99 and €49.99 a month, and its page shows offers of €11.99, €19.99 and €24.99 for people transferring a number online. Its contract terms also show a 24-month discount table at €11.99, €29.99 and €39.99, so the offer depends on how you buy. Epic's page does not say whether these prices include VAT, so ask for the final monthly fee in writing. Epic also has the €14.99 Unlimited Plan described below.\n\nCyta: FREEDOM (unlimited minutes, SMS and data, 10 Mbps) is €22.40 a month in an online offer, FREEDOM plus (30 Mbps) €26.40 and FREEDOM max (maximum available speed) €32.80. The page crosses out €28, €33 and €41 as the usual prices, and the terms list those same amounts for a 24-month commitment. Cyta's new customers pay no connection fee.",
+			},
+			{
+				heading: "Contracts, Fees and Speed Caps",
+				body: "Contract length: Cablenet's 5G Unlimited is 12 months. Cyta's SIM-only FREEDOM is a 24-month commitment, or a monthly commitment at a higher price (€31, €36 and €44 in the terms) that is sold only in Cyta shops and partner stores. Plans with a phone are 24 months. Epic's plans on the page are 24-month contracts, and Primetel's discounted plans need a 24-month commitment. Epic's Unlimited Plan has no minimum period.\n\nEnding early: Cablenet charges a €25 administration fee if you leave a 5G Max contract before the end of its 12 or 24 months. Epic charges €27. Cyta's terms list an early termination fee of €25 and add that moving to another provider counts as ending the contract. Primetel refers to an early termination policy and says you repay a proportion of any device subsidy.\n\nOther fees: Epic charges a €14.99 connection fee on the first bill. Epic's monthly fee rises each 1 February by the inflation rate, and for contracts signed after 7 January 2026 its first invoice includes the first and the next month. Primetel requires payment by direct debit.\n\nSpeed and fair use: Cyta's cheapest FREEDOM tier is capped at 10 Mbps and Epic's Unlimited Plan at 10 Mbps. Primetel slows you to 1 Mbps for the rest of the month after 200 GB on GIGA Unlimited 5G, 250 GB on Max and 300 GB on International Traveller. Primetel's plans are for phones only, not tablets or laptops. Cablenet says its plans are unthrottled and have no data cap, subject to a fair usage policy. All four limit the unlimited minutes to personal use.",
+			},
+			{
+				heading: "Prepaid SIMs and eSIMs",
+				body: "Prepaid means no monthly contract. Cyta, Epic and Primetel all sell prepaid; the Cablenet pages we read list only monthly plans.\n\nCyta soeasy: Combo 10 is €10 for 50 GB, 500 minutes and 500 SMS plus €2 credit, valid 31 days. Combo 15 is €15 for 100 GB and 1,000 minutes and SMS, and Combo 20 is €20 for 200 GB and 2,000 minutes and SMS. Plain balance top-ups from €5 to €50 stay valid for 365 days.\n\nEpic Pay As You Go: the pack is €2 and includes €1 airtime and 50 MB of data. Top-up cards from €10 to €50 stay valid for 365 days, and €5 for 180 days. The All-in 10 (€10: 500 minutes, 500 SMS, 50 GB, 28 days) and All-in 15 (€15: 1,000 minutes, 1,000 SMS, 100 GB, 28 days) are sold only as electronic top-ups.\n\nPrimetel Pay As You Go: combo top-ups are €10 for 60 GB and 600 minutes and SMS (30 days), €15 for 120 GB (30 days) and €20 for 250 GB and 2,500 minutes and SMS (60 days). An eSIM number with 250 GB of data valid for 30 days and €1 airtime costs €15. All Primetel plans can also be had as an eSIM, which you activate by scanning a QR code.\n\nCyta says its FREEDOM plans work with eSIM too, and Cablenet's mobile page links to an eSIM page. An eSIM needs a phone that supports it.",
+			},
+			{
+				heading: "What You Need to Sign Up",
+				body: "Contract plans: Cablenet asks for an ID document and proof of address, such as an electricity or water bill. Epic asks for your ID card or passport and a proof of address. Primetel says it checks creditworthiness before signing a contract, and its Black Friday offer and device subsidies were for residents of the Republic of Cyprus.\n\nPrepaid numbers have to be registered to a named person. Epic says new Pay As You Go customers since 4 December 2025 must register before the number works. It accepts for EU nationals an EU ID or passport, a Certificate of Registration (MEU1) or a Certificate of Permanent Residence (MEU3). Non-EU nationals can use a passport, a residence card, a Certificate of Registration (MEU2) or an MEU3. Cyta's soeasy registration can be done online with a scan of an ID or passport and the SIM's PUK code, or in a Cyta shop. Non-EU citizens without a passport and holders of old laminated ID cards must go to a shop.\n\nKeeping your number: Cablenet says number portability is free. Cyta says transfers from other networks are free. Ask any provider about portability before you cancel your old line.",
+			},
+			{
+				heading: "Calling and Roaming Abroad",
+				body: "Cablenet's 5G Unlimited includes unlimited data while roaming in the EU, subject to its fair usage policy, and its 5G Max includes up to 65 GB of EU roaming data. Epic's Unlimited Plan allows 31 GB of free EU roaming data a month. Cyta's FREEDOM plans list Roaming Like at Home. Primetel's terms say roaming is excluded from its GIGA Unlimited plans, while International Traveller 5G includes 3 GB a month in 30 non-EU countries, so check its roaming page before you travel.\n\nCalls to other countries cost extra on most plans. Cablenet's 5G Unlimited and Epic's Unlimited Plan do not include international calls, and Primetel includes 200 minutes (Max) or 500 minutes (International Traveller) to 47 countries. Check the country list before you count on it.",
+			},
+			{
+				heading: "Which One Should You Pick?",
+				body: "Staying a year or less: Cablenet's 5G Unlimited has the shortest contract (12 months) among the unlimited plans we read, and Epic's Unlimited Plan has none, if a 10 Mbps cap suits you and you move your number from another provider.\n\nWanting the lowest list price for a 24-month contract: Primetel's GIGA Unlimited 5G at €14.99, or Epic's offers if the final fee is confirmed in writing.\n\nWanting the top speed and a phone on instalments: compare Cyta FREEDOM max and Cablenet 5G Max, which both advertise maximum available 5G speed. Cablenet offers devices on 24 monthly instalments at 0% interest.\n\nJust arrived and not ready for a contract: take a prepaid SIM or eSIM from Cyta, Epic or Primetel, bring your passport or residence document, then switch to a monthly plan once you have proof of address. If you also need home internet, ask for the bundle price from the same company and see the [ISP comparison tool](/tools/isp-comparison/).",
+			},
+		],
+		faqs: [
+			{
+				q: "Which is the cheapest mobile plan in Cyprus?",
+				a: "On advertised prices in December 2026, Epic's Unlimited Plan and Primetel's GIGA Unlimited 5G were €14.99 a month and Cablenet's 5G Unlimited €15. Epic's Unlimited Plan is capped at 10 Mbps and needs a number transfer, and Primetel's price needs a 24-month commitment. Cyta's cheapest FREEDOM was €22.40 in an online offer. Prices change often.",
+			},
+			{
+				q: "Can I get a prepaid SIM in Cyprus as a foreigner?",
+				a: "Yes. Cyta (soeasy), Epic and Primetel sell prepaid SIMs and eSIMs. The number has to be registered to a named person. Epic accepts a passport, an EU ID, or a residence card or MEU1, MEU2 or MEU3 certificate depending on your nationality.",
+			},
+			{
+				q: "Do I need proof of address for a mobile contract in Cyprus?",
+				a: "Cablenet and Epic ask for an ID document and a proof of address, such as an electricity or water bill. Prepaid numbers only need registration with an ID document.",
+			},
+			{
+				q: "Can I keep my number when I switch provider?",
+				a: "Yes. Cablenet says number portability is free, and Cyta says transfers from other networks are free. Ask the new provider to arrange the transfer before you cancel the old line.",
+			},
+			{
+				q: "Can I use an eSIM in Cyprus?",
+				a: "Yes, with a phone that supports eSIM. Primetel says all its mobile plans are also available as an eSIM and Epic sells a Pay As You Go eSIM. Cyta lists eSIM on its FREEDOM plans and Cablenet has an eSIM page.",
+			},
+			{
+				q: "What does it cost to leave a mobile contract early?",
+				a: "Cablenet charges a €25 administration fee and Epic €27. Cyta's terms list €25 and count moving to another provider as ending the contract. Primetel applies an early termination policy and, if you took a device subsidy, you repay part of it.",
 			},
 		],
 	},

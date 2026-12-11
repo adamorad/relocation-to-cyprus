@@ -64,6 +64,10 @@ export default function IspComparisonPage() {
 					label: "Best Internet Providers in Cyprus 2026",
 				},
 				{
+					href: "/guides/best-mobile-providers-cyprus/",
+					label: "Best Mobile Providers and SIM Plans in Cyprus 2026",
+				},
+				{
 					href: "/guides/utilities-setup-guide/",
 					label: "Setting Up Utilities in Cyprus",
 				},

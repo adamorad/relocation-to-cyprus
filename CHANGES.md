@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New guide /guides/best-mobile-providers-cyprus/: Cyta, Epic, Cablenet and Primetel monthly plans and prepaid SIMs compared on prices, contract length, connection and termination fees, speed caps, roaming and the ID you need, all read on the providers' own sites on 11 December 2026. Network coverage and independent speed tests are not covered. Links to the ISP comparison tool and the best internet providers guide. Built for 'best mobile provider cyprus' and 'cyprus sim card' searches.
+
 - New guide /guides/dental-insurance-cyprus/: what GeSY covers for dental (a yearly check-up and cleaning, public cover below 15 per cent per Politis, June 2026), and what Universal Life MultiCare, Cosmos Cyprus Choice and Bupa Global dental cover includes, with the published limits, 6 and 12 month waiting periods and co-insurance, plans that exclude dental (Eurolife Medica Newcomer), and how to check a dentist with the Cyprus Dental Council. Built for the dental insurance searches (about 600 Google impressions in 8 weeks at position 2-8, no click) that had no page of their own. gesy.org.cy could not be opened, so GeSY facts come from Politis and Cyprus Profile and are labelled that way. Linked from the dental care guide.
 
 - GeSY registration guide: removed claims that no source we could read supports (the hio.org.cy and gesyportal.hio.org.cy addresses, the 5-step SMS flow with a 5-minute code, the card posted in 2-4 weeks, the 30-day deadline for choosing a doctor, employer and state contribution split, co-payments for physio and mental health). Rewritten from Cyprus Mail and Zeno Legal, pointing to gesy.org.cy and the 17000 contact centre. gesy.org.cy could not be opened from our network, so the guide says so.
