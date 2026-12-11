@@ -592,4 +592,132 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "best-internet-providers-cyprus",
+		datePublished: "2026-12-11",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{
+				label: "Cyta: Internet Home with telephony (fibre plans, prices, connection fee)",
+				url: "https://www.cyta.com.cy/internet-home-with-telephony/en",
+			},
+			{
+				label: "Cyta: fibre availability checker",
+				url: "https://www.cyta.com.cy/check-fiber-availability",
+			},
+			{
+				label: "Cyta: contact phones and support hours",
+				url: "https://www.cyta.com.cy/contactphones/en",
+			},
+			{
+				label: "Cyprus Mail: fibre broadband reaches 282 rural communities (26 November 2026)",
+				url: "https://cyprus-mail.com/2026/11/26/fibre-broadband-reaches-282-rural-communities-across-cyprus",
+			},
+			{
+				label: "Epic: Epic Fiber plans and prices",
+				url: "https://www.epic.com.cy/en/page/EfoTinQQu/epic-fiber",
+			},
+			{
+				label: "Epic: company page (owner and history)",
+				url: "https://www.epic.com.cy/en/page/BJNrroGA/epic-ltd",
+			},
+			{
+				label: "Cablenet: home internet plans",
+				url: "https://cablenet.com.cy/en/internet/",
+			},
+			{
+				label: "Cablenet: coverage checker",
+				url: "https://cablenet.com.cy/en/coverage/",
+			},
+			{
+				label: "Light Reading: Cablenet upgrades its DOCSIS network (12 October 2026)",
+				url: "https://lightreading.com/cable-technology/cablenet-taps-harmonic-s-cos-platform-to-beef-up-broadband-speeds",
+			},
+			{
+				label: "Primetel: Home Fiber plans and prices",
+				url: "https://primetel.com.cy/home-fiber",
+			},
+			{
+				label: "Primetel: contact and support hours",
+				url: "https://primetel.com.cy/contact",
+			},
+			{
+				label: "Speedchecker: Cyprus fixed broadband, April 2025",
+				url: "https://observatory.medux.com/?p=4986",
+			},
+			{
+				label: "EU Electronic Communications Code, Article 105 (contract length)",
+				url: "https://www.legislation.gov.uk/eudr/2018/1972/article/105/adopted/data.htm",
+			},
+			{
+				label: "EU dispute resolution bodies: OCECPR (Cyprus telecoms complaints)",
+				url: "https://consumer-redress.ec.europa.eu/dispute-resolution-bodies/cyprus-grafeio-epitropoy-rythmiseos-ilektronikon-epikoinonion-kai-tahydromeion-geriet_en",
+			},
+		],
+		category: "lifestyle",
+		title: "Best Internet Providers in Cyprus 2026: Cyta vs Epic vs Cablenet vs Primetel",
+		description:
+			"Cyta, Epic, Cablenet and Primetel compared with prices checked on their own sites in December 2026: fibre and cable speeds, contracts, installation fees, support numbers and how to check which one reaches your address.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "Four companies sell home internet in Cyprus: Cyta, Epic, Cablenet and Primetel. All four have an English website and sell speeds from 200 Mbps up to 1 Gbps. Prices depend on your address, whether you also take mobile or TV from the same company, and the contract length.\n\nAmong the lowest advertised prices in December 2026 were Cablenet's Super 300M (€22 a month on 12 months) and GigaMax 1000M (6 months free, then €30 a month on 24 months), and Epic's 200 Mbps fibre (€19.99 a month in the first year, for Epic mobile customers). Cyta is the dearest on paper, from €39.60 a month with telephony, VAT included. Independent speed tests put Cablenet and Epic ahead of Cyta and Primetel.\n\nThe deciding question is not price but which networks actually reach your door. Check your address on every provider's own checker before you compare plans. Our [ISP comparison tool](/tools/isp-comparison/) lists the four side by side.",
+			},
+			{
+				heading: "The Four Providers Compared",
+				body: "Cyta: the state-owned incumbent. Fibre plans are 200/60, 500/120, 1000/250 and 2000/500 Mbps (download/upload). With telephony they cost €39.60, €50.60, €61.60 and €94.60 a month, VAT included. The connection fee is €69 for the first three tiers and a free Wi-Fi router is included. Cyta also sells TV (Cytavision) and mobile.\n\nEpic: formerly MTN Cyprus, renamed Epic in 2019 and owned by Monaco Telecom. Fibre plans are 200/60, 500/120 and 1000/250 Mbps, plus a 5 Gbps plan. Prices on its fibre page start at €19.99 a month for 200 Mbps in the first year if you also have Epic mobile, and €39.99 if you do not. It also sells older copper plans from 10 to 100 Mbps. Installation was listed at an offer price of €36.\n\nCablenet: GigaMax 1000M gives up to 1000 Mbps down and 50 Mbps up, at €0 for 6 months then €30 a month on a 24-month contract. Super 300M gives up to 300/30 Mbps for €22 a month on 12 months. Standard installation is €150 but was waived on home internet, with a one-off €30 activation fee on the first bill.\n\nPrimetel: Home Fiber at 200/60, 500/120 and 1000/250 Mbps. List prices are €26.99, €29.99 and €34.99 a month, and Primetel says its fibre reaches more than 250,000 homes. Ordered online there is no installation or registration fee. It ran a 50% off Black Friday offer for 12 months, which will have ended.\n\nPrices above are those shown on each company's website on 11 December 2026. Promotions change monthly, and Epic says its fees can rise each 1 February with inflation.",
+			},
+			{
+				heading: "Fibre or Cable?",
+				body: "Cyta, Epic and Primetel sell fibre to the home, with upload speeds of 60 to 250 Mbps on their 200 Mbps to 1 Gbps plans. That matters for video calls and cloud backups. Cablenet's network is cable-based (DOCSIS). In October 2026 Cablenet announced an upgrade of that network towards multi-gigabit speeds. Its plans have much lower upload speeds than fibre (50 Mbps on the 1000M plan against 250 Mbps on the others' 1 Gbps plans).\n\nCablenet also sells some plans over a partner's network instead of its own. Its Super 300M plan is capped at 200 Mbps download when it runs on a partner's network, so ask which type applies to your address.\n\nCyprus Mail reported in November 2026 that fibre now reaches all 282 organised rural communities, but a village being connected does not mean every street is.",
+			},
+			{
+				heading: "What Do Speed Tests Say?",
+				body: "In an independent test by Speedchecker (about 40,000 measurements, 20 January to 10 April 2025), average download speeds were: Cablenet 105.9 Mbps, Epic 98.9 Mbps, Cyta 76.5 Mbps and Primetel 41.6 Mbps.\n\nTreat this as a guide, not a promise. These are averages across all plans, so a provider with many cheap slow plans scores lower, and the data is from early 2025. Your speed depends on the plan, the building and your Wi-Fi.",
+			},
+			{
+				heading: "Check Your Address First",
+				body: "Every provider has an address checker and coverage differs street by street: Cyta (cyta.com.cy/check-fiber-availability), Epic (the availability form on its Epic Fiber page), Cablenet (cablenet.com.cy/en/coverage/) and Primetel (order.primetel.com.cy/fixed/en). None of them publishes a list of cities, so we do not list coverage by city. Check both the street and your building.\n\nIf you rent, tell your landlord or building manager before you order. For apartment blocks Cyta asks you to inform the building's administrator,.",
+			},
+			{
+				heading: "How to Order and What You Need",
+				body: "Bring your ID card or passport and a proof of address, such as a tenancy agreement or a recent utility bill. Epic also asks for last month's invoice if you are moving from another provider. Without proof of permanent residence, Epic's 5 Gbps offer asks for a refundable €160 guarantee.\n\nAllow time. Cyta says fibre activation takes about two months from application, and the technician visit about an hour. Cablenet offers a free 4G modem as a stopgap until installation. Primetel says its technician visit takes 30 to 45 minutes.\n\nIf you are also setting up electricity and water, see [setting up utilities in Cyprus](/guides/utilities-setup-guide/).",
+			},
+			{
+				heading: "Contracts, Switching and Complaints",
+				body: "EU rules cap the initial commitment in a consumer contract at 24 months. Cablenet's GigaMax is on 24 months and its 12-month plans can be cancelled with 30 days' notice for no cost or a €25 admin fee. Epic's 5 Gbps offer needs a 24-month contract. We could not confirm the contract length of Cyta's or Primetel's standard plans from their websites, so ask before you sign.\n\nSupport numbers from Cyprus: Cyta 132 (technical support 24/7), Epic 136 (telesales 159), Cablenet 130 and Primetel 133 (technical support daily 08:00 to 22:00). Primetel also answers on WhatsApp.\n\nIf a provider does not fix a problem, complain to it in writing first. You can then take it to the Office of the Commissioner of Electronic Communications and Postal Regulation (OCECPR), whose dispute body is free, binding on the provider and accepts complaints in Greek or English. Phone +357 22 693000.",
+			},
+			{
+				heading: "Which One Should You Pick?",
+				body: "Most people in a city: compare Cyta, Epic and Primetel fibre quotes, because fibre gives better upload speeds. If your address is only on cable, Cablenet's 1000M plan is the cheapest way to get gigabit download.\n\nIf you also need a mobile plan or TV, ask for the bundle price: Epic sells a fibre, mobile and TV bundle called Epic One from €39.99 a month, Cablenet sells 5G mobile from €15 a month and TV from €5, and Primetel gives a discount to its mobile customers.\n\nOutside the main cities, check all four addresses, because coverage is the deciding factor. Open the [ISP comparison tool](/tools/isp-comparison/) to see the four side by side.",
+			},
+		],
+		faqs: [
+			{
+				q: "Which is the cheapest internet provider in Cyprus?",
+				a: "On advertised prices in December 2026, Epic's 200 Mbps fibre started at €19.99 a month for its mobile customers (€39.99 without), Cablenet's Super 300M was €22 and its GigaMax 1000M €30 after 6 free months, and Primetel's 200 Mbps was €26.99 list price. Cyta's plans start at €39.60 with telephony. Prices change every month.",
+			},
+			{
+				q: "Which internet provider is fastest in Cyprus?",
+				a: "In a Speedchecker test from January to April 2025, Cablenet had the highest average download speed (105.9 Mbps), then Epic (98.9), Cyta (76.5) and Primetel (41.6). These are averages across all plans, not the top speed you will get.",
+			},
+			{
+				q: "Is Epic the same company as MTN?",
+				a: "Epic is the former MTN Cyprus, renamed Epic in 2019. Monaco Telecom bought it in 2018. It is a separate company from Cyta.",
+			},
+			{
+				q: "Is Cablenet fibre or cable?",
+				a: "Cable-based (DOCSIS), and Cablenet announced an upgrade of that network in October 2026. Its upload speeds (50 Mbps on the 1000M plan) are much lower than fibre. Check your address, because Cablenet also sells plans over a partner's network.",
+			},
+			{
+				q: "How long does it take to get internet installed in Cyprus?",
+				a: "Cyta says fibre activation takes about two months from application. Cablenet gives a free 4G modem until its installer comes, and Primetel says its technician visit takes 30 to 45 minutes. Ask for an installation date before you sign.",
+			},
+			{
+				q: "How do I complain about my internet provider in Cyprus?",
+				a: "Complain to the provider in writing first. If that fails, take it to the OCECPR dispute body, which is free, binding and accepts complaints in Greek or English (+357 22 693000).",
+			},
+		],
+	},
 ];
