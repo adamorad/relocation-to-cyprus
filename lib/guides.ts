@@ -2141,12 +2141,30 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "food-delivery-apps",
 		datePublished: "2026-05-29",
-		dateModified: "2026-07-05",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{ label: "Wolt Cyprus: cities and restaurants", url: "https://wolt.com/en/cyp" },
+			{
+				label: "Wolt+ in Cyprus: price and trial",
+				url: "https://wolt.com/en/cyp/paphos/article/CYP_WOLTPLUS_ARTICLE",
+			},
+			{ label: "Bolt Cyprus: cities", url: "https://bolt.eu/en-cy/cities/" },
+			{ label: "Bolt Plus Cyprus: terms", url: "https://bolt.eu/en-cy/plus/" },
+			{
+				label: "Foody app listing (Google Play)",
+				url: "https://play.google.com/store/apps/details?id=com.ideas2life.foodymobile&hl=en",
+			},
+		],
 		category: "lifestyle",
 		title: "Food Delivery in Cyprus 2026: Wolt, Bolt Food, Foody",
 		description:
 			"Which food delivery apps work in Cyprus: Wolt, Bolt Food and Foody compared by city, delivery fees, late-night options and groceries.",
 		sections: [
+			{
+				heading: "Short answer: which delivery apps work in Cyprus",
+				body: "Three apps cover food delivery in Cyprus: Wolt, Foody and Bolt Food. Install Wolt and Foody first. Wolt lists Limassol, Larnaca, Paphos, the capital and the Famagusta district (which includes Ayia Napa and Paralimni), and Foody says it delivers from 2,100+ stores in all cities of Cyprus. Deliveroo and efood do not operate here. For free delivery, Wolt+ costs €5.99 a month after a 30-day free trial, and Bolt Plus covers Bolt Food delivery fees up to €3 on restaurant orders of €8 or more. Wolt Market also delivers groceries within the hour. Outside the main towns, expect little or no delivery. Prices and coverage checked on each app's own pages on 11 December 2026.",
+			},
 			{
 				heading: "The three main apps and how they divide the market",
 				body: "Cyprus has three meaningful food delivery platforms. Bolt Food is the dominant player with the widest restaurant selection in the three main cities — Limassol, Paphos, and Larnaca. It entered the Cyprus market around 2020 and has been aggressive in signing up restaurants, giving it the broadest coverage for both international cuisine and local Cypriot restaurants. Wolt has a smaller restaurant catalogue but strong quality curation — it tends to onboard restaurants that present well and deliver consistently, so average order quality is often better even if selection is narrower. Foody is the local Cypriot alternative, launched by a Cypriot company, with particular strength in signing up independent Cypriot restaurants that the international platforms have not yet reached. For a relocator, the practical strategy is to have all three installed: use Bolt Food for selection and speed, Wolt when you want a reliable result from a known restaurant, and Foody to discover local spots not listed elsewhere.",
@@ -2157,7 +2175,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "Fees, minimums, and subscription plans",
-				body: "Delivery fees across all three platforms are modest by EU standards: typical range is €1–3 per order depending on distance and whether the restaurant has a promotional rate. Platform fees (service charges) add another €0.30–0.70 in most cases. Minimum order values are typically €8–15 depending on the restaurant; most Cypriot restaurants set their minimum at €10–12. The platforms all offer subscription plans that eliminate delivery fees: Bolt Food's Bolt Pass runs approximately €5–7/month and covers unlimited free deliveries from eligible restaurants. Wolt+ is similarly priced. These subscriptions pay for themselves quickly for anyone ordering 2–3 times per week, and both plans include other Bolt/Wolt service discounts (rides, etc.) which makes them particularly useful to new residents. Foody does not currently have an equivalent subscription plan. Promo codes are common on all three apps in the first month after sign-up — check in-app on first launch.",
+				body: "Delivery fees across all three platforms are modest by EU standards: typical range is €1–3 per order depending on distance and whether the restaurant has a promotional rate. Platform fees (service charges) add another €0.30–0.70 in most cases. Minimum order values are typically €8–15 depending on the restaurant; most Cypriot restaurants set their minimum at €10–12. Wolt and Bolt both sell subscriptions that remove delivery fees: Wolt+ costs €5.99 a month after a 30-day free trial, and Bolt Plus covers Bolt Food delivery fees up to €3 on restaurant orders of €8 or more (Bolt does not publish the monthly price on its Cyprus page). These subscriptions pay for themselves quickly for anyone ordering 2–3 times per week, and both plans include other Bolt/Wolt service discounts (rides, etc.) which makes them particularly useful to new residents. Promo codes are common on all three apps in the first month after sign-up, check in-app on first launch.",
 			},
 			{
 				heading: "Delivery times and late-night options",
@@ -2175,11 +2193,11 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		faqs: [
 			{
 				q: "What is the best food delivery app in Cyprus?",
-				a: "Bolt Food is the best all-round option in Cyprus — it has the largest restaurant selection across Limassol, Larnaca, and Paphos, the most accurate tracking, and a Bolt Pass subscription (approximately €5–7/month) that eliminates delivery fees. Wolt is the better choice when you want a reliably good result from a curated restaurant. Foody is worth installing specifically to find independent Cypriot restaurants not listed on the other two platforms.",
+				a: "Bolt Food is the best all-round option in Cyprus: it has the largest restaurant selection across Limassol, Larnaca, and Paphos, the most accurate tracking, and a Bolt Plus subscription that covers delivery fees up to €3 per order. Wolt is the better choice when you want a reliably good result from a curated restaurant. Foody is worth installing specifically to find independent Cypriot restaurants not listed on the other two platforms.",
 			},
 			{
 				q: "Does Deliveroo operate in Cyprus?",
-				a: "No. Deliveroo does not operate in Cyprus. The three platforms active in Cyprus are Bolt Food, Wolt, and the locally founded Foody. UK expats relocating to Cyprus should expect Bolt Food to be the closest functional equivalent to Deliveroo in terms of coverage and app experience.",
+				a: "No. Deliveroo does not operate in Cyprus. The three platforms active in Cyprus are Wolt, Foody and Bolt Food. efood, common in Greece, does not deliver in Cyprus either. UK expats relocating to Cyprus should expect Bolt Food to be the closest functional equivalent to Deliveroo in terms of coverage and app experience.",
 			},
 			{
 				q: "Is there 24-hour food delivery in Cyprus?",
@@ -2187,7 +2205,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				q: "How much does food delivery cost in Cyprus?",
-				a: "Delivery fees are typically €1–3 per order, with a platform service charge of €0.30–0.70. Most restaurants set a minimum order of €10–12. With a Bolt Pass or Wolt+ subscription (approximately €5–7/month), delivery fees are eliminated on eligible restaurants, which pays for itself in 2–3 orders per week.",
+				a: "Delivery fees are typically €1–3 per order, with a platform service charge of €0.30–0.70. Most restaurants set a minimum order of €10–12. With Wolt+ (€5.99 a month after a 30-day free trial) or Bolt Plus (covers delivery fees up to €3 on restaurant orders of €8 or more), delivery fees are removed on eligible orders.",
 			},
 			{
 				q: "Does food delivery work in Paphos?",
