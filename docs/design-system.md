@@ -1,5 +1,7 @@
 # Design system
 
+The brand layer (logo, palette roles, type styles, pictures, layouts for social and ads, the never-do list) is in [DESIGN.md](../DESIGN.md). Read it first for anything that is not a site page.
+
 Every page on RealCy.app is built from the shared components in `components/ui/` and one of the page templates in `components/templates/`. The homepage (`components/home/*`) is the visual reference: white cards with a 16px radius and a 1px `border-line`, icon tiles on sky backgrounds, navy (`text-ink`) headings, primary `#087f98` buttons with white text, sky panels and the Manrope font.
 
 A live showcase of every component and template is at `/design-system/` (noindex, not in the sitemap or search). Check it after changing a component.
