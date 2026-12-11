@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- ISP comparison tool: removed claims that could not be verified (Cyta and MTN partnership, coverage by city, mobile prices, coverage percentages, eSIM flags, "third-largest" provider). Cyta and Epic (the former MTN Cyprus) are now shown as separate companies; mobile tab lists the carriers with links to current plans.
+
 - New guide /guides/best-internet-providers-cyprus/: Cyta, Epic, Cablenet and Primetel compared on plans, prices, contracts, support numbers and speed tests, all checked on the providers' own sites in December 2026, how to check your address, what to bring, and how to complain to OCECPR. Links to the ISP comparison tool.
 
 - New guide /guides/cyprus-whatsapp-telegram-groups/: the biggest Cyprus expat Telegram groups with member counts checked on their t.me pages (mostly Russian and Ukrainian), groups by city, housing, jobs and IT channels, how to find private WhatsApp groups, and rental-scam warnings from the police and the estate agents' council. Built for questions people ask ChatGPT and for 'cyprus telegram groups' searches. Linked from the expat communities directory.
