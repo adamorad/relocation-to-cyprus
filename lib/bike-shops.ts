@@ -41,4 +41,11 @@ export const BIKE_SHOPS: ReadonlyArray<BikeShop> = [
     email: "info@awol.com.cy",
     website: "https://www.awol.com.cy",
   },
+  {
+    name: "Larnaca Pro Cycle",
+    city: "Larnaca",
+    address: "27 Konstanou Kanari, 6013 Larnaca, Cyprus",
+    phone: "+357 24 632028",
+    website: "https://www.larnacaprocycle.com",
+  },
 ];
