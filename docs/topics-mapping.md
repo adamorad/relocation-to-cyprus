@@ -20,8 +20,8 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | Family & schools | `/family-and-schools/` | 7 | 3 | 1 | 11 | 13 |
 | Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
 | Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 47 |
-| Property | `/property/` | 9 | 2 | 5 | 16 | 16 |
-| **All** | | 89 | 37 | 31 | 157 | |
+| Property | `/property/` | 10 | 2 | 5 | 17 | 17 |
+| **All** | | 90 | 37 | 31 | 158 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -115,6 +115,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Cyprus Mortgages for Foreigners: 2026 Guide](/guides/cyprus-mortgage-foreigners/) | Property |  |  | Financing a purchase; moved from Money & paperwork in Phase 4. |
 | [Buying a New Development in Cyprus 2026](/guides/new-development-buying-guide/) | Property |  |  |  |
 | [Property Lawyers in Cyprus 2026: Fees & Guide](/guides/property-lawyers-cyprus/) | Property |  |  | Choosing a conveyancing lawyer; shown under Professionals on /property/. |
+| [Property Management in Cyprus 2026: What Managers Do, What They Charge and What to Check](/guides/property-management-cyprus/) | Property |  |  | Hiring a property manager; companion to the property management directory. |
 | [Cyprus Property Taxes 2026: VAT, Transfer Fees & CGT](/guides/property-taxes-2026/) | Property |  |  | Taxes on buying and owning property; moved from Money & paperwork in Phase 4. |
 | [Cyprus Rental Income Tax 2026: Landlord Guide](/guides/rental-income-tax-cyprus/) | Property |  |  | Landlord tax; moved from Money & paperwork in Phase 4. |
 | [Cyprus Title Deed Guide 2026: Full Overview](/guides/title-deed-status-guide/) | Property |  |  |  |
