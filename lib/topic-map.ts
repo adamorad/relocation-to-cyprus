@@ -141,6 +141,7 @@ export const GUIDE_TOPICS = {
 
 	// Home & bills
 	"utilities-setup-guide": { topic: "home-and-bills" },
+	"best-internet-providers-cyprus": { topic: "home-and-bills" },
 	"solar-energy-guide": {
 		topic: "home-and-bills",
 		why: "Old category Environment; it is about cutting the electricity bill.",

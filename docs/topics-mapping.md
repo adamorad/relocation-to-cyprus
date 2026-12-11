@@ -14,14 +14,14 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Health | `/health/` | 9 | 3 | 1 | 13 | 14 |
 | Getting around | `/getting-around/` | 8 | 1 | 2 | 11 | 11 |
-| Home & bills | `/home-and-bills/` | 8 | 3 | 3 | 14 | 18 |
+| Home & bills | `/home-and-bills/` | 9 | 3 | 3 | 15 | 19 |
 | Money & paperwork | `/money-and-paperwork/` | 16 | 5 | 10 | 31 | 43 |
 | Food & shopping | `/food-and-shopping/` | 5 | 5 | 0 | 10 | 11 |
 | Family & schools | `/family-and-schools/` | 7 | 3 | 1 | 11 | 13 |
 | Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
 | Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 47 |
 | Property | `/property/` | 9 | 2 | 5 | 16 | 16 |
-| **All** | | 85 | 37 | 31 | 153 | |
+| **All** | | 86 | 37 | 31 | 154 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -50,6 +50,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Finding a Tradesperson in Cyprus: Licences, Checks and Quotes](/guides/finding-tradespeople-cyprus/) | Home & bills |  |  | Licences, checks and quotes before hiring a tradesperson for the home. |
 | [Short-Term to Long-Term Rental in Cyprus](/guides/rental-transition-guide/) | Home & bills | Moving to Cyprus |  | Old category Property; it is about renting a home, not buying. |
 | [Solar Panels in Cyprus: Self-Consumption Rules & Costs](/guides/solar-energy-guide/) | Home & bills |  |  | Old category Environment; it is about cutting the electricity bill. |
+| [Best Internet Providers in Cyprus 2026: Cyta vs Epic vs Cablenet vs Primetel](/guides/best-internet-providers-cyprus/) | Home & bills |  |  |  |
 | [Cyprus Utilities Setup 2026: Electricity & Water](/guides/utilities-setup-guide/) | Home & bills |  |  |  |
 | [Recycling in Cyprus: Green Dot Bins, Collection Days, Glass](/guides/waste-recycling-guide/) | Home & bills | Community & leisure |  | Bins and collections are a household chore; also covers sustainable living (Beyond the bins). |
 | [Water Quality & Scarcity in Cyprus: Key Facts](/guides/water-quality-scarcity/) | Home & bills |  |  | Old category Environment; tap water, filters and supply at home. |

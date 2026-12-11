@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New guide /guides/best-internet-providers-cyprus/: Cyta, Epic, Cablenet and Primetel compared on plans, prices, contracts, support numbers and speed tests, all checked on the providers' own sites in December 2026, how to check your address, what to bring, and how to complain to OCECPR. Links to the ISP comparison tool.
+
 - New guide /guides/cyprus-whatsapp-telegram-groups/: the biggest Cyprus expat Telegram groups with member counts checked on their t.me pages (mostly Russian and Ukrainian), groups by city, housing, jobs and IT channels, how to find private WhatsApp groups, and rental-scam warnings from the police and the estate agents' council. Built for questions people ask ChatGPT and for 'cyprus telegram groups' searches. Linked from the expat communities directory.
 
 - New guide /guides/english-speaking-therapists-cyprus/: where to find an English-speaking psychologist (Cyprus Psychological Association list), how to check registration (Psychologists Registration Board, Law 68(I)/1995; Medical Council for psychiatrists), what GeSY covers (clinical psychologists by referral; psychiatrists 6 or 25 euro), SHSO public services and crisis lines with their real hours. Built for searches such as 'english speaking expat therapist in cyprus' and 'gesy psychologists list' (about 150 Google impressions in 8 weeks, all on the mental health directory, 1 click). Linked from the mental health directory.

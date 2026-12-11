@@ -61,6 +61,10 @@ export default function IspComparisonPage() {
 			}}
 			nextSteps={[
 				{
+					href: "/guides/best-internet-providers-cyprus/",
+					label: "Best Internet Providers in Cyprus 2026",
+				},
+				{
 					href: "/guides/utilities-setup-guide/",
 					label: "Setting Up Utilities in Cyprus",
 				},
