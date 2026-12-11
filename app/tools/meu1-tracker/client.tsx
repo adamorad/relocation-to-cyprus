@@ -27,7 +27,7 @@ const ITEMS: ChecklistItem[] = [
 	{
 		id: "health_insurance",
 		label: "Proof of Health Insurance or GeSY Registration",
-		note: "Either a private health insurance policy valid in Cyprus, or proof you have enrolled in GeSY (the Cyprus General Healthcare System) at hio.org.cy.",
+		note: "Either a private health insurance policy valid in Cyprus, or proof you have enrolled in GeSY (the Cyprus General Healthcare System) at gesy.org.cy.",
 	},
 	{
 		id: "funds",

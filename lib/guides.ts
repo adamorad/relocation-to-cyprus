@@ -387,7 +387,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "Week 3–4: GeSY, utilities, and broadband",
-				body: "Register with GeSY (General Healthcare System) at hio.org.cy, you need your ARC or Yellow Slip number, or the registration details the HIO portal asks for, so check hio.org.cy for the current requirements. Registration gives you access to free or subsidised primary care, GP referrals, and most hospital procedures with small co-payments. It's worth registering even if you also carry private health insurance, since it costs nothing and provides emergency coverage. Electricity (EAC) and water are set up through your landlord's transfer, your letting agent handles the paperwork, but you provide your passport and ARC/Yellow Slip. Plan ahead: ask EAC for the current connection timeline. Broadband: Cablenet, Primetel, Epic and Cyta all offer fibre packages; compare current prices and order on your first day in the apartment, as installation is not instant. For the gap period, your mobile data SIM (from week one) and most landlords' existing WiFi get you through. If you have no car yet, a [monthly car rental](/guides/long-term-car-rental-cyprus/) covers the errands these first weeks involve (appointments, viewings, the supermarket run).",
+				body: "Register with GeSY (General Healthcare System) at gesy.org.cy, you need your ARC or Yellow Slip number, or the registration details the HIO portal asks for, so check gesy.org.cy for the current requirements. Registration gives you access to free or subsidised primary care, GP referrals, and most hospital procedures with small co-payments. It's worth registering even if you also carry private health insurance, since it costs nothing and provides emergency coverage. Electricity (EAC) and water are set up through your landlord's transfer, your letting agent handles the paperwork, but you provide your passport and ARC/Yellow Slip. Plan ahead: ask EAC for the current connection timeline. Broadband: Cablenet, Primetel, Epic and Cyta all offer fibre packages; compare current prices and order on your first day in the apartment, as installation is not instant. For the gap period, your mobile data SIM (from week one) and most landlords' existing WiFi get you through. If you have no car yet, a [monthly car rental](/guides/long-term-car-rental-cyprus/) covers the errands these first weeks involve (appointments, viewings, the supermarket run).",
 			},
 			{
 				heading: "Month 1: car, direct debits and local services",
@@ -1497,9 +1497,29 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "gesy-registration-guide",
 		datePublished: "2026-05-29",
-		dateModified: "2026-10-02",
-		lastChecked: "2026-10-02",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
 		sources: [
+			{
+				label: "Cyprus Mail: How healthcare works in Cyprus, GESY explained (28 January 2026)",
+				url: "https://cyprus-mail.com/2026/01/28/how-healthcare-works-in-cyprus-gesy-explained-costs-compared-and-who-qualifies",
+			},
+			{
+				label: "Zeno Legal: GESY registration for new residents (updated 20 November 2026)",
+				url: "https://www.zenolegal.com/resources/cyprus-gesy-registration-new-residents-2026",
+			},
+			{
+				label: "Cyprus Mail: two new functions added to the GESY system (24 November 2022)",
+				url: "https://cyprus-mail.com/2022/11/24/two-new-functions-added-to-users-gesy-system",
+			},
+			{
+				label: "Cyprus Mail: GESY beneficiaries asked to update their online medical profile (28 March 2024)",
+				url: "https://cyprus-mail.com/2024/03/28/gesy-beneficiaries-requested-to-update-their-online-medical-profile",
+			},
+			{
+				label: "Health Insurance Organisation (GESY): official site",
+				url: "https://www.gesy.org.cy/en-us/",
+			},
 			{
 				label: "Tax Department: Guide to the 2025 tax return (Greek, PDF)",
 				url: "https://www.gov.cy/media/sites/167/2026/06/Guide-for-completion-of-tax-return-2025-EL.pdf",
@@ -1508,53 +1528,49 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "healthcare",
 		title: "GeSY Portal Login and Registration: Cyprus 2026 Guide",
 		description:
-			"Where to log in to the GeSY beneficiary portal, how to register step by step, get your beneficiary number and choose a personal doctor. Who can enrol.",
+			"How GeSY registration works in Cyprus: the beneficiary portal at gesy.org.cy, who is eligible, how to pick a personal doctor, what you pay and who to call.",
 		sections: [
 			{
-				heading: "Who must register and why it matters",
-				body: "GeSY is Cyprus's public health insurance. You pay 2.65% of income (4.00% on self-employed profits), capped at annual income of €180,000, as of the 2025 tax-year Tax Department guide (accessed 2026-10-05). Register and choose a personal doctor through the HIO beneficiary portal; confirm eligibility with HIO (17000) if all your income is foreign.\n\nGeSY (General Healthcare System, from the Greek Γενικό Σύστημα Υγείας) launched in June 2019 and became fully operational for all services in June 2020. The GeSY portal is at gesyportal.hio.org.cy: this is where you register, choose your personal doctor, and manage your account. Employees, self-employed people and pensioners contribute through their income. Whether other residents, such as Digital Nomad Visa holders whose income is all from abroad, count as GeSY beneficiaries depends on HIO rules, so ask the Health Insurance Organisation (gesy.org.cy, contact centre 17000) about your own case. Unlike the old system where public healthcare was free but largely inaccessible to non-citizens and of highly variable quality, GeSY creates a single-payer insurance model where all registered residents have equal access to GPs, specialists, and public hospitals. The practical reason to register immediately upon arrival: without a registered personal doctor (GeSY uses the term 'personal doctor'), you cannot get GP referrals or prescription coverage, and attending a public hospital A&E without a GeSY card results in higher co-payments. Registration takes about 20 minutes online at gesyportal.hio.org.cy if you have your documents ready.",
+				heading: "Who is covered and why it matters",
+				body: "GeSY is Cyprus's public health insurance, run by the Health Insurance Organisation (HIO). Cover depends on legal residence in Cyprus, not on nationality alone. Cyprus Mail (28 January 2026) lists Cypriots who normally live here, EU, EEA and Swiss citizens who work, are self-employed, hold permanent residence or have an S1 form, non-EU nationals with a valid residence permit and permanent or long-term residence or equal-treatment rights, and refugees. Tourists and short-term visitors are not covered.\n\nA residence document alone does not decide it. Zeno Legal (updated 20 November 2026) says HIO checks which beneficiary category you fall into: a Yellow Slip alone is not enough for an EU citizen, a Pink Slip alone is not enough for a non-EU employee, and an S1 form needs its own HIO assessment. Each family member enrols individually. If you are unsure about your own case, call the GeSY contact centre on 17000 before you rely on it.\n\nYou pay by contribution from income: 2.65% for employees and pensioners (their employer pays a further 2.90%) and 4.00% for the self-employed, on income up to €180,000 a year (Tax Department guide to the 2025 tax return; Zeno Legal).",
 			},
 			{
-				heading: "5-step GeSY registration checklist",
-				body: "Step 1 — Gather your documents: your ARC number (non-EU residents) or Yellow Slip number (EU residents), valid passport, a Cypriot mobile number for SMS verification, and an active email address. Step 2 — Create your HIO account: go to hio.org.cy, navigate to Beneficiaries > New Registration, and enter your identity details. The portal is available in English, Greek, Russian, and Arabic. Step 3 — Complete SMS verification: a one-time password is sent to your Cypriot mobile number; codes are valid for five minutes only. Step 4 — Confirm your details: select your employment status (employed, self-employed, pensioner, or unemployed), enter your residential address in Cyprus, and choose your preferred language. Step 5 — Receive your beneficiary number: the system issues your GeSY beneficiary number immediately on completion — this is your active credential from day one. The physical HIO card (blue, with a magnetic strip) is posted to your registered address within 2–4 weeks. Use your beneficiary number at GP visits and pharmacies while you wait for the card to arrive.",
+				heading: "Registering as a beneficiary",
+				body: "Registration is done on the Beneficiary Portal of the GeSY website, gesy.org.cy. Zeno Legal says you need an email address and a Cyprus mobile number to create and activate your account. HIO checks your details against the Civil Registry, the Migration Department and the Social Insurance Services. Non-Cypriots use their ARC or the other identity details HIO asks for in their category, and Cypriots use their identity card.\n\nIf HIO cannot identify you in those registers, you send an online request, then print it and post it to HIO with the evidence it asks for. We could not open gesy.org.cy when we wrote this, so the exact screens and wording may differ: follow what the portal shows, and call 17000 if you get stuck.",
 			},
 			{
-				heading: "Registration process on hio.org.cy",
-				body: "The Health Insurance Organisation (HIO) portal at hio.org.cy is the registration entry point. You will need your ARC number (for non-EU residents) or Yellow Slip registration number (for EU residents), your passport, a valid email address, and a Cypriot mobile number for the SMS verification step. Navigate to the 'Beneficiaries' section, select 'New Registration', and complete the identity verification. You will be asked to confirm your residential address in Cyprus, your employment status (employed, self-employed, pensioner, unemployed), and your preferred language. After completing registration, the system assigns you a GeSY beneficiary number, which is your permanent reference. The physical HIO card — a blue card with a magnetic strip — is posted to your registered address within 2–4 weeks; in the meantime your beneficiary number and the HIO app (iOS and Android) serve as your credential. Keep the beneficiary number written down separately: you will need it the first time you visit a doctor before the card arrives.",
+				heading: "Choosing a personal doctor",
+				body: "Registering as a beneficiary is one step. You must also be on a personal doctor's list. Zeno Legal describes two routes: register online through the portal, then visit the doctor, who accepts you, to sign a Mutual Acceptance Form, or walk into the surgery and the doctor submits the registration during your visit.\n\nWhich doctor you can pick depends on age (Zeno Legal, citing HIO): under 15, a children's doctor (or an adult-care doctor where there is no paediatrician); 15 to 18, either; 18 and over, an adult-care doctor; 65 and over, an adult-care or geriatric doctor. Your personal doctor is where referrals to specialists start.\n\nHow often you can change doctor is not clear: Zeno Legal reports that two HIO pages give different intervals. Ask on 17000 before you plan a switch.",
 			},
 			{
-				heading: "Choosing your personal doctor",
-				body: "After registering as a beneficiary, you must choose a personal doctor (GeSY-contracted GP) within 30 days. The HIO portal lists all GPs who accept GeSY patients; you can search by city, language spoken, and gender. In Limassol and Paphos, finding an English-speaking GeSY GP is straightforward — most clinics in expat areas have at least one English-fluent doctor. In rural areas or smaller towns, language can be a constraint. Your personal doctor is the gatekeeper for specialist referrals: without a referral from your GeSY GP, specialist visits are either not covered or attract a higher co-payment. You can change your personal doctor once every six months via the HIO portal. The practical tip: visit your chosen GP once for a routine check in your first month, even if you have no medical needs — it establishes the relationship and ensures you know how the system works before you actually need it.",
+				heading: "Seeing your medical record online",
+				body: "Once your account is created and activated, the portal can show your medical history, including referrals, prescriptions and services, and the expected and final co-payment for each service (HIO statement, reported by Cyprus Mail, 24 November 2022). Zeno Legal says to get access to your record you ask your doctor for a verification code, and a second code is sent to your registered email. The doctor's code is not a new username or password.\n\nKeep your mobile number and email up to date in the GeSY database. The patients' association Osak (Cyprus Mail, 28 March 2024) says many files have wrong details, and that activating your profile lets you spot services recorded in your name that you did not receive.",
 			},
 			{
-				heading: "Contribution rates and what they cover",
-				body: "GeSY is funded through payroll contributions. For employed individuals: the employee contributes 2.65% of gross salary, the employer contributes 2.90%, and the state contributes an additional 4.70% for the beneficiary pool (employer and state rates: not re-checked against a primary source). For self-employed individuals: the contribution is 4.00% of profit. For pensioners: 2.65% of pension income. The contribution applies to annual earnings up to €180,000 (Tax Department 2025 return guide, accessed 2026-10-05). Contributions are deducted automatically for employees; self-employed individuals pay via tax return. What is covered: visits to your personal doctor (free, no co-payment), specialist visits via referral (€6 co-payment per visit; not re-checked), prescription medications (€1 co-payment for generics, higher for branded drugs; not re-checked), accident and emergency, most public hospital procedures and admissions, physiotherapy (limited sessions), mental health services (limited sessions). Dental is covered in a limited way, see the Dental Care guide for specifics. Items not covered include aesthetic procedures, elective cosmetic surgery, and some specialist procedures that exceed GeSY's reference pricing schedule.",
-			},
-			{
-				heading: "GeSY for self-employed and non-standard residents",
-				body: "Self-employed residents register under the 'self-employed' beneficiary category and pay 4.00% of declared insurable income rather than the employed rate. If you hold a Digital Nomad Visa and all your income comes from abroad, ask the Health Insurance Organisation (gesy.org.cy, contact centre 17000) whether you are a GeSY beneficiary and what you would pay before you rely on it. If you hold both private health insurance and GeSY, you are still legally required to make GeSY contributions; opting out of the public system is not permitted. Most long-term residents keep both, using GeSY for routine care and private insurance for faster specialist access and private hospital admissions.",
+				heading: "What you pay at the point of care",
+				body: "Cyprus Mail (28 January 2026) gives these usual charges: no charge for your personal doctor, about €6 for a specialist with a referral and about €25 without one, about €1 per prescription item and about €10 for A&E, with yearly caps. Treat these as a guide and check the current amounts on gesy.org.cy.\n\nFor dental care see the Dental Care guide. If you also hold private health insurance, ask HIO on 17000 how it fits with your GeSY contributions.",
 			},
 		],
 		faqs: [
 			{
 				q: "What is the GeSY portal URL?",
-				a: "The GeSY patient portal is at gesyportal.hio.org.cy. This is where you register as a beneficiary, choose your personal doctor, view your medical history, and manage your GeSY account. The main HIO organisation website is hio.org.cy.",
+				a: "Registration and the beneficiary portal are on the GeSY website, gesy.org.cy, which is run by the Health Insurance Organisation. We could not open the site when we updated this guide, so start from gesy.org.cy and follow its Beneficiaries section rather than a bookmarked link.",
 			},
 			{
 				q: "How do I register for GeSY in Cyprus?",
-				a: "Register at gesyportal.hio.org.cy. You need your ARC number (non-EU residents) or Yellow Slip number (EU citizens), a valid passport, a Cyprus mobile number for SMS verification, and an email address. The process takes around 20 minutes. After completing registration you receive a GeSY beneficiary number immediately; the physical HIO card arrives by post within 2–4 weeks.",
+				a: "Create and activate an account on the Beneficiary Portal at gesy.org.cy using an email address and a Cyprus mobile number. HIO checks you against the Civil Registry, Migration Department and Social Insurance Services, using your ARC or identity details. Then join a personal doctor's list, online or at the surgery. If you cannot be identified, send the online request and post the printed copy to HIO.",
 			},
 			{
 				q: "How much does GeSY cost in 2026?",
-				a: "For employees: 2.65% of gross salary (employee share), with the employer contributing a further 2.90%. For self-employed individuals: 4.00% of declared income, up to €180,000 a year. For pensioners: 2.65% of pension income. Contributions are deducted automatically for employees and paid via tax return for the self-employed.",
+				a: "Employees and pensioners pay 2.65% of income, and employers add 2.90% for their staff. Self-employed people pay 4.00% of profit. All are charged on income up to €180,000 a year.",
 			},
 			{
 				q: "Can I register for GeSY on a Digital Nomad Visa?",
-				a: "Check with the Health Insurance Organisation (gesy.org.cy, contact centre 17000) first. Whether a Digital Nomad Visa holder whose income is all from abroad counts as a GeSY beneficiary, and what they would pay, depends on HIO rules this guide has not been able to confirm. If you are eligible, you register at gesyportal.hio.org.cy using your ARC number.",
+				a: "Call the GeSY contact centre on 17000 first. Cover depends on your beneficiary category, and we could not confirm how HIO treats Digital Nomad Visa holders whose income is all from abroad.",
 			},
 			{
-				q: "What does GeSY cover?",
-				a: "GeSY covers GP visits (no co-payment for your registered personal doctor), specialist visits via referral (€6 co-payment), prescription medications (€1 for generics), A&E, most public hospital admissions and procedures, physiotherapy (limited sessions), and mental health sessions (limited). Dental cover under GeSY is limited and its scope changes; check the HIO dental services page (gesy.org.cy) before assuming you will pay privately. Private health insurance is commonly held alongside GeSY for faster specialist access and private hospital admissions.",
+				q: "What does GeSY cost when I see a doctor?",
+				a: "Cyprus Mail (January 2026) reports no charge for your personal doctor, about €6 for a specialist with a referral (about €25 without), about €1 per prescription item and about €10 for A&E, with yearly caps. Check current amounts on gesy.org.cy.",
 			},
 		],
 	},
