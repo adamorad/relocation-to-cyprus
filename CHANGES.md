@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Titles and meta descriptions rewritten for 8 pages that rank around position 8 to 12 with under 1% clicks (Search Console 11-11..12-08): farmers markets, international food, tax return filing, international school fees, climate by month, Schengen, healthcare and permanent residence after 5 years. Every claim is already on the page it describes. Page headings are unchanged. Recheck around 2027-01-11.
+
 - Halal and kosher directory: the kosher list now matches the venue pages on Chabad of Limassol (read 11 December 2026): Allenby (supervisor Rabbi Yair Baitz named on its page), Kosher Limassol grocery (Mehadrin), Moses Kosher, Asado kosher, Delicateso and Honi Poke & Sushi, each with its address and phone. Where a page names no supervisor the entry says to ask Chabad. Helen Take Away and Lemar now say they rest on third-party listings only.
 
 - New guide /guides/halal-kosher-food-cyprus/: the six kosher places Chabad of Limassol lists (and the one with a named supervisor), kosher supermarket tips from Chabad's guide, which halal venues say halal on their own pages, and what Regulation 1099/2009 says about religious slaughter. Read on 11 December 2026. No Cyprus halal certifier or Cyprus slaughter rules were found, and the guide says so. Links to the halal and kosher directory section.

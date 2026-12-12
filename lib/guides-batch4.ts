@@ -103,9 +103,9 @@ export const GUIDES_BATCH4: GuideInfo[] = [
 			},
 		],
 		category: "tax",
-		title: "Cyprus Tax Return 2026: Filing Your TD1 Form",
+		title: "Cyprus Tax Return 2026: How to File a TD1 on TAXISnet",
 		description:
-			"How to file your Cyprus TD1 personal income tax return via TAXISnet — who must file, the 2026 deadline, non-dom relief, and the 50% expat exemption.",
+			"How to file a Cyprus tax return (TD1) on TAXISnet: who must file (over €19,500 for 2025), the passed 30 November 2026 deadline, and Tax For All from 2026.",
 		sections: [
 			{
 				heading: "Who Must File — and the Deadline for Tax Year 2025",
