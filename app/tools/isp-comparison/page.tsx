@@ -74,7 +74,7 @@ export default function IspComparisonPage() {
 				{ href: "/guides/", label: "Explore Cyprus guides" },
 				{ href: "/tools/", label: "All tools" },
 			]}
-			disclaimer="Plans and prices change frequently. Verify at provider websites before signing. Prices and speeds are not quoted here because they were not verified against provider pages as of 2026-10-07. Actual available speeds depend on your specific address and infrastructure type."
+			disclaimer="Plans and prices change frequently. Verify at provider websites before signing. Prices and speeds are not quoted here because they change often; our guides give prices read from each provider's own pages on 11 December 2026. Actual available speeds depend on your specific address and infrastructure type."
 		>
 			<script
 				type="application/ld+json"
