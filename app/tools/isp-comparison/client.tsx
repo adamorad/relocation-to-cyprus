@@ -129,7 +129,7 @@ export default function ISPComparisonPage() {
 							{ header: "Provider" },
 							{ header: "Type" },
 							{ header: "Current plans and prices" },
-							{ header: "English" },
+							{ header: "English website" },
 						]}
 						rows={BROADBAND.map((isp) => [
 							providerLink(isp.name, isp.website),

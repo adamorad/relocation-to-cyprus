@@ -108,7 +108,7 @@ export const TOOLS: ReadonlyArray<ToolEntry> = [
 		href: "/tools/isp-comparison/",
 		title: "Internet & Mobile Provider Comparison",
 		description:
-			"Compare home broadband (Cyta, Epic, Primetel, Cablenet) and mobile carriers on speed, price, contract terms, eSIM, and city coverage.",
+			"Compare home broadband (Cyta, Epic, Primetel, Cablenet) and mobile carriers by technology, with links to each provider's current plans.",
 		category: "Cost & Budget",
 	},
 	{
