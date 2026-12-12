@@ -15,7 +15,7 @@ export const SECTION_GUIDES: Record<string, ReadonlyArray<string>> = {
 	"after-school-activities": ["kids-camps-after-school-activities-cyprus"],
 	"art-culture": [],
 	"bike-shops": ["cycling-guide"],
-	"childcare-nurseries": [],
+	"childcare-nurseries": ["nurseries-pre-school-cyprus"],
 	"co-living": [],
 	"community-gardens": [],
 	"corporate-services": ["cyprus-company-formation", "company-types-comparison"],

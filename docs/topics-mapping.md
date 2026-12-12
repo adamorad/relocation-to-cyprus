@@ -17,11 +17,11 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | Home & bills | `/home-and-bills/` | 10 | 3 | 3 | 16 | 20 |
 | Money & paperwork | `/money-and-paperwork/` | 17 | 5 | 10 | 32 | 45 |
 | Food & shopping | `/food-and-shopping/` | 6 | 5 | 0 | 11 | 12 |
-| Family & schools | `/family-and-schools/` | 8 | 3 | 1 | 12 | 14 |
+| Family & schools | `/family-and-schools/` | 9 | 3 | 1 | 13 | 15 |
 | Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
 | Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 47 |
 | Property | `/property/` | 10 | 2 | 5 | 17 | 17 |
-| **All** | | 92 | 37 | 31 | 160 | |
+| **All** | | 93 | 37 | 31 | 161 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -85,6 +85,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [International School Fees in Cyprus 2026, by Age and City](/guides/international-school-fees-cyprus/) | Family & schools |  |  |  |
 | [Kids Camps and After-School Activities in Cyprus: Free Summer Schools, Camps and Costs](/guides/kids-camps-after-school-activities-cyprus/) | Family & schools |  |  | Camps and after-school care for children; companion to the summer camps and after-school directories. |
 | [Maternity and Paternity Rights in Cyprus: What Employed Parents Are Entitled To](/guides/maternity-paternity-rights/) | Family & schools | Money & paperwork |  |  |
+| [Nurseries and Pre-School in Cyprus: Age Rules, Fees and Subsidies](/guides/nurseries-pre-school-cyprus/) | Family & schools |  |  | Nurseries and pre-primary school for young children; companion to the childcare and nurseries directory. |
 | [Schools in Cyprus for Expat Kids: Public vs International](/guides/schools-in-cyprus/) | Family & schools |  |  |  |
 | [Special Educational Needs in Cyprus: SEN Guide](/guides/sen-guide/) | Family & schools |  |  |  |
 | [Universities in Cyprus: Guide for Students](/guides/universities-in-cyprus/) | Family & schools |  |  |  |
