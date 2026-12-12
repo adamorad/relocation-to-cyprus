@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Property management directory: DOM Real Estate, Ledra Estates, RE/MAX Cyprus and STAY Short Lets now match their own sites (read 12 December 2026). DOM is listed as a sales and rentals agency (registration 1100, licence 338/E) whose pages describe no management service. Ledra Estates moves from Limassol to Nicosia (historic listed properties, registration No. 982, Acheon Road address). RE/MAX lists the services from its property management page and its Limassol, Larnaca and Nicosia offices instead of an island-wide franchise claim. STAY lists its Nicosia and Ayia Napa office addresses instead of a Limassol office, and is described as a short-let manager.
+
 - Titles and meta descriptions rewritten for 8 pages that rank around position 8 to 12 with under 1% clicks (Search Console 11-11..12-08): farmers markets, international food, tax return filing, international school fees, climate by month, Schengen, healthcare and permanent residence after 5 years. Every claim is already on the page it describes. Page headings are unchanged. Recheck around 2027-01-11.
 
 - Halal and kosher directory: the kosher list now matches the venue pages on Chabad of Limassol (read 11 December 2026): Allenby (supervisor Rabbi Yair Baitz named on its page), Kosher Limassol grocery (Mehadrin), Moses Kosher, Asado kosher, Delicateso and Honi Poke & Sushi, each with its address and phone. Where a page names no supervisor the entry says to ask Chabad. Helen Take Away and Lemar now say they rest on third-party listings only.
