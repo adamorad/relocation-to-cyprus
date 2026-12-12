@@ -1495,4 +1495,92 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "moving-to-cyprus-checklist",
+		datePublished: "2026-12-12",
+		dateModified: "2026-12-12",
+		lastChecked: "2026-12-12",
+		sources: [
+			{
+				label: "Migration Department: Registration of EU citizens (MEU1)",
+				url: "https://www.gov.cy/mip-md/en/documents/e-u-e-e-a-citizens-and-family-members-2/e-u-e-e-a-citizens-family-member/registration-of-e-u-citizens-and-members-of-their-families-who-are-also-e-u-e-e-a-citizens-meu1/",
+			},
+			{
+				label: "Migration Department: Digital nomads and family members",
+				url: "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
+			},
+			{
+				label: "Migration Department (gov.cy)",
+				url: "https://www.gov.cy/mip-md/en/",
+			},
+		],
+		category: "immigration",
+		title: "Moving to Cyprus Checklist: What to Do Before You Leave",
+		description:
+			"A moving to Cyprus checklist for the months before you leave: choose a residency route, gather and translate documents, plan schools, pets, a car and money, with links to the full guide for each step.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "Start six to twelve months before you move. First choose your residency route and a city. Then collect and translate your documents, plan schools, pets, a car and your bank, and tell your home tax office. Do the paperwork that only works from your home country before you fly.\n\nThis page is the before-you-leave list. Once you land, use the [first-month checklist](/guides/arrival-checklist/). You can also tick items off in the [Relocation Progress Tracker](/tools/relocation-checklist/). Each step below links to the full guide, so the details stay in one place.",
+			},
+			{
+				heading: "6 to 12 Months Out: Choose Your Route and Your City",
+				body: "Work out how you will be allowed to live in Cyprus before anything else, because every later step depends on it.\n\n- **EU, EEA or Swiss citizen:** you need no visa. You can stay up to three months with a valid ID card or passport. For a longer stay you register with the Migration Department, covered below.\n- **Non-EU citizen:** your route depends on your situation. The [residency visas guide](/guides/residency-and-visas/) compares them. The [Visa Pathway Finder](/tools/visa-pathway-finder/) narrows them down. The [digital nomad visa guide](/guides/digital-nomad-visa-guide/) covers remote workers: the Migration Department's page asks for €3,500 a month net, and the permit is issued for one year and can be renewed for up to two more.\n- **Family coming with you:** read the [family reunification guide](/guides/family-reunification-guide/) before you book anything.\n- **UK passport holders:** Cyprus is outside Schengen and keeps its own 90 days in 180 allowance for UK nationals. The [Schengen guide](/guides/cyprus-schengen-guide/) explains how it works.\n\nThen choose where to live. The [best places to live guide](/guides/best-areas-to-live-cyprus/) compares the cities. The [City Comparison tool](/tools/city-comparison/) lets you set them side by side. The first-month checklist suggests visiting at least twice, once in low season (November to February) and once in July or August. Set a budget with the [cost of living guide](/guides/cost-of-living/) and the [Relocation Cost Estimator](/tools/relocation-cost-calculator/). If you are coming from the UK, Germany or Israel there is a dedicated guide for each: [UK](/guides/moving-to-cyprus-from-uk/), [Germany](/guides/moving-to-cyprus-from-germany/), [Israel](/guides/moving-to-cyprus-from-israel/).",
+			},
+			{
+				heading: "3 to 6 Months Out: Documents You Can Only Get at Home",
+				body: "Start the documents that need your home country's offices, because they are slow and Cyprus will not wait for them.\n\n- **Passport and ID:** you need a valid passport or ID card for the MEU1 application, so check the expiry dates now.\n- **Civil documents:** birth and marriage certificates usually need an apostille from your home country, and a certified Greek translation. The [yellow slip guide](/guides/yellow-slip-meu1-guide/) explains that this can add weeks.\n- **Official translations:** the Migration Department's MEU1 page says supporting documents must be officially translated and duly certified. Ask the office for its current list of supporting documents before you pay for translations.\n- **Criminal record check and bank statements:** the [first-month checklist](/guides/arrival-checklist/) suggests collecting a criminal records check from your home country and 12 months of bank statements. A bank or a permit route may ask for them.\n- **Health insurance:** EU citizens who register for a stay of more than three months need either work or sufficient resources, and comprehensive sickness insurance cover in Cyprus, according to the Migration Department's MEU1 page. Sort the cover before you register. The [healthcare guide](/guides/healthcare-in-cyprus/) explains how GeSY fits in once you are resident.",
+			},
+			{
+				heading: "Registering as an EU Citizen: The Deadline to Know Before You Fly",
+				body: "The Migration Department says EU, EEA and Swiss citizens may stay up to three months with a valid ID card or passport, with no other formalities. For a longer stay you apply for a Registration Certificate (MEU1) within four months of entering Cyprus.\n\nThe fee is €20. The Department says it decides within one month at the latest, once the application is complete. Not applying can bring a financial penalty of up to €2,500. The certificate is the document banks, landlords and GeSY often ask for. Plan your first appointment around the four-month date, and read the [yellow slip guide](/guides/yellow-slip-meu1-guide/) for the document list and the steps.",
+			},
+			{
+				heading: "Money: Bank, Tax and a Cash Float",
+				body: "Two money jobs need to start at home.\n\n**Bank account.** The [banking guide](/guides/banking-in-cyprus/) says opening a Cyprus account usually takes longer than people expect, because banks run anti-money-laundering checks first. Ask the bank for its account-opening questionnaire and list of documents before your first appointment, and apply to more than one bank if you hold a non-EU passport or have a complex source of funds. Revolut or Wise can cover everyday spending while the application runs, but they are not a Cypriot bank account.\n\n**Tax.** Cyprus has two tests for tax residency, the 183-day rule and the 60-day rule. Read the [expat tax guide](/guides/taxes-for-expats/) before you choose your move date, because the number of days you spend in each country decides the result. Speak to a Cyprus tax adviser and tell your home tax office when you leave. The arrival checklist adds that your exit from your current country's tax system needs planning, not improvising.\n\nKeep a cash float for the first weeks: the first-month checklist lists set-up costs such as a car, furniture and deposits.",
+			},
+			{
+				heading: "If You Are Moving With Children",
+				body: "Start early. The [first-month checklist](/guides/arrival-checklist/) says admissions for the top international schools open 9 to 12 months ahead, and the [schools guide](/guides/schools-in-cyprus/) puts the wait for senior-year places at Heritage in Limassol at 6 to 12 months. The schools guide also compares public and international schools, curricula and fees.\n\nFor public school and for the child's permit, read the [child registration guide](/guides/child-registration-guide/). It says to check the Ministry of Education's enrolment page for the current documents, including whether foreign birth certificates or school records need an apostille or translation. For children under school age, see the [nurseries and pre-school guide](/guides/nurseries-pre-school-cyprus/).",
+			},
+			{
+				heading: "If You Are Bringing a Pet or a Car",
+				body: "**Pets.** The rules depend on where your pet is coming from, and some routes need blood tests and waiting periods that run for weeks, so the [pets guide](/guides/moving-to-cyprus-with-pets/) has a timeline you can plan backwards from. Look at it before you book your travel date.\n\n**Car.** The [car import guide](/guides/car-import-registration/) covers customs duty, registration tax and the KTEO roadworthiness test, and gives its verdict that importing a car from outside the EU is rarely worth it unless the car is less than three years old and holds its value. Read it before you ship anything.\n\n**Driving licence.** An EU licence stays valid in Cyprus with no exchange. Other licences may need an exchange or a test: the [driving licence guide](/guides/driving-licence-conversion/) lists the routes. Check yours before you leave, so you know whether to keep your home licence valid.",
+			},
+			{
+				heading: "Your Home: Where to Stay on Arrival",
+				body: "The [rental transition guide](/guides/rental-transition-guide/) covers moving from a short stay to a long-term rental, and the [Long-Term Rentals](/sections/long-term-rentals/) section lists places to rent. The first-month checklist suggests arranging temporary accommodation if your home is not ready.\n\nThe address you give early on matters, because several later steps send documents to it. The [first-month checklist](/guides/arrival-checklist/) explains why, and the [utilities guide](/guides/utilities-setup-guide/) covers electricity, water and internet once you have a home.",
+			},
+			{
+				heading: "The Last Month Before You Fly",
+				body: "- Check that your passport, ID card and every document you gathered are in your hand luggage, not in a shipped box.\n- Keep originals and copies of your civil documents, translations and bank statements together.\n- Arrange cover for your first days: short-stay accommodation, travel and health insurance.\n- Tell your home tax office, bank and pension provider your move date and your new address once you have one.\n- Get a Cyprus mobile number soon after you land. The [GeSY guide](/guides/gesy-registration-guide/) says you need an email address and a Cyprus mobile number to create the account.\n- Book your MEU1 appointment or check how your office takes applications, and note your four-month date.\n\nWhen you land, move on to the [first-month checklist](/guides/arrival-checklist/): SIM card, bank account, registration, GeSY, utilities and the first 90 days.",
+			},
+		],
+		faqs: [
+			{
+				q: "How early should I start preparing to move to Cyprus?",
+				a: "Six to twelve months before you move is a sensible start. International school places can open 9 to 12 months ahead, and documents that need an apostille and a Greek translation can take weeks. Pet import routes with blood tests need even more lead time.",
+			},
+			{
+				q: "Do EU citizens need a visa to move to Cyprus?",
+				a: "No. The Migration Department says EU, EEA and Swiss citizens can stay up to three months with a valid ID card or passport. For a longer stay you apply for a Registration Certificate (MEU1) within four months of entering Cyprus. The fee is €20.",
+			},
+			{
+				q: "What happens if I miss the MEU1 deadline?",
+				a: "The Migration Department says not applying can bring a financial penalty of up to €2,500. Banks, landlords and GeSY can also ask for the certificate. See the yellow slip guide for the steps.",
+			},
+			{
+				q: "Which documents should I get before I leave home?",
+				a: "Valid passports and ID, apostilled birth and marriage certificates with certified Greek translations, a criminal records check and 12 months of bank statements. The Migration Department says supporting documents for MEU1 must be officially translated and duly certified, so confirm the list with the office.",
+			},
+			{
+				q: "Do I need health insurance before I move to Cyprus?",
+				a: "For an EU citizen registering for a stay of more than three months, the Migration Department asks for work or sufficient resources and comprehensive sickness insurance cover in Cyprus. GeSY, the public scheme, covers legal residents once you are registered, so use the healthcare guide to see how the two fit.",
+			},
+			{
+				q: "Can I open a Cyprus bank account before I arrive?",
+				a: "Banks set their own rules and can decline an application, so ask each bank what it accepts from abroad. The banking guide advises asking for the account-opening questionnaire in advance and applying to more than one bank if your case is complex.",
+			},
+		],
+	},
 ];

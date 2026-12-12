@@ -312,6 +312,10 @@ export const GUIDE_TOPICS = {
 		topic: "moving-here",
 		also: ["money-and-paperwork"],
 	},
+	"moving-to-cyprus-checklist": {
+		topic: "moving-here",
+		also: ["money-and-paperwork"],
+	},
 	"cyprus-vs-portugal": { topic: "moving-here" },
 	"best-areas-to-live-cyprus": {
 		topic: "moving-here",

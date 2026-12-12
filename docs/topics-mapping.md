@@ -15,13 +15,13 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 | Health | `/health/` | 10 | 3 | 1 | 14 | 15 |
 | Getting around | `/getting-around/` | 8 | 1 | 2 | 11 | 11 |
 | Home & bills | `/home-and-bills/` | 10 | 3 | 3 | 16 | 20 |
-| Money & paperwork | `/money-and-paperwork/` | 17 | 5 | 10 | 32 | 45 |
+| Money & paperwork | `/money-and-paperwork/` | 17 | 5 | 10 | 32 | 46 |
 | Food & shopping | `/food-and-shopping/` | 6 | 5 | 0 | 11 | 12 |
 | Family & schools | `/family-and-schools/` | 9 | 3 | 1 | 13 | 15 |
 | Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
-| Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 47 |
+| Moving to Cyprus | `/moving-to-cyprus/` | 17 | 1 | 7 | 25 | 48 |
 | Property | `/property/` | 10 | 2 | 5 | 17 | 17 |
-| **All** | | 93 | 37 | 31 | 161 | |
+| **All** | | 94 | 37 | 31 | 162 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -104,6 +104,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Cyprus vs Portugal for Relocation 2026](/guides/cyprus-vs-portugal/) | Moving to Cyprus |  |  |  |
 | [Cyprus Digital Nomad Visa 2026: Requirements](/guides/digital-nomad-visa-guide/) | Moving to Cyprus |  |  |  |
 | [Bringing Your Family to Cyprus: Reunification](/guides/family-reunification-guide/) | Moving to Cyprus | Family & schools |  |  |
+| [Moving to Cyprus Checklist: What to Do Before You Leave](/guides/moving-to-cyprus-checklist/) | Moving to Cyprus | Money & paperwork |  |  |
 | [Moving to Cyprus from Germany: 2026 Guide](/guides/moving-to-cyprus-from-germany/) | Moving to Cyprus |  |  |  |
 | [Moving to Cyprus from Israel: 2026 Guide](/guides/moving-to-cyprus-from-israel/) | Moving to Cyprus |  |  |  |
 | [Moving to Cyprus from the UK After Brexit: 2026 Guide](/guides/moving-to-cyprus-from-uk/) | Moving to Cyprus |  |  |  |
