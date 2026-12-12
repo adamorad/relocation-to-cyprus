@@ -263,6 +263,10 @@ export const GUIDE_TOPICS = {
 		topic: "family-and-schools",
 		why: "Camps and after-school care for children; companion to the summer camps and after-school directories.",
 	},
+	"nurseries-pre-school-cyprus": {
+		topic: "family-and-schools",
+		why: "Nurseries and pre-primary school for young children; companion to the childcare and nurseries directory.",
+	},
 	"child-registration-guide": {
 		topic: "family-and-schools",
 		also: ["money-and-paperwork"],

@@ -1375,5 +1375,124 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				a: "For 2025-2026 the municipality lists €60 a year for 1-hour courses and €70 for 1.5-hour courses, with €10 off each further child in a family. Check the page for the new year's fees.",
 			},
 		],
+	},	{
+		slug: "nurseries-pre-school-cyprus",
+		datePublished: "2026-12-12",
+		dateModified: "2026-12-12",
+		lastChecked: "2026-12-12",
+		sources: [
+			{
+				label: "Ministry of Education, Department of Primary Education: Pre-primary education, enrolment",
+				url: "https://moec.gov.cy/dde/en/preprimary_enrolment.html",
+			},
+			{
+				label: "Ministry of Education: Starting age for compulsory education",
+				url: "https://moec.gov.cy/dde/en/starting-age-for-compulsory-education.html",
+			},
+			{
+				label: "Ministry of Education: Pre-primary registrations, ages 4 to 5",
+				url: "https://moec.gov.cy/dde/en/infoserv_preprimary_registrations_ages_4_5.html",
+			},
+			{
+				label: "Ministry of Education: Pre-primary registrations, ages 3 to 4",
+				url: "https://www.moec.gov.cy/dde/en/infoserv_preprimary_registrations_ages_3_4.html",
+			},
+			{
+				label: "Ministry of Education: Private pre-primary schools",
+				url: "https://www.moec.gov.cy/dde/en/private_preprimary.html",
+			},
+			{
+				label: "Ministry of Education: fees of private kindergartens, 2026-2027 (PDF, in Greek)",
+				url: "https://sch.cy/mc/698/didaktra_idiotikon_nipiagogeion_2026_2027.pdf",
+			},
+			{
+				label: "Ministry of Education: start and end of the school year, lesson hours",
+				url: "https://www.moec.gov.cy/dde/en/school_year.html",
+			},
+			{
+				label: "Business in Cyprus: Day-Care Centre for Pre-School Children (Social Welfare Services)",
+				url: "https://www.businessincyprus.gov.cy/?p=1670",
+			},
+			{
+				label: "Business in Cyprus: Childminder",
+				url: "https://www.businessincyprus.gov.cy/business-sectors/childminder/",
+			},
+			{
+				label: "Politis, 7 September 2026: Applications open for childcare and preschool fee subsidies (news report)",
+				url: "https://en.politis.com.cy/news/education/1031077/applications-open-for-childcare-and-preschool-fee-subsidies",
+			},
+			{
+				label: "Cyprus Mail, 7 September 2026: Applications open for nursery subsidies (news report)",
+				url: "https://cyprus-mail.com/2026/09/07/applications-open-for-nursery-subsidies",
+			},
+			{
+				label: "Golden Oak Private School: Tuition fees 2026-2027 (PDF)",
+				url: "https://goldenoakcyprus.com/wp-content/uploads/2026/07/Tuition-Fees.pdf",
+			},
+		],
+		category: "family",
+		title: "Nurseries and Pre-School in Cyprus: Age Rules, Fees and Subsidies",
+		description:
+			"Nurseries and pre-school in Cyprus: the enrolment age for 2026-2027, free public pre-primary registration, how day nurseries are licensed, 2026-2027 private kindergarten fees and the fee subsidies.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "Cyprus has two systems for young children. Day nurseries look after babies and toddlers and are registered by the Social Welfare Services. Pre-primary schools, run or approved by the Ministry of Education, take children from age 3, and attendance becomes compulsory at a set age. For 2026-2027 that age is 4 years and 4 months before 1 September 2026, and it falls each year until it reaches 4 years from 2031-2032.\n\nPublic pre-primary schools take all children who live in Cyprus, whatever their nationality. Registration is usually in January for the next school year. Private kindergartens set their own fees. In the Ministry's 2026-2027 list, the monthly examples we quote below run from €230 to €605 a month, mostly for morning hours, plus registration and extras, and some schools charge by the year.\n\nThis guide uses the Ministry of Education's pages and fee list, the government's business portal, and two providers' own websites. We could not read an official page on the 2026-2027 fee subsidies, so that section rests on two news reports and says so.",
+			},
+			{
+				heading: "Pre-Primary School: The Age Rules for 2026-2027",
+				body: "The Ministry says pre-primary education is compulsory for all children who live in Cyprus. The starting age is set by school year. A child must attend if they have reached the age below before 1 September of the school year:\n\n2024-2025: 4 years 6 months. 2025-2026: 4 years 5 months. 2026-2027: 4 years 4 months. 2027-2028: 4 years 4 months. 2028-2029: 4 years 3 months. 2029-2030: 4 years 2 months. 2030-2031: 4 years 1 month. 2031-2032 and after: 4 years.\n\nThe Ministry says parents choose between a public and a private pre-primary school. The Ministry's private schools page adds that compulsory-age children must attend a public, community or Ministry-approved private pre-primary school. The page also says parents who break the law are prosecuted.",
+			},
+			{
+				heading: "Registering at a Public Pre-Primary School",
+				body: "The Ministry says all children, whatever their country or nationality, who live in Cyprus permanently or temporarily have the right to register at public pre-primary schools. Children of compulsory age register at the school of their educational region. Registration is usually in January each year, with dates announced by the Ministry and the media, and schools confirm places usually within April. The next cycle is for 2027-2028, so expect January 2027. The Ministry pages we read give no 2027 date.\n\nFor compulsory-age children the Ministry lists: the application form (YPAN DDE 11), the child's birth certificate (or, for children born abroad, the Alien Registration Certificate or another official document) and two proof-of-address bills, a refuse bill and a recent electricity bill, or a lease if there is no refuse bill. Copies are accepted only if an official has certified them.\n\nChildren aged 3 up to the compulsory age can also register, but only for places left after compulsory-age children are placed. They use form YPAN DDE 30, and schools confirm usually in the first half of May. To change to a school outside your region, the Ministry says to apply through the District Education Office in January, on form YPAN DDE 33.\n\nThe Ministry says parents pay the transport cost. The pages we read do not say whether public pre-primary tuition is free, so ask the school. State pre-primary lessons run from 7:45 to 13:05, Monday to Friday, according to the Ministry's school-year page.",
+			},
+			{
+				heading: "Day Nurseries: How They Are Licensed",
+				body: "A day nursery for pre-school children must hold a Registration Certificate from the Director of Social Welfare Services, in the Deputy Ministry of Social Welfare. The government's business portal says authorised officers of the Director inspect the premises, and may enter at any reasonable time to inspect the premises, the children, welfare arrangements and records. The certificate does not need renewing while the centre follows the law.\n\nThe portal sets staff ratios: one child day-carer for every 6 infants up to 2 years old, 16 children aged 2 or older, 24 children aged 3 or older and 28 children aged 4 or older. The centre's manager must hold a higher-education certificate or diploma in infant care, child care, social work, psychology or pedagogy.\n\nChildminders are registered with the same service. The portal says a childminder may look after up to three infants (up to two years old) or six children aged two to six.\n\nThe pages we read do not publish a list of registered nurseries. To check one, ask the nursery for its registration certificate or contact Social Welfare Services (central office: 63 Prodromou, Nicosia, +357 22406701). The portal's page is dated December 2023, so ask the office whether the rules have changed.",
+			},
+			{
+				heading: "Private Kindergartens: 2026-2027 Fees From the Ministry's List",
+				body: "The Ministry publishes fees for private kindergartens each year. The 2026-2027 list says its amounts are for attendance closest to the hours of compulsory attendance in public pre-primary education, which means until midday, and that other hours cost different amounts, so ask the school. Each entry has its own registration fee and extras.\n\nSome examples from the list, all for 2026-2027. In Nicosia district: Aladdin Nursery School €295 a month with lunch and an afternoon snack included, plus €50 for registration and insurance; Baby Bear €260 a month plus €60 a month for meals; Giraffe Private Nursery School €605 a month, to 15:00. In Limassol district: Johanna Demetriou English-Greek Nursery School €310 a month plus €100 registration; Baby Bugs €400 a month plus €50 registration; Busy Bees Private Kindergarten €500 a month plus €150 registration, €100 for books and stationery and €100 a year for uniforms. In Larnaca district: Ak Agkalia-Zo €230 a month plus €30 registration. In Paphos district: Chara's World €240 a month, rising to €260, €280, €300 and €320 if the child stays until 14:00, 15:00, 16:00 or 17:00, plus €30 a year for registration and insurance; American Early Years Private School of Paphos €335 a month plus €100 a year for registration, books and insurance.\n\nMany international and English-medium schools charge by the year instead. The list shows, for example, The Private English Nursery School (Grammar Limassol) at €5,450 a year plus €180 registration.\n\nThe list is a Ministry document in Greek, and it changes every year. Ask each school for current fees.",
+			},
+			{
+				heading: "An English-Medium Example With Full-Day Fees",
+				body: "Golden Oak Private School in Agios Athanasios, Limassol, says on its website that it is licensed by the Ministry of Education and teaches in English. Its 2026-2027 fee sheet lists Kindergarten at €6,050 a year and Pre-School (ages 4 and 5) at €6,600 a year, paid in three termly instalments, plus a €600 registration fee (€500 for re-registration) and a deposit equal to one month's tuition. It lists a 3% sibling discount. Kindergarten and pre-school run 07:30 to 16:30, Monday to Friday, from September to July, with paid care until 17:30, an optional hot lunch and, from age 4, school bus transport. The school says it takes children aged 3 to 6. Its fee sheet says all registration and tuition fees are non-refundable.\n\nThe English Nursery School in Strovolos, Nicosia, says on its site that it is approved by the Ministry of Education, teaches in English and welcomes children from babies to pre-school age. It publishes no fees and no hours, so contact it directly: +357 22428879.\n\nThese two are examples, not a recommendation. Compare any school against the Ministry's list and visit before you pay a deposit.",
+			},
+			{
+				heading: "Fee Subsidies for 2026-2027",
+				body: "We could not open an official government page on the 2026-2027 fee subsidies. What follows comes from Politis and the Cyprus Mail, both dated 7 September 2026, so confirm each point with the Deputy Ministry of Social Welfare or on gov.cy.\n\nFor children aged 4 or older on 31 August 2026 (born between 1 May and 31 August 2022), both reports say the state covers 100% of fees up to a cap of €130 a month at a community kindergarten or €200 a month at a private one. The two reports word the split differently, one saying community and private, the other public and private. Politis says the scheme was approved by the Council of Ministers on 19 May 2026 and covers the 2026-2027 school year.\n\nFor children under 4, both reports describe a subsidy of up to 80% of monthly fees for parents who receive Child Benefit in 2026. Politis says parents must reapply, even if they were in the scheme before.\n\nApplications go online through gov.cy or wbas.dmsw.gov.cy, one per child, after the child has a place. Politis says families that applied by 30 September 2026 would be paid from 1 September, and later applicants from the month they applied. Cyprus Mail says payment is monthly and that in June 2027 nurseries must confirm attendance, and parents may have to repay subsidies. Nothing in the reports says what a family without Child Benefit gets, so ask the Social Welfare Services.",
+			},
+			{
+				heading: "What to Ask Before You Enrol",
+				body: "Ask which body registered or approved the school: Social Welfare Services for a day nursery, the Ministry of Education for a kindergarten. Ask to see the registration certificate or the approval.\n\nAsk for the hours your fee covers. The Ministry's list quotes morning fees, and Chara's World shows how a fee rises for each extra hour. Ask whether lunch, snacks, books, uniforms, trips and activities are included, since the list shows these as separate charges. Ask whether the school is open in July and August: Golden Oak's fee sheet says kindergarten runs September to July and offers a summer school in August.\n\nAsk the refund policy before you pay a deposit, and whether the school takes part in the fee subsidy scheme. If your child turns the compulsory age this year, register at your public school in January, or check that a private school is Ministry-approved.",
+			},
+		],
+		faqs: [
+			{
+				q: "What age does pre-primary school start in Cyprus?",
+				a: "Attendance is compulsory if the child is 4 years and 4 months old before 1 September 2026, for the 2026-2027 school year. The Ministry of Education's age falls each year, to 4 years from 2031-2032. Children from age 3 can register for places left over after compulsory-age children.",
+			},
+			{
+				q: "Can foreign children go to a public pre-primary school in Cyprus?",
+				a: "Yes. The Ministry of Education says all children, whatever their country or nationality, who live in Cyprus permanently or temporarily have the right to register at public pre-primary schools. You need the child's birth certificate (or an Alien Registration Certificate for children born abroad) and two proof-of-address bills.",
+			},
+			{
+				q: "When do I register for pre-primary school in Cyprus?",
+				a: "The Ministry says registration for children of compulsory age is usually in January for the next school year, with dates announced by the Ministry and the media. Schools confirm places usually within April. The next cycle is for 2027-2028.",
+			},
+			{
+				q: "How much does a private nursery cost in Cyprus?",
+				a: "In the Ministry of Education's 2026-2027 list, the monthly examples we quote run from €230 to €605, mostly for morning hours, plus a registration fee and extras, such as €60 a month for meals at Baby Bear. Some English-medium schools charge by the year, for example Golden Oak's €6,050 for Kindergarten, which covers 07:30 to 16:30.",
+			},
+			{
+				q: "How do I check a nursery in Cyprus is licensed?",
+				a: "Day nurseries need a Registration Certificate from the Director of Social Welfare Services, and kindergartens need Ministry of Education approval. Ask the nursery for the certificate or approval, or contact Social Welfare Services on +357 22406701.",
+			},
+			{
+				q: "Is there help paying for a nursery in Cyprus?",
+				a: "Politis and the Cyprus Mail reported on 7 September 2026 that for 2026-2027 the state covers 100% of fees up to €130 or €200 a month for children aged 4 or older, and up to 80% for children under 4 whose parents get Child Benefit. We could not read an official page, so confirm with the Social Welfare Services or on gov.cy.",
+			},
+		],
 	},
 ];
