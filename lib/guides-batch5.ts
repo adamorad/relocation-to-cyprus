@@ -1272,4 +1272,108 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 	},
+	{
+		slug: "kids-camps-after-school-activities-cyprus",
+		datePublished: "2026-12-12",
+		dateModified: "2026-12-12",
+		lastChecked: "2026-12-12",
+		sources: [
+			{
+				label: "Ministry of Education, Department of Primary Education: Public Summer Schools",
+				url: "https://www.moec.gov.cy/dde/en/public_summer_schools.html",
+			},
+			{
+				label: "Ministry of Education: list of public primary summer schools by district (PDF)",
+				url: "https://sch.cy/mc/363/en_therina_dimosia_dimotika_scholeia.pdf",
+			},
+			{
+				label: "Ministry of Education: list of public pre-primary summer schools by district (PDF)",
+				url: "https://sch.cy/mc/363/en_therina_dimosia_nipiagogeia.pdf",
+			},
+			{
+				label: "Politis, 5 May 2026: Number of Summer Public Schools Rises to 64 (reporting a Ministry announcement)",
+				url: "https://en.politis.com.cy/social-lens/1002843/number-of-summer-public-schools-rises-to-64",
+			},
+			{
+				label: "Ministry of Education, Department of Primary Education: All-Day schools",
+				url: "https://moec.gov.cy/dde/en/allday_primary.html",
+			},
+			{
+				label: "Ministry of Education: operation of all-day optional schools",
+				url: "https://moec.gov.cy/dde/en/infoserv_optional_all_day_operation.html",
+			},
+			{
+				label: "Ministry of Education: start and end of the school year, lesson hours",
+				url: "https://www.moec.gov.cy/dde/en/school_year.html",
+			},
+			{
+				label: "Limassol Municipality: Municipal Open School",
+				url: "https://www.limassol.org.cy/en/anoixto-sxoleio",
+			},
+			{
+				label: "International School of Paphos: Summer Camp 2026",
+				url: "https://www.paphosinternationalschool.com/isop-summer-camp-2026/",
+			},
+			{
+				label: "International School of Paphos: Extended Day Programme",
+				url: "https://www.paphosinternationalschool.com/school-life/extended-day/",
+			},
+			{
+				label: "Limassol Nautical Club: Summer camp 2026",
+				url: "https://www.limassolnauticalclub.com/en/summer-camp-26",
+			},
+		],
+		category: "family",
+		title: "Kids Camps and After-School Activities in Cyprus: Free Summer Schools, Camps and Costs",
+		description:
+			"Kids camps and after-school options in Cyprus: free public summer schools, school-run and club camps with 2026 prices, all-day schools and municipal Open School fees, and what to ask before you book.",
+		sections: [
+			{
+				heading: "Short Answer",
+				body: "Cyprus has three kinds of cover for the long gaps in the school day and year. Public summer schools run by the Ministry of Education are free and last about five weeks from the start of the summer holidays. Private camps, run by schools and clubs, charge weekly fees: in 2026 the two we read cost €145 a week (International School of Paphos) and €100 for one week rising to €570 for six (Limassol Nautical Club, before discounts). For the school year, state all-day schools, municipal programmes such as Limassol's Open School and private schools' extended days fill the afternoons.\n\nThis guide uses the Ministry of Education's own pages, Limassol Municipality's Open School page and two providers' own 2026 camp pages, read on 12 December 2026. It does not rate any provider, and we did not visit. Dates and prices change every year, so use the 2026 figures as a guide and confirm the next season with each provider. For longer lists, see our [summer camps directory](/sections/summer-camps/) and [after-school activities directory](/sections/after-school-activities/).",
+			},
+			{
+				heading: "Free Public Summer Schools",
+				body: "The Ministry of Education, Sport and Youth introduced Public Summer Schools in the summer of 2015. Its page says they run creative and recreational activities from the first day of the summer holidays for five weeks, that priority goes to children from a disadvantaged socioeconomic background, and that the programme can include artistic expression, music, theatre, dancing, IT and group games, with a healthy breakfast.\n\nFor 2026, Politis reported on 5 May 2026, citing a Ministry announcement, that 64 summer public schools would run from 22 June to 24 July 2026 in all five districts. The programme is free for all children. Parents pay only towards meals for children who stay for the afternoon. The day runs from 7:45 to 13:05, or until 16:00 for children who opt for the afternoon. It also continues the Greek language programme for children with a migrant background. The report says to ask your child's school for details.\n\nThe Ministry publishes lists of the public primary and pre-primary summer schools by district, with each school's address and phone, as PDFs. For questions, its Public Summer Schools Office lists the email therina-scholeia@schools.ac.cy and the phone 22806336. We found no registration date for 2026 on an official page, so ask the office or the school early in the spring.",
+			},
+			{
+				heading: "Private Camps: Two 2026 Examples With Prices",
+				body: "International School of Paphos ran a six-week camp from 22 June to 31 July 2026 for ages 4 to 16, from 08:00 to 13:00, at €145 a week. Its page says each child gets a daily snack box with a baguette or wrap, juice, fruit and cake, with vegetarian options, and that a summer à la carte menu costs extra. Monday to Thursday follow a weekly theme, such as Galactic Explorers and Inventor's Workshop, and Fridays have an event such as Sports Day or Water Games Day. The page says the school is registered with the Ministry of Education, Sport and Youth. Contact: +357 26 821700, info@isop-ed.org.\n\nLimassol Nautical Club ran a 2026 camp with three age groups: 5 to 6 years (born 2020 and 2021), 7 to 10 (born 2016 to 2019) and 11 to 12 (born 2014 and 2015). It lists swimming, water polo, kayak, snorkelling, gymnastics, arts and crafts, Greek traditional dancing and trips. Opening hours are 7:30 to 13:00, and sea and beach lessons are 8:00 to 10:15 with the rest indoors or in the shade. Normal fees on the page rise by week: €100 for one week, €200 for two, €300 for three, €400 for four, €475 for five (a 5% discount) and €570 for six, plus a €25 registration fee. Members and athletes get 10% off, and a second or third child 5%. All discounts need a code from the club office (+357 25 318181, 9:00 to 13:00), and the page says no refunds are made if you pay without it. The page we read gave no start date. Contact: info@limassolnauticalclub.com.",
+			},
+			{
+				heading: "State All-Day Schools",
+				body: "State primary schools can run an afternoon programme. In an optional all-day school, the Ministry says, the programme runs from October to May, four times a week, until 15:00 or 16:00 depending on the zone. The afternoon has periods for homework, supportive teaching and optional subjects such as English, IT, music, physical education, art, and design and technology. Parents pay for meals, and the Ministry subsidises meals for pupils in financial need.\n\nTo operate as an all-day school, a school needs the Minister's approval after its parents' association applies, and a minimum number of children must show interest. So whether your local school has one depends on that school.\n\nThe Ministry also runs an all-day compulsory model on a pilot basis in 14 primary schools. It operates Monday, Tuesday, Thursday and Friday from 7:45 to 16:00, with a meal on those four days and no homework.\n\nA normal state school day, by contrast, runs from 7:45 to 13:05, Monday to Friday, according to the Ministry. That gap from 13:05 is what most after-school options cover. Our [schools in Cyprus guide](/guides/schools-in-cyprus/) and [child registration guide](/guides/child-registration-guide/) cover how to enrol.",
+			},
+			{
+				heading: "Municipal Open School: Limassol's Fees",
+				body: "Limassol Municipality's Open School uses school buildings as centres for culture, sport and artistic creation, with programmes for children, teenagers and adults. Its page, in its 15th year, lists fees for the 2025-2026 school year: €60 a year for 1-hour courses, €70 for 1.5-hour courses, €80 for 2-hour courses, €90 for 1.5-hour lessons twice a week, €50 a month for individual lessons, €60 a month for creative employment, and €20 per speech therapy session. Each further child in the same family gets €10 off, and the page lists free places for unaccompanied children and children's shelter residents.\n\nThe page names a coordinator for registration questions. We read only Limassol's page, so we cannot say what other municipalities charge. Ask your own municipality whether it runs a similar programme, and check the new year's fees, because the figures above are for 2025-2026.",
+			},
+			{
+				heading: "Private Schools' Extended Day",
+				body: "Some private schools open their after-school care to families. International School of Paphos' Extended Day Programme covers ages 2.5 to 12. The kindergarten programme (ages 2.5 to 4) runs 14:00 to 15:30 for €100 a month, with a hot meal, rest spaces and fruit. For primary children, the page lists 13:05 to 14:15 programmes at €1,000 a year, an optional lunch break from 14:15 to 14:45 and an enrichment programme from 14:45 to 15:30 at €800 a year. The school also runs clubs, some free and some run by outside organisers for a fee, from September to May. Clubs change each year depending on demand.\n\nWe read the page of one school. If your child is at a private school, ask it directly what it offers and what it costs.",
+			},
+			{
+				heading: "What to Ask Before You Book",
+				body: "For camps: the exact dates, hours and weekly fee, whether you can book single weeks, what is included such as snacks or lunch, how the heat is handled for outdoor activity (the Limassol Nautical Club page moves sea lessons to the morning and the rest to the shade), and the refund policy. Ask about discount codes before paying, since the club's page says it refunds nothing if you pay without one.\n\nFor after-school: the start and end time, the age group, whether a meal is included, the fee per year or per month, and whether the place is guaranteed for the whole school year. For state all-day schools, ask the school whether it has been approved to run one.\n\nFor public summer schools: ask the Public Summer Schools Office or the school how to register and how priority is decided, because the Ministry says priority goes to children from a disadvantaged socioeconomic background.",
+			},
+		],
+		faqs: [
+			{
+				q: "Are there free summer camps in Cyprus?",
+				a: "Yes. The Ministry of Education runs Public Summer Schools, which Politis reported as free for all children in 2026, with 64 schools open from 22 June to 24 July. Parents pay only for meals if a child stays for the afternoon. The Ministry says priority goes to children from a disadvantaged socioeconomic background.",
+			},
+			{
+				q: "How much does a summer camp cost in Cyprus?",
+				a: "It depends on the camp. In 2026, International School of Paphos charged €145 a week and Limassol Nautical Club charged €100 for one week and €570 for six, plus a €25 registration fee. Prices change each year, so confirm with the provider.",
+			},
+			{
+				q: "What time does the school day end in Cyprus?",
+				a: "The Ministry of Education says state pre-primary, primary and special school lessons run from 7:45 to 13:05, Monday to Friday. Optional all-day schools run afternoon programmes until 15:00 or 16:00, from October to May.",
+			},
+			{
+				q: "How much is Limassol's Open School?",
+				a: "For 2025-2026 the municipality lists €60 a year for 1-hour courses and €70 for 1.5-hour courses, with €10 off each further child in a family. Check the page for the new year's fees.",
+			},
+		],
+	},
 ];
