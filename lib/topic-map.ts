@@ -259,6 +259,10 @@ export const GUIDE_TOPICS = {
 	"international-school-fees-cyprus": { topic: "family-and-schools" },
 	"universities-in-cyprus": { topic: "family-and-schools" },
 	"sen-guide": { topic: "family-and-schools" },
+	"kids-camps-after-school-activities-cyprus": {
+		topic: "family-and-schools",
+		why: "Camps and after-school care for children; companion to the summer camps and after-school directories.",
+	},
 	"child-registration-guide": {
 		topic: "family-and-schools",
 		also: ["money-and-paperwork"],

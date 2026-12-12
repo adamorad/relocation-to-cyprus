@@ -12,7 +12,7 @@
 export const SECTION_GUIDES: Record<string, ReadonlyArray<string>> = {
 	accountants: ["cyprus-tax-return-filing"],
 	"adventure-activities": [],
-	"after-school-activities": [],
+	"after-school-activities": ["kids-camps-after-school-activities-cyprus"],
 	"art-culture": [],
 	"bike-shops": ["cycling-guide"],
 	"childcare-nurseries": [],
@@ -42,7 +42,7 @@ export const SECTION_GUIDES: Record<string, ReadonlyArray<string>> = {
 	"specialist-doctors": ["healthcare-in-cyprus", "gesy-registration-guide"],
 	"sports-clubs": [],
 	"startup-ecosystem": ["startup-visa-ict"],
-	"summer-camps": [],
+	"summer-camps": ["kids-camps-after-school-activities-cyprus"],
 	"tax-law": [],
 	"veterinary-services": ["moving-to-cyprus-with-pets"],
 	volunteering: [],
