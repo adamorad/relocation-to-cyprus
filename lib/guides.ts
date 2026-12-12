@@ -3019,13 +3019,13 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "property-lawyers-cyprus",
 		datePublished: "2026-06-18",
-		dateModified: "2026-10-02",
+		dateModified: "2026-12-12",
 		lastChecked: "2026-10-02",
 		sources: [HT_SRC.advocatesLaw],
 		category: "property",
-		title: "Property Lawyers in Cyprus 2026: Fees & Guide",
+		title: "Property (Real Estate) Lawyer in Cyprus: Fees and Red Flags",
 		description:
-			"A practical guide to using a property lawyer when buying in Cyprus: what they do that your estate agent does not, what fees typically look like (often 1% to 1.5% plus VAT), how to find a reputable one, and the red flags that cost buyers tens of thousands of euros.",
+			"What a Cyprus property lawyer does that your estate agent does not, typical fees (often 1% to 1.5% plus VAT), how to find a licensed one, and the red flags that cost buyers money.",
 		sections: [
 			{
 				heading: "Why a property lawyer is not optional in Cyprus",

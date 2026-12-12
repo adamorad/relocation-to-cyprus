@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { SourcesNote } from "@/components/ui/SourcesNote";
@@ -52,7 +53,12 @@ export default function PropertyLawyersPage() {
 				intro: (
 					<>
 						Conveyancing solicitors experienced with foreign buyers, title deed
-						transfers, and new-build contracts across all Cyprus cities.
+						transfers, and new-build contracts across all Cyprus cities. New to
+						this? Read{" "}
+						<Link href="/guides/property-lawyers-cyprus/" className="underline">
+							what a property lawyer does and costs
+						</Link>{" "}
+						first.
 					</>
 				),
 			}}

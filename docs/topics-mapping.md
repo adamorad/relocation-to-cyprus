@@ -116,7 +116,7 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Buying vs Renting in Cyprus: 2026 Guide](/guides/buying-vs-renting-cyprus/) | Property | Home & bills |  | Tenants weighing a purchase use it too, so it stays listed on Home & bills. |
 | [Cyprus Mortgages for Foreigners: 2026 Guide](/guides/cyprus-mortgage-foreigners/) | Property |  |  | Financing a purchase; moved from Money & paperwork in Phase 4. |
 | [Buying a New Development in Cyprus 2026](/guides/new-development-buying-guide/) | Property |  |  |  |
-| [Property Lawyers in Cyprus 2026: Fees & Guide](/guides/property-lawyers-cyprus/) | Property |  |  | Choosing a conveyancing lawyer; shown under Professionals on /property/. |
+| [Property (Real Estate) Lawyer in Cyprus: Fees and Red Flags](/guides/property-lawyers-cyprus/) | Property |  |  | Choosing a conveyancing lawyer; shown under Professionals on /property/. |
 | [Property Management in Cyprus 2026: What Managers Do, What They Charge and What to Check](/guides/property-management-cyprus/) | Property |  |  | Hiring a property manager; companion to the property management directory. |
 | [Cyprus Property Taxes 2026: VAT, Transfer Fees & CGT](/guides/property-taxes-2026/) | Property |  |  | Taxes on buying and owning property; moved from Money & paperwork in Phase 4. |
 | [Cyprus Rental Income Tax 2026: Landlord Guide](/guides/rental-income-tax-cyprus/) | Property |  |  | Landlord tax; moved from Money & paperwork in Phase 4. |
