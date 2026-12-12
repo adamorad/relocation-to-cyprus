@@ -81,9 +81,9 @@ export const GUIDES_BATCH1: GuideInfo[] = [
 			},
 		],
 		category: "immigration",
-		title: "Is Cyprus in Schengen? 2026 Guide",
+		title: "Is Cyprus in Schengen? No: 2026 Status and Travel Rules",
 		description:
-			"Cyprus is an EU member but remains outside Schengen. What that means for non-EU expats, UK nationals, and your 90/180-day travel planning.",
+			"No. Cyprus is in the EU but outside Schengen. What that means for EU citizens, non-EU residents and UK nationals, and how the 90/180-day travel rule works.",
 		sections: [
 			{
 				heading: "Current Status: Cyprus Is Not in Schengen",

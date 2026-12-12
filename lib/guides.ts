@@ -740,9 +740,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 		],
 		category: "immigration",
-		title: "Cyprus Permanent Residency After 5 Years",
+		title: "Cyprus Permanent Residence After 5 Years: Requirements",
 		description:
-			"The qualifying residency period, points criteria, language requirements, application documents, timeline, and how PR rights compare to citizenship. Prices and rules change — verify with official Cyprus sources before acting.",
+			"Cyprus long-term resident permit after five years of legal residence: qualifying period, language and points, documents, timeline. Not the investment route.",
 		sections: [
 			{
 				heading: "Two routes to permanent residency",
@@ -2628,9 +2628,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		datePublished: "2026-05-29",
 		dateModified: "2026-07-05",
 		category: "environment",
-		title: "Cyprus Climate Month by Month: Seasonal Guide",
+		title: "Cyprus Weather by Month: Temperatures and Best Season",
 		description:
-			"A practical month-by-month breakdown of what living in Cyprus actually feels like through the year — what to do, what to avoid, and how to budget your time and activity by season.",
+			"Cyprus weather by season: December days of 15 to 18°C on the coast, 35 to 40°C in July and August, and why September to November is the best time to live there.",
 		sections: [
 			{
 				heading: "Winter: December through February",
@@ -2831,9 +2831,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		lastChecked: "2026-10-02",
 		sources: [HT_SRC.gesyCopay, HT_SRC.medicinesPriceList],
 		category: "healthcare",
-		title: "Healthcare in Cyprus 2026: GeSY & Private Guide",
+		title: "Healthcare in Cyprus 2026: How GeSY Works and Costs",
 		description:
-			"How healthcare works in Cyprus in 2026 — the national GeSY system, private hospitals, insurance, dental, mental health and emergencies.",
+			"How healthcare works in Cyprus in 2026: who GeSY covers, how to register, what it costs (2.65% employee payroll deduction), public and private care, dental.",
 		sections: [
 			{
 				heading: "The GeSY revolution",

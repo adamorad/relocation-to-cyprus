@@ -170,9 +170,9 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			HT_SRC.aalFees,
 		],
 		category: "family",
-		title: "International School Fees in Cyprus 2026, by City",
+		title: "International School Fees in Cyprus 2026, by Age and City",
 		description:
-			"International school fees in Cyprus in 2026: about €4,000 in nursery to over €19,000 at IB schools, by city, plus extras that add 15 to 30%.",
+			"International school fees in Cyprus in 2026: about €4,000 in nursery to over €19,000 at IB schools, with bands by age, fees by city and 15 to 30% extras.",
 		sections: [
 			{
 				heading: "What International School Really Costs",
