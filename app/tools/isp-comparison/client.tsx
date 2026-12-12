@@ -114,7 +114,7 @@ export default function ISPComparisonPage() {
 			{tab === "broadband" && (
 				<>
 					<h2 className="text-xl font-semibold text-ink">
-						Fastest home internet in Cyprus: 1 Gbps plans compared
+						Home internet in Cyprus: fibre and cable providers compared
 					</h2>
 					<p className="text-sm leading-relaxed text-muted">
 						Speeds, prices and contract terms change often and depend on bundles
