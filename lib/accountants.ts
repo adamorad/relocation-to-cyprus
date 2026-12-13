@@ -218,6 +218,14 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     specializations: [],
   },
   {
+    name: "Royal Pine",
+    city: "Limassol",
+    address: "115B Spyrou Araouzou, 3036 Limassol, Cyprus",
+    phone: "+357 25 040404",
+    website: "https://royalpine.com",
+    specializations: [],
+  },
+  {
     name: "Doviandi Ltd",
     city: "Nicosia",
     address: "16 Charalampou Kalaitzi, 2015 Nicosia, Cyprus",
