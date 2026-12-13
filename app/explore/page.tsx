@@ -5,10 +5,10 @@ import { TemplateMain } from "@/components/templates/TemplateMain";
 import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { allTopicItems } from "@/lib/topic-map";
 import { hubHref, PROPERTY_AREA, TOPICS } from "@/lib/topics";
 import ExploreClient from "./ExploreClient";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Search guides, directories and tools";
@@ -91,7 +91,7 @@ export default function ExplorePage() {
 
 				<Section title="Browse by topic or area" className="mt-12">
 					<div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-						{BROWSE.map((group) => (
+						{BROWSE.filter((group) => group.items.length > 0).map((group) => (
 							<div
 								key={group.title}
 								className="rounded-card border border-line bg-white p-5"

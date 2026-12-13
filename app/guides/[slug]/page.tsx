@@ -11,8 +11,8 @@ import { EmbeddedTool } from "@/components/EmbeddedTool";
 import { MetaPixelEvent } from "@/components/MetaPixelEvent";
 import { ShareBar } from "@/components/ShareBar";
 import { ArticleTemplate } from "@/components/templates/ArticleTemplate";
-import { SectionsForGuide } from "@/components/templates/SectionGuideLinks";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
+import { SectionsForGuide } from "@/components/templates/SectionGuideLinks";
 import { guideSponsorUnit } from "@/components/templates/sponsor-units";
 import { Container } from "@/components/ui/Container";
 import { InfoCards } from "@/components/ui/InfoCards";
@@ -23,6 +23,8 @@ import { AUTHORS } from "@/lib/authors";
 import { CITY_BUSES_ID, CITY_BUSES_TITLE } from "@/lib/city-buses";
 import { GUIDE_REDIRECTS } from "@/lib/guide-redirects";
 import { GUIDES, type GuideCategory, guideBySlug } from "@/lib/guides";
+import { SECTIONS_INDEX } from "@/lib/sections-index";
+import { TOOLS } from "@/lib/tools-index";
 import { getTopicForGuide, topicCrumb } from "@/lib/topic-map";
 
 const SITE_URL = "https://realcy.app";
@@ -41,13 +43,25 @@ const toId = (h: string) =>
 const BODY_LINK_RE =
 	/(\[[^\]]+\]\(\/(?:(?:guides|tools|sections)\/[a-z0-9-]+|moving-to-cyprus)\/?\)|\/(?:guides|tools|sections)\/[a-z0-9-]+\/?)/g;
 const MD_LINK_RE = /^\[([^\]]+)\]\((\/[^)]+)\)$/;
+/** Readable link text for a bare in-prose path: the page's own title. */
+function pathLabel(path: string): string {
+	const [, kind, slug] = path.split("/");
+	const href = `/${kind}/${slug}/`;
+	const title =
+		kind === "guides"
+			? guideBySlug(slug)?.title
+			: kind === "tools"
+				? TOOLS.find((t) => t.href === href)?.title
+				: SECTIONS_INDEX.find((x) => x.slug === slug)?.name;
+	return title ?? path;
+}
 function renderBody(text: string) {
 	return text.split(BODY_LINK_RE).map((part, i) => {
 		if (i % 2 === 1) {
 			// Supports [anchor text](/guides/slug/) as well as bare /guides/slug/ paths.
 			const md = MD_LINK_RE.exec(part);
 			const path = md ? md[2] : part;
-			const label = md ? md[1] : part;
+			const label = md ? md[1] : pathLabel(part);
 			const href = path.endsWith("/") ? path : `${path}/`;
 			return (
 				// biome-ignore lint/suspicious/noArrayIndexKey: split output is positional
@@ -384,7 +398,9 @@ export default async function GuidePage({
 							const n = s.regulationNote;
 							const cut = n ? s.body.indexOf(n.after) : -1;
 							if (!n || cut === -1) {
-								return <p className="whitespace-pre-line">{renderBody(s.body)}</p>;
+								return (
+									<p className="whitespace-pre-line">{renderBody(s.body)}</p>
+								);
 							}
 							const end = cut + n.after.length;
 							const rest = s.body.slice(end).trimStart();

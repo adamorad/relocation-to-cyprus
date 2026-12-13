@@ -70,12 +70,12 @@ fbq('init','${pixelId}');fbq('track','PageView');`}
         </Script>
       )}
       {visible && (
-        <div data-pagefind-ignore className="fixed bottom-0 left-0 right-0 z-50 bg-ink border-t border-white/15 px-3 sm:px-4 py-1 sm:py-3 md:py-4">
-          <div className="max-w-6xl mx-auto flex flex-row items-center gap-2 sm:gap-3 h-11 sm:h-auto">
+        <div data-pagefind-ignore className="fixed bottom-0 left-0 right-0 z-50 bg-ink border-t border-white/15 px-3 sm:px-4 py-1 sm:py-3 md:bottom-5 md:left-auto md:right-5 md:w-[380px] md:rounded-card md:border md:p-4 md:shadow-[0_12px_32px_rgb(11_33_69/28%)]">
+          <div className="max-w-6xl mx-auto flex flex-row items-center gap-2 sm:gap-3 h-11 sm:h-auto md:flex-col md:items-stretch">
             <p className="flex-1 min-w-0 text-[11px] sm:text-xs text-white/85 leading-tight sm:leading-relaxed line-clamp-2 sm:line-clamp-none">
               <span className="sm:hidden">Cookies for analytics and ads. </span>
               <span className="hidden sm:inline">We use cookies for analytics (Google Analytics) and to measure ad performance (Meta Pixel). </span>
-              <Link href="/privacy/" className="underline hover:text-white">
+              <Link href="/privacy/" className="inline-block py-1 underline hover:text-white">
                 Privacy<span className="hidden sm:inline"> Policy</span>
               </Link>
             </p>
@@ -83,14 +83,14 @@ fbq('init','${pixelId}');fbq('track','PageView');`}
               <button
                 type="button"
                 onClick={decline}
-                className="text-xs px-3 py-1.5 rounded border border-white/40 text-white/85 hover:text-white hover:border-white transition-colors"
+                className="rc-cookie-btn text-xs px-3 py-1.5 rounded border border-white/40 text-white/85 hover:text-white hover:border-white transition-colors"
               >
                 Decline
               </button>
               <button
                 type="button"
                 onClick={accept}
-                className="text-xs px-4 py-1.5 rounded bg-white text-ink font-semibold hover:bg-sky-strong transition-colors"
+                className="rc-cookie-btn text-xs px-4 py-1.5 rounded bg-white text-ink font-semibold hover:bg-sky-strong transition-colors"
               >
                 Accept
               </button>

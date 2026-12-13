@@ -1,6 +1,5 @@
 "use client";
 
-import { Badge } from "@/components/ui/Badge";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
 import { ChipGroup, type ChipOption } from "@/components/ui/Chip";
 import {
@@ -124,33 +123,71 @@ export function TopicIndexClient({
 					Show all {noun}
 				</a>
 			</div>
-			<CardGrid className="mt-6">
-				{visible.map((i) => {
-					const topic = itemTopicBySlug(i.topic);
-					return (
-						<CardGridItem key={i.href} filter={i.topic}>
-							{variant === "text" ? (
-								<Card
-									variant="text"
-									href={i.href}
-									eyebrow={topic ? <Badge>{topic.name}</Badge> : undefined}
-									title={i.title}
-									text={<span className="line-clamp-3">{i.description}</span>}
+			{HOMES.map((t) => {
+				const group = visible.filter((i) => i.topic === t.slug);
+				if (group.length === 0) return null;
+				const img = "image" in t ? t.image : undefined;
+				return (
+					<section
+						key={t.slug}
+						data-filter-item={t.slug}
+						aria-labelledby={`group-${t.slug}`}
+						className="rc-defer mt-10 first-of-type:mt-6"
+					>
+						<div className="mb-4 flex items-end gap-4 border-b border-line pb-3">
+							{img ? (
+								// biome-ignore lint/performance/noImgElement: static export, pre-sized WebP
+								<img
+									src={img.srcSmall}
+									alt=""
+									width={120}
+									height={Math.round((img.height / img.width) * 120)}
+									loading="lazy"
+									decoding="async"
+									className="h-14 w-auto shrink-0 md:h-[72px]"
 								/>
-							) : (
-								<Card
-									variant="icon"
-									icon={topic?.icon ?? "pin"}
-									href={i.href}
-									title={i.title}
-									text={<span className="line-clamp-3">{i.description}</span>}
-									meta={topic ? <Badge>{topic.name}</Badge> : undefined}
-								/>
+							) : null}
+							<h3
+								id={`group-${t.slug}`}
+								className="text-[22px] font-extrabold leading-tight tracking-[-0.02em] text-ink md:text-[26px]"
+							>
+								{t.name}
+							</h3>
+							<span className="mb-1 ml-auto shrink-0 rounded-full bg-sky px-3 py-1 text-[13px] font-bold text-primary-hover">
+								{group.length} {noun}
+							</span>
+						</div>
+						<CardGrid>
+							{group.map((i) =>
+								variant === "text" ? (
+									<CardGridItem key={i.href} filter={i.topic}>
+										<Card
+											variant="text"
+											href={i.href}
+											title={i.title}
+											text={
+												<span className="line-clamp-3">{i.description}</span>
+											}
+										/>
+									</CardGridItem>
+								) : (
+									<CardGridItem key={i.href} filter={i.topic}>
+										<Card
+											variant="icon"
+											icon={t.icon ?? "pin"}
+											href={i.href}
+											title={i.title}
+											text={
+												<span className="line-clamp-3">{i.description}</span>
+											}
+										/>
+									</CardGridItem>
+								),
 							)}
-						</CardGridItem>
-					);
-				})}
-			</CardGrid>
+						</CardGrid>
+					</section>
+				);
+			})}
 		</div>
 	);
 }

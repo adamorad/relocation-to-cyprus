@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { AreaPanel } from "@/components/home/AreaPanel";
-import { GuideCards } from "@/components/home/GuideCards";
-import { HomeHero } from "@/components/home/HomeHero";
+import { AnswerRows } from "@/components/home/AnswerRows";
+import { CityRow } from "@/components/home/CityRow";
+import { StepHero } from "@/components/home/StepHero";
 import { ToolsStrip } from "@/components/home/ToolsStrip";
 import { TopicGrid } from "@/components/home/TopicGrid";
 import { GUIDES } from "@/lib/guides";
@@ -60,12 +60,10 @@ export default function Home() {
 				}}
 			/>
 			<main id="main">
-				<HomeHero />
+				<StepHero guideCount={GUIDE_COUNT} />
+				<AnswerRows />
 				<TopicGrid />
-				<div className="mx-auto grid max-w-[1280px] gap-8 px-5 py-8 md:px-8 md:py-10 desk:grid-cols-[minmax(0,7fr)_minmax(0,3fr)] desk:items-stretch desk:gap-6">
-					<GuideCards />
-					<AreaPanel />
-				</div>
+				<CityRow />
 				<ToolsStrip />
 			</main>
 		</>
