@@ -33,4 +33,18 @@ export const CORPORATE_SERVICE_PROVIDERS: ReadonlyArray<CorporateServiceProvider
       email: "hello@kiklonpartners.com",
       website: "https://www.kiklonpartners.com",
     },
+    {
+      name: "Doviandi Ltd",
+      cities: ["Nicosia"],
+      address: "16 Charalampou Kalaitzi, 2015 Nicosia, Cyprus",
+      phone: "+357 22 424050",
+      website: "https://doviandi.com",
+    },
+    {
+      name: "Primelead Corporate Services Ltd",
+      cities: ["Nicosia"],
+      address: "4 Pindou Egkomi, 2409 Nicosia, Cyprus",
+      phone: "+357 22 051100",
+      website: "https://www.primelead.eu",
+    },
   ];
