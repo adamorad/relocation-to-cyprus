@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { Badge } from "@/components/ui/Badge";
 import { ChipGroup } from "@/components/ui/Chip";
@@ -8,6 +9,7 @@ import { DataTable } from "@/components/ui/DataTable";
 type BroadbandISP = {
 	name: string;
 	type: "fibre" | "cable";
+	checkerUrl: string;
 	englishSupport: boolean;
 	notes: string;
 	website: string;
@@ -23,6 +25,7 @@ const BROADBAND: BroadbandISP[] = [
 	{
 		name: "Cyta",
 		type: "fibre",
+		checkerUrl: "https://www.cyta.com.cy/check-fiber-availability",
 		englishSupport: true,
 		notes:
 			"State-owned incumbent. Sells fibre to the home from 200 Mbps to 2 Gbps, plus TV (Cytavision) and mobile. Has its own fibre availability checker. Cyta is a separate company from Epic.",
@@ -31,6 +34,7 @@ const BROADBAND: BroadbandISP[] = [
 	{
 		name: "Epic",
 		type: "fibre",
+		checkerUrl: "https://www.epic.com.cy/en/page/EfoTinQQu/epic-fiber",
 		englishSupport: true,
 		notes:
 			"Formerly MTN Cyprus, renamed Epic in 2019. Separate from Cyta. Sells fibre, mobile and TV, with bundle discounts if you take mobile as well.",
@@ -39,6 +43,7 @@ const BROADBAND: BroadbandISP[] = [
 	{
 		name: "Primetel",
 		type: "fibre",
+		checkerUrl: "https://order.primetel.com.cy/fixed/en",
 		englishSupport: true,
 		notes:
 			"Sells fibre to the home and gives a discount to its mobile customers. Check availability at your specific address before signing.",
@@ -47,6 +52,7 @@ const BROADBAND: BroadbandISP[] = [
 	{
 		name: "Cablenet",
 		type: "cable",
+		checkerUrl: "https://cablenet.com.cy/en/coverage/",
 		englishSupport: true,
 		notes:
 			"Cable-based network (DOCSIS), so upload speeds are much lower than fibre. Also sells 5G mobile and TV. Has its own coverage checker.",
@@ -113,6 +119,48 @@ export default function ISPComparisonPage() {
 
 			{tab === "broadband" && (
 				<>
+					<div className="rounded-card border border-line bg-sky p-4 md:p-5">
+						<h2 className="mb-2 text-xl font-semibold text-ink">
+							Short answer
+						</h2>
+						<p className="text-sm leading-relaxed text-ink">
+							Four companies sell home internet in Cyprus: Cyta, Epic and
+							Primetel (fibre) and Cablenet (cable). All four have an English
+							website. Which network reaches your street matters more than
+							price, so check your address on each provider&apos;s own checker
+							below before comparing plans. Fibre has the higher upload speed
+							(60 to 250 Mbps on 200 Mbps to 1 Gbps plans, against 50 Mbps on
+							Cablenet&apos;s 1000M plan). In an independent test by
+							Speedchecker (January to April 2025, all plans), average download
+							speeds were Cablenet 105.9 Mbps, Epic 98.9, Cyta 76.5 and Primetel
+							41.6. Prices read from each provider&apos;s page on 11 December
+							2026 are in our{" "}
+							<Link
+								href="/guides/best-internet-providers-cyprus/"
+								className="underline"
+							>
+								internet providers guide
+							</Link>
+							; for mobile see the{" "}
+							<Link
+								href="/guides/best-mobile-providers-cyprus/"
+								className="underline"
+							>
+								mobile providers guide
+							</Link>
+							. Source:{" "}
+							<a
+								href="https://observatory.medux.com/?p=4986"
+								target="_blank"
+								rel="noopener noreferrer"
+								className="underline"
+							>
+								Speedchecker, Cyprus fixed broadband
+							</a>
+							.
+						</p>
+					</div>
+
 					<h2 className="text-xl font-semibold text-ink">
 						Home internet in Cyprus: fibre and cable providers compared
 					</h2>
@@ -167,6 +215,14 @@ export default function ISPComparisonPage() {
 								<p className="text-sm leading-relaxed text-muted">
 									{isp.notes}
 								</p>
+								<a
+									href={isp.checkerUrl}
+									target="_blank"
+									rel="noopener noreferrer"
+									className="mt-2 inline-block text-sm text-primary hover:underline"
+								>
+									Check your address with {isp.name}
+								</a>
 							</div>
 						))}
 					</div>
