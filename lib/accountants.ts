@@ -225,6 +225,14 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     website: "https://royalpine.com",
     specializations: [],
   },
+  {
+    name: "Doviandi Ltd",
+    city: "Nicosia",
+    address: "16 Charalampou Kalaitzi, 2015 Nicosia, Cyprus",
+    phone: "+357 22 424050",
+    website: "https://doviandi.com",
+    specializations: [],
+  },
 ];
 
 // ---------------------------------------------------------------------------

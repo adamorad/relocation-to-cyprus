@@ -103,6 +103,8 @@ export const GUIDE_TOPICS = {
 	"gesy-registration-guide": { topic: "health", also: ["money-and-paperwork"] },
 	"pharmacies-medication": { topic: "health" },
 	"dental-care-guide": { topic: "health" },
+	"dental-insurance-cyprus": { topic: "health", also: ["money-and-paperwork"] },
+	"english-speaking-therapists-cyprus": { topic: "health" },
 	"emergency-services-guide": { topic: "health" },
 	"storm-flood-alerts-cyprus": { topic: "health" },
 	"healthcare-in-cyprus": { topic: "health", also: ["moving-here"] },
@@ -140,6 +142,12 @@ export const GUIDE_TOPICS = {
 
 	// Home & bills
 	"utilities-setup-guide": { topic: "home-and-bills" },
+	"best-internet-providers-cyprus": { topic: "home-and-bills" },
+	"best-mobile-providers-cyprus": { topic: "home-and-bills" },
+	"halal-kosher-food-cyprus": {
+		topic: "food-and-shopping",
+		why: "Finding halal and kosher food; companion to the halal and kosher directory.",
+	},
 	"solar-energy-guide": {
 		topic: "home-and-bills",
 		why: "Old category Environment; it is about cutting the electricity bill.",
@@ -180,6 +188,7 @@ export const GUIDE_TOPICS = {
 		why: "How tax works for residents day to day, including non-dom status; also a moving decision.",
 	},
 	"cyprus-tax-return-filing": { topic: "money-and-paperwork" },
+	"cyprus-tax-deadlines": { topic: "money-and-paperwork" },
 	"self-employed-tax-cyprus": { topic: "money-and-paperwork" },
 	"vat-registration-guide": { topic: "money-and-paperwork" },
 	"crypto-tax-cyprus": { topic: "money-and-paperwork" },
@@ -250,6 +259,14 @@ export const GUIDE_TOPICS = {
 	"international-school-fees-cyprus": { topic: "family-and-schools" },
 	"universities-in-cyprus": { topic: "family-and-schools" },
 	"sen-guide": { topic: "family-and-schools" },
+	"kids-camps-after-school-activities-cyprus": {
+		topic: "family-and-schools",
+		why: "Camps and after-school care for children; companion to the summer camps and after-school directories.",
+	},
+	"nurseries-pre-school-cyprus": {
+		topic: "family-and-schools",
+		why: "Nurseries and pre-primary school for young children; companion to the childcare and nurseries directory.",
+	},
 	"child-registration-guide": {
 		topic: "family-and-schools",
 		also: ["money-and-paperwork"],
@@ -295,6 +312,10 @@ export const GUIDE_TOPICS = {
 		topic: "moving-here",
 		also: ["money-and-paperwork"],
 	},
+	"moving-to-cyprus-checklist": {
+		topic: "moving-here",
+		also: ["money-and-paperwork"],
+	},
 	"cyprus-vs-portugal": { topic: "moving-here" },
 	"best-areas-to-live-cyprus": {
 		topic: "moving-here",
@@ -304,6 +325,16 @@ export const GUIDE_TOPICS = {
 	"retiring-in-cyprus": { topic: "moving-here" },
 	"moving-to-cyprus-from-uk": { topic: "moving-here" },
 	"moving-to-cyprus-from-israel": { topic: "moving-here" },
+	"cyprus-whatsapp-telegram-groups": {
+		topic: "community-and-leisure",
+		also: ["moving-here"],
+		why: "Where expats talk online; also a first step after a move.",
+	},
+	"expats-in-larnaca": {
+		topic: "community-and-leisure",
+		also: ["moving-here"],
+		why: "Groups, clubs and church for newcomers in one city; also a first step after a move.",
+	},
 	"moving-to-cyprus-from-germany": { topic: "moving-here" },
 	"moving-to-cyprus-with-pets": {
 		topic: "moving-here",
@@ -334,6 +365,10 @@ export const GUIDE_TOPICS = {
 	"rental-income-tax-cyprus": {
 		topic: "property",
 		why: "Landlord tax; moved from Money & paperwork in Phase 4.",
+	},
+	"property-management-cyprus": {
+		topic: "property",
+		why: "Hiring a property manager; companion to the property management directory.",
 	},
 	"property-lawyers-cyprus": {
 		topic: "property",

@@ -12,16 +12,16 @@ Decisions were made on the owner's behalf in Phase 2A and are open for review. R
 
 | Topic | Hub | Guides | Directories | Tools | Total primary | Listed on hub (incl. secondary) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Health | `/health/` | 8 | 3 | 1 | 12 | 13 |
+| Health | `/health/` | 10 | 3 | 1 | 14 | 15 |
 | Getting around | `/getting-around/` | 8 | 1 | 2 | 11 | 11 |
-| Home & bills | `/home-and-bills/` | 8 | 3 | 3 | 14 | 18 |
-| Money & paperwork | `/money-and-paperwork/` | 16 | 5 | 10 | 31 | 43 |
-| Food & shopping | `/food-and-shopping/` | 5 | 5 | 0 | 10 | 11 |
-| Family & schools | `/family-and-schools/` | 7 | 3 | 1 | 11 | 13 |
-| Community & leisure | `/community-and-leisure/` | 5 | 14 | 2 | 21 | 26 |
-| Moving to Cyprus | `/moving-to-cyprus/` | 16 | 1 | 7 | 24 | 45 |
-| Property | `/property/` | 9 | 2 | 5 | 16 | 16 |
-| **All** | | 82 | 37 | 31 | 150 | |
+| Home & bills | `/home-and-bills/` | 10 | 3 | 3 | 16 | 20 |
+| Money & paperwork | `/money-and-paperwork/` | 17 | 5 | 10 | 32 | 46 |
+| Food & shopping | `/food-and-shopping/` | 6 | 5 | 0 | 11 | 12 |
+| Family & schools | `/family-and-schools/` | 9 | 3 | 1 | 13 | 15 |
+| Community & leisure | `/community-and-leisure/` | 7 | 14 | 2 | 23 | 28 |
+| Moving to Cyprus | `/moving-to-cyprus/` | 17 | 1 | 7 | 25 | 48 |
+| Property | `/property/` | 10 | 2 | 5 | 17 | 17 |
+| **All** | | 94 | 37 | 31 | 162 | |
 
 Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). They keep a topic for their own breadcrumb and "More on" block but are not shown on hubs, indexes, other pages or the sitemap.
 
@@ -31,9 +31,11 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | --- | --- | --- | --- | --- |
 | [Air Quality & Allergens in Cyprus: Expat Guide](/guides/air-quality-allergens/) | Health | Home & bills |  | Old category Environment; the practical advice is about allergies and breathing. |
 | [Dentist Costs in Cyprus 2026: Prices and GeSY Cover](/guides/dental-care-guide/) | Health |  |  |  |
+| [Dental Insurance in Cyprus 2026: What GeSY and Private Plans Cover](/guides/dental-insurance-cyprus/) | Health | Money & paperwork |  |  |
 | [Ambulance Number Cyprus: Call 112 (Free) or 22887171](/guides/emergency-services-guide/) | Health |  |  |  |
-| [How to Register for GeSY in Cyprus (2026 Guide)](/guides/gesy-registration-guide/) | Health | Money & paperwork |  |  |
-| [Healthcare in Cyprus 2026: GeSY & Private Guide](/guides/healthcare-in-cyprus/) | Health | Moving to Cyprus |  |  |
+| [English-Speaking Therapists in Cyprus: How to Find and Check One](/guides/english-speaking-therapists-cyprus/) | Health |  |  |  |
+| [GeSY Portal Login and Registration: Cyprus 2026 Guide](/guides/gesy-registration-guide/) | Health | Money & paperwork |  |  |
+| [Healthcare in Cyprus 2026: How GeSY Works and Costs](/guides/healthcare-in-cyprus/) | Health | Moving to Cyprus |  |  |
 | [Cyprus Medicine Price List, Antibiotics & Solpadeine](/guides/pharmacies-medication/) | Health |  |  |  |
 | [Private Health Insurance in Cyprus 2026](/guides/private-health-insurance-cyprus/) | Health | Money & paperwork |  |  |
 | [Storm and Flood Alerts in Cyprus: CY-Alert and What to Do](/guides/storm-flood-alerts-cyprus/) | Health |  |  |  |
@@ -45,12 +47,14 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Getting Around Cyprus Without a Car (2026)](/guides/getting-around-cyprus-no-car/) | Getting around |  |  |  |
 | [Long Term Car Rental Cyprus: Monthly Rates 2026](/guides/long-term-car-rental-cyprus/) | Getting around |  |  | Old category Lifestyle; it is about getting a car for daily use. |
 | [Driving in Cyprus: Road Safety & Culture Guide](/guides/road-safety-driving/) | Getting around |  |  |  |
+| [Best Internet Providers in Cyprus 2026: Cyta vs Epic vs Cablenet vs Primetel](/guides/best-internet-providers-cyprus/) | Home & bills |  |  |  |
+| [Best Mobile Providers and SIM Plans in Cyprus 2026: Cyta, Epic, Cablenet, Primetel](/guides/best-mobile-providers-cyprus/) | Home & bills |  |  |  |
 | [Earthquake Risk in Cyprus: How to Prepare](/guides/earthquake-preparedness/) | Home & bills |  |  | Old category Environment; preparing the home and household. |
 | [Finding a Tradesperson in Cyprus: Licences, Checks and Quotes](/guides/finding-tradespeople-cyprus/) | Home & bills |  |  | Licences, checks and quotes before hiring a tradesperson for the home. |
 | [Short-Term to Long-Term Rental in Cyprus](/guides/rental-transition-guide/) | Home & bills | Moving to Cyprus |  | Old category Property; it is about renting a home, not buying. |
 | [Solar Panels in Cyprus: Self-Consumption Rules & Costs](/guides/solar-energy-guide/) | Home & bills |  |  | Old category Environment; it is about cutting the electricity bill. |
 | [Cyprus Utilities Setup 2026: Electricity & Water](/guides/utilities-setup-guide/) | Home & bills |  |  |  |
-| [Recycling in Cyprus: Bins, Drop-Offs and What Goes Where](/guides/waste-recycling-guide/) | Home & bills | Community & leisure |  | Bins and collections are a household chore; also covers sustainable living (Beyond the bins). |
+| [Recycling in Cyprus: Green Dot Bins, Collection Days, Glass](/guides/waste-recycling-guide/) | Home & bills | Community & leisure |  | Bins and collections are a household chore; also covers sustainable living (Beyond the bins). |
 | [Water Quality & Scarcity in Cyprus: Key Facts](/guides/water-quality-scarcity/) | Home & bills |  |  | Old category Environment; tap water, filters and supply at home. |
 | [Wildfire Risk in Cyprus: How to Prepare](/guides/wildfire-risk-guide/) | Home & bills |  |  | Old category Environment; preparing the home, alerts and insurance. |
 | [Opening a Bank Account in Cyprus 2026](/guides/banking-in-cyprus/) | Money & paperwork |  |  |  |
@@ -58,11 +62,12 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Cyprus Ltd vs Sole Trader vs Partnership](/guides/company-types-comparison/) | Money & paperwork | Moving to Cyprus |  | Work and business admin sits in Money & paperwork (there is no Work topic). |
 | [Cost of Living in Cyprus 2026: City Budgets](/guides/cost-of-living/) | Money & paperwork | Moving to Cyprus |  | Monthly household budgets are useful to residents; also listed for movers. |
 | [Cryptocurrency Tax in Cyprus (2026): The 8% Rule](/guides/crypto-tax-cyprus/) | Money & paperwork |  |  |  |
-| [Cyprus Tax Return 2026: Filing Your TD1 Form](/guides/cyprus-tax-return-filing/) | Money & paperwork |  |  |  |
+| [Cyprus Tax Deadlines 2026 and 2027: Return, Provisional Tax, GHS and Special Defence Contribution](/guides/cyprus-tax-deadlines/) | Money & paperwork |  |  |  |
+| [Cyprus Tax Return 2026: How to File a TD1 on TAXISnet](/guides/cyprus-tax-return-filing/) | Money & paperwork |  |  |  |
 | [Hiring Employees in Cyprus 2026: Costs & Law](/guides/hiring-in-cyprus/) | Money & paperwork |  |  | Work and business admin sits in Money & paperwork. |
 | [Cyprus IP Box Regime: 3% Effective Tax on IP](/guides/ip-box-regime/) | Money & paperwork |  |  | Business tax for people already running a company here. |
 | [Registering IP in Cyprus: Trademarks & Patents](/guides/ip-registration-cyprus/) | Money & paperwork |  |  | Work and business admin sits in Money & paperwork. |
-| [Cyprus Permanent Residency After 5 Years](/guides/permanent-residency-5year/) | Money & paperwork | Moving to Cyprus |  | Applied for after five years living here, so it is resident paperwork. |
+| [Cyprus Permanent Residence After 5 Years: Requirements](/guides/permanent-residency-5year/) | Money & paperwork | Moving to Cyprus |  | Applied for after five years living here, so it is resident paperwork. |
 | [Self-Employed Tax in Cyprus: 2026 Guide](/guides/self-employed-tax-cyprus/) | Money & paperwork |  |  |  |
 | [Cyprus Expat Tax Guide 2026: Non-Dom Regime](/guides/taxes-for-expats/) | Money & paperwork | Moving to Cyprus |  | How tax works for residents day to day, including non-dom status; also a moving decision. |
 | [Trade Licence Requirements in Cyprus 2026](/guides/trade-licenses-cyprus/) | Money & paperwork |  |  | Work and business admin sits in Money & paperwork. |
@@ -72,28 +77,34 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Coffee Culture in Cyprus: Freddo & Third Wave](/guides/coffee-culture-guide/) | Food & shopping | Community & leisure |  |  |
 | [Cypriot Food Culture: Eating Like a Local](/guides/cypriot-cuisine-guide/) | Food & shopping | Community & leisure |  |  |
 | [Food Delivery in Cyprus 2026: Wolt, Bolt Food, Foody](/guides/food-delivery-apps/) | Food & shopping |  |  |  |
+| [Halal and Kosher Food in Cyprus 2026: What the Venues Say and What to Ask](/guides/halal-kosher-food-cyprus/) | Food & shopping |  |  | Finding halal and kosher food; companion to the halal and kosher directory. |
 | [Finding International Ingredients in Cyprus](/guides/home-cooking-ingredients/) | Food & shopping |  |  |  |
 | [Booking Restaurants in Cyprus: How It Works](/guides/restaurant-reservations/) | Food & shopping | Community & leisure |  |  |
 | [Registering Your Child in Cyprus: School & ARC](/guides/child-registration-guide/) | Family & schools | Money & paperwork |  |  |
 | [Getting Married in Cyprus (2026 Guide)](/guides/getting-married-in-cyprus/) | Family & schools | Money & paperwork |  | Family life event; the steps are civil paperwork. |
-| [International School Fees in Cyprus 2026, by City](/guides/international-school-fees-cyprus/) | Family & schools |  |  |  |
+| [International School Fees in Cyprus 2026, by Age and City](/guides/international-school-fees-cyprus/) | Family & schools |  |  |  |
+| [Kids Camps and After-School Activities in Cyprus: Free Summer Schools, Camps and Costs](/guides/kids-camps-after-school-activities-cyprus/) | Family & schools |  |  | Camps and after-school care for children; companion to the summer camps and after-school directories. |
 | [Maternity and Paternity Rights in Cyprus: What Employed Parents Are Entitled To](/guides/maternity-paternity-rights/) | Family & schools | Money & paperwork |  |  |
+| [Nurseries and Pre-School in Cyprus: Age Rules, Fees and Subsidies](/guides/nurseries-pre-school-cyprus/) | Family & schools |  |  | Nurseries and pre-primary school for young children; companion to the childcare and nurseries directory. |
 | [Schools in Cyprus for Expat Kids: Public vs International](/guides/schools-in-cyprus/) | Family & schools |  |  |  |
 | [Special Educational Needs in Cyprus: SEN Guide](/guides/sen-guide/) | Family & schools |  |  |  |
 | [Universities in Cyprus: Guide for Students](/guides/universities-in-cyprus/) | Family & schools |  |  |  |
 | [Cyprus Beach Guide: Best Beaches by District](/guides/beach-guide-by-district/) | Community & leisure |  |  |  |
-| [Cyprus Climate Month by Month: Seasonal Guide](/guides/climate-zones-seasonal/) | Community & leisure | Moving to Cyprus |  | Old category Environment; month-by-month living and what to do, so leisure first. |
+| [Cyprus Weather by Month: Temperatures and Best Season](/guides/climate-zones-seasonal/) | Community & leisure | Moving to Cyprus |  | Old category Environment; month-by-month living and what to do, so leisure first. |
 | [Cypriot Culture & Social Etiquette Guide](/guides/cultural-etiquette-guide/) | Community & leisure |  |  |  |
+| [Cyprus WhatsApp and Telegram Expat Groups: Which Ones Are Real](/guides/cyprus-whatsapp-telegram-groups/) | Community & leisure | Moving to Cyprus |  | Where expats talk online; also a first step after a move. |
+| [Expats in Larnaca: Groups, Clubs and an English Church](/guides/expats-in-larnaca/) | Community & leisure | Moving to Cyprus |  | Groups, clubs and church for newcomers in one city; also a first step after a move. |
 | [Hiking in Cyprus: Troodos, Akamas & Coastal Trails](/guides/hiking-trails-guide/) | Community & leisure |  |  |  |
 | [Learning Greek in Cyprus: Schools & Resources](/guides/language-learning-cyprus/) | Community & leisure |  |  |  |
 | [Moving to Cyprus: First-Month Checklist 2026](/guides/arrival-checklist/) | Moving to Cyprus | Money & paperwork |  |  |
 | [Best Places to Live in Cyprus 2026: City Guide](/guides/best-areas-to-live-cyprus/) | Moving to Cyprus | Home & bills, Family & schools |  | Choosing a city; also has a For families paragraph per city. |
 | [Cyprus Company Residency Permit: Full Guide](/guides/company-formation-visa/) | Moving to Cyprus |  |  |  |
 | [Cyprus Company Formation 2026: Ltd Registration](/guides/cyprus-company-formation/) | Moving to Cyprus | Money & paperwork |  | Mostly read by people setting up a company to move (the owner's brief). |
-| [Is Cyprus in Schengen? 2026 Guide](/guides/cyprus-schengen-guide/) | Moving to Cyprus |  |  |  |
+| [Is Cyprus in Schengen? No: 2026 Status and Travel Rules](/guides/cyprus-schengen-guide/) | Moving to Cyprus |  |  |  |
 | [Cyprus vs Portugal for Relocation 2026](/guides/cyprus-vs-portugal/) | Moving to Cyprus |  |  |  |
 | [Cyprus Digital Nomad Visa 2026: Requirements](/guides/digital-nomad-visa-guide/) | Moving to Cyprus |  |  |  |
 | [Bringing Your Family to Cyprus: Reunification](/guides/family-reunification-guide/) | Moving to Cyprus | Family & schools |  |  |
+| [Moving to Cyprus Checklist: What to Do Before You Leave](/guides/moving-to-cyprus-checklist/) | Moving to Cyprus | Money & paperwork |  |  |
 | [Moving to Cyprus from Germany: 2026 Guide](/guides/moving-to-cyprus-from-germany/) | Moving to Cyprus |  |  |  |
 | [Moving to Cyprus from Israel: 2026 Guide](/guides/moving-to-cyprus-from-israel/) | Moving to Cyprus |  |  |  |
 | [Moving to Cyprus from the UK After Brexit: 2026 Guide](/guides/moving-to-cyprus-from-uk/) | Moving to Cyprus |  |  |  |
@@ -107,7 +118,8 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Buying vs Renting in Cyprus: 2026 Guide](/guides/buying-vs-renting-cyprus/) | Property | Home & bills |  | Tenants weighing a purchase use it too, so it stays listed on Home & bills. |
 | [Cyprus Mortgages for Foreigners: 2026 Guide](/guides/cyprus-mortgage-foreigners/) | Property |  |  | Financing a purchase; moved from Money & paperwork in Phase 4. |
 | [Buying a New Development in Cyprus 2026](/guides/new-development-buying-guide/) | Property |  |  |  |
-| [Property Lawyers in Cyprus 2026: Fees & Guide](/guides/property-lawyers-cyprus/) | Property |  |  | Choosing a conveyancing lawyer; shown under Professionals on /property/. |
+| [Property (Real Estate) Lawyer in Cyprus: Fees and Red Flags](/guides/property-lawyers-cyprus/) | Property |  |  | Choosing a conveyancing lawyer; shown under Professionals on /property/. |
+| [Property Management in Cyprus 2026: What Managers Do, What They Charge and What to Check](/guides/property-management-cyprus/) | Property |  |  | Hiring a property manager; companion to the property management directory. |
 | [Cyprus Property Taxes 2026: VAT, Transfer Fees & CGT](/guides/property-taxes-2026/) | Property |  |  | Taxes on buying and owning property; moved from Money & paperwork in Phase 4. |
 | [Cyprus Rental Income Tax 2026: Landlord Guide](/guides/rental-income-tax-cyprus/) | Property |  |  | Landlord tax; moved from Money & paperwork in Phase 4. |
 | [Cyprus Title Deed Guide 2026: Full Overview](/guides/title-deed-status-guide/) | Property |  |  |  |

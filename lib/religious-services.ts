@@ -103,14 +103,14 @@ export const RELIGIOUS_SERVICES: ReadonlyArray<ReligiousService> = [
     website: "https://www.cypgulf.org/",
   },
   {
-    name: "St Lazarus Anglican Church",
+    name: "St Helena's Anglican Church",
     city: "Larnaca",
     faith: "Anglican",
     languagesOffered: ["English"],
     serviceFrequency: "Sunday services, weekly",
-    why: "Historic Anglican church in Larnaca serving the English-speaking community. Located near the famous Church of Saint Lazarus. Regular Sunday services with a congregation that includes both long-term British residents and newer relocators.",
+    why: "English-language Anglican church in the centre of Larnaca, part of the Diocese of Cyprus and the Gulf. Members come from many countries. Besides Sunday services it runs Bible studies, prayer times, pastoral care and social events, and holds many weddings.",
     address: "Larnaca town centre",
-    website: "https://www.cypgulf.org/",
+    website: "https://sainthelenaschurch.com/",
   },
   {
     name: "All Saints Anglican Church",
@@ -172,14 +172,6 @@ export const RELIGIOUS_SERVICES: ReadonlyArray<ReligiousService> = [
     languagesOffered: ["English"],
     serviceFrequency: "Sunday services, weekly",
     why: "English-language Protestant church serving Paphos's international community. Evangelical orientation with a warm community ethos. Sunday morning services, occasional midweek events. Good entry point for expats seeking English-language Christian worship in Paphos.",
-  },
-  {
-    name: "Crossroads Church Larnaca",
-    city: "Larnaca",
-    faith: "Protestant",
-    languagesOffered: ["English"],
-    serviceFrequency: "Sunday services, weekly",
-    why: "English-language evangelical church in Larnaca. Smaller congregation but highly active — known for strong community integration and support networks for new expat arrivals. Good for families looking for English-medium Sunday school alongside worship.",
   },
 
   // ── Jewish ───────────────────────────────────────────────────────────────

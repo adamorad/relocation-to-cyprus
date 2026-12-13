@@ -6,7 +6,8 @@
  * with reviews from 2025 or 2026) and halal evidence (the venue's own name or
  * site, or a halal directory such as Zabihah); `sourceUrl` points at that
  * evidence. Entries that could not be found were removed after the
- * 2026-10-01 fact-check, and the halal list was rebuilt on 2026-10-02. Always verify
+ * 2026-10-01 fact-check, and the halal list was rebuilt on 2026-10-02. The kosher
+ * list was rebuilt on 2026-12-11 from the venue pages on Chabad of Limassol. Always verify
  * current certification status directly with the venue before relying on it
  * for religious requirements.
  */
@@ -82,7 +83,7 @@ export const DIETARY_TIPS: ReadonlyArray<DietaryTip> = [
   },
   {
     heading: "Kosher options are concentrated around Limassol's Jewish community",
-    body: "Cyprus has an established Jewish community centred mainly in Limassol, supported by Chabad of Cyprus. Chabad of Limassol lists a kosher grocery and kosher restaurants on its food page; it does not state which authority supervises them, so ask Chabad.",
+    body: "Cyprus has an established Jewish community centred mainly in Limassol, supported by Chabad of Cyprus. Chabad of Limassol lists a kosher grocery, restaurants and a deli on its food page. Only Allenby's page names a supervisor (Rabbi Yair Baitz); for the others, ask Chabad who certifies them.",
   },
   {
     heading: "Check the certifier's mark on the pack",
@@ -90,7 +91,7 @@ export const DIETARY_TIPS: ReadonlyArray<DietaryTip> = [
   },
   {
     heading: "Kosher resources in Limassol",
-    body: "Chabad of Limassol keeps a food page listing a kosher grocery and restaurants at chabadlimassol.com/en/c/food. Check it for current availability.",
+    body: "Chabad of Limassol keeps a food page listing a kosher grocery, restaurants and a deli at chabadlimassol.com/kosher-in-limassol, and a supermarket guide for packaged food. Check it for current availability.",
   },
 ];
 
@@ -153,7 +154,7 @@ export const HALAL_KOSHER_VENUES: ReadonlyArray<HalalKosherVenue> = [
     type: "restaurant",
     certification: "halal",
     cuisine: "Arabic",
-    why: "Small Arabic takeaway known for shawarma, listed on Google as serving Arabic halal food. Halal status not independently verified.",
+    why: "Small Arabic takeaway known for shawarma. We found it only on a third-party listing (Wanderlog), which calls it Arabic halal food, and read no page from the venue itself. Ask before you rely on it.",
     sourceUrl:
       "https://wanderlog.com/place/details/3956601/helen-take-awayarabic-halal-food",
   },
@@ -164,7 +165,7 @@ export const HALAL_KOSHER_VENUES: ReadonlyArray<HalalKosherVenue> = [
     type: "restaurant",
     certification: "halal",
     cuisine: "Syrian",
-    why: "Syrian fast food near the old town that describes itself as halal, with a small shop selling halal meat and groceries. On Wolt as Lemar Tavern Halal. Halal status not independently verified.",
+    why: "Syrian fast food near the old town. We found it only on third-party listings (Wanderlog and Wolt, as Lemar Tavern Halal), which call it halal. We read no page from the venue itself. Ask before you rely on it.",
     sourceUrl:
       "https://wanderlog.com/place/details/12483648/lemar-arabic-halal-fast-food",
   },
@@ -192,22 +193,73 @@ export const HALAL_KOSHER_VENUES: ReadonlyArray<HalalKosherVenue> = [
   },
 
   // -- Kosher -------------------------------------------------------------
+  // Source for every kosher entry: the venue's own page on Chabad of Limassol,
+  // read 2026-12-11. Only Allenby's page names a supervisor.
+  {
+    name: "Allenby",
+    city: "Limassol",
+    address: "Porfyriou Dikaiou 5",
+    type: "restaurant",
+    certification: "kosher",
+    cuisine: "Meat and fish",
+    why: "Mehadrin, the stricter standard. Chabad of Limassol's page names Rabbi Yair Baitz as supervisor, gives Chabad Limassol as the certification and links a kosher certificate. Walk-in only, closed on Shabbat.",
+    phone: "+357 25363770",
+    website: "https://chabadlimassol.com/kosher/allenby",
+  },
   {
     name: "Kosher Limassol (grocery)",
     city: "Limassol",
     address: "Porfuriou Dikaiou 5, 3095 Limassol",
     type: "grocery",
     certification: "kosher",
-    why: "Kosher grocery listed on the Chabad of Limassol food page, which does not name its supervising authority. Ask Chabad for current stock and opening times before a special trip. Delivers via Wolt.",
+    why: "Mehadrin, the stricter standard, per Chabad of Limassol. Sells challah, dairy, meat, pantry staples and holiday specials, with delivery on Wolt. The Chabad page does not name a supervisor, so ask Chabad.",
     phone: "+357 95 167764",
-    website: "https://chabadlimassol.com/en/c/food/",
+    website: "https://chabadlimassol.com/kosher/kosher-limassol",
   },
   {
-    name: "Kosher restaurants listed by Chabad of Limassol",
+    name: "Moses Kosher",
     city: "Limassol",
+    address: "Theklas Lysioti 23",
     type: "restaurant",
     certification: "kosher",
-    why: "Chabad of Limassol's food page lists kosher restaurants, Allenby among them (tagged Mehadrin), described as under reliable supervision. Allenby phone: +357 25363770.",
-    website: "https://chabadlimassol.com/en/c/food/",
+    cuisine: "Dairy and meat",
+    why: "Family-style restaurant with two Chabad of Limassol entries: dairy at the Mehadrin level and meat at the standard level. The pages do not name a supervisor, so ask Chabad.",
+    phone: "+357 94 624103",
+    website: "https://chabadlimassol.com/kosher/moses-kosher",
+  },
+  {
+    name: "Asado kosher",
+    city: "Limassol",
+    address: "Dimitri Mitropoulou 10",
+    type: "restaurant",
+    certification: "kosher",
+    cuisine: "Meat and grill",
+    why: "Grilled steaks, burgers and Israeli dishes. Chabad of Limassol lists it at the standard level, \"standard rabbinic supervision\", and does not name a supervisor, so ask Chabad. Closed on Shabbat.",
+    phone: "+357 99 774414",
+    website: "https://asadonicetomeat.com/",
+    sourceUrl: "https://chabadlimassol.com/kosher/asado-kosher",
+  },
+  {
+    name: "Delicateso",
+    city: "Limassol",
+    address: "Georgiou Griva Digeni 5",
+    type: "restaurant",
+    certification: "kosher",
+    cuisine: "Meat deli",
+    why: "Kosher deli with sandwiches, salads and hot meals. Chabad of Limassol lists it at the standard level and does not name a supervisor, so ask Chabad.",
+    phone: "+357 99 991225",
+    website: "https://chabadlimassol.com/kosher/delicateso",
+  },
+  {
+    name: "Honi Poke & Sushi Makariou",
+    city: "Limassol",
+    address: "Arch. Makarios III Avenue 201, shop E",
+    type: "restaurant",
+    certification: "kosher",
+    cuisine: "Poke and sushi",
+    why: "Kosher poke bowls and sushi with delivery and takeaway. Chabad of Limassol lists it at the standard level and does not name a supervisor, so ask Chabad. Closed on Shabbat.",
+    phone: "+357 70 000221",
+    website: "https://honipoke.com/",
+    sourceUrl: "https://chabadlimassol.com/kosher/honi-poke-makariou",
   },
 ];

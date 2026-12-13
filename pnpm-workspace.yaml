@@ -4,3 +4,10 @@ allowBuilds:
 onlyBuiltDependencies:
   - sharp
   - protobufjs
+# Security floors (Dependabot, 2026-12-12). Drop each once its parent package requires the fixed version.
+overrides:
+  "cross-spawn@<7.1.0": "^7.1.0"
+  "source-map-js@<1.2.2": "^1.2.2"
+  "@grpc/grpc-js@>=1.14.0 <1.14.5": "^1.14.5"
+  "postcss@<8.5.23": "^8.5.23"
+  "brace-expansion@>=2.0.0 <2.1.7": "^2.1.7"

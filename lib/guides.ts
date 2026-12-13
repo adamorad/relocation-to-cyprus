@@ -310,7 +310,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "Capital gains, property and crypto",
-				body: "Cyprus capital gains tax applies only to gains on Cypriot real estate and on shares of companies that hold Cypriot real estate directly or through other companies (from 2026, if at least 20% of their value comes from it). The rate is 20% on the gain. From 1 January 2026 the lifetime exemptions are €30,000 (general), €50,000 (agricultural land sold by a farmer whose main occupation is agriculture) and €150,000 on disposal of your main residence. Only one applies, the larger; they are not cumulative. For the main residence you must have lived in it, exclusively as your home, for at least 5 years in total; if the plot is larger than 1.5 donum (dekari), the share of the gain from the extra land is taxed. The period is 10 years if it is a second or later such disposal, and no relief applies if more than 1 year has passed since you stopped living there. Tax applies only to the gain above €150,000. Confirm the procedure for 2026 with the Tax Department or your adviser. Cyprus capital gains tax applies to Cypriot immovable property and to shares in companies owning it, so most other disposals fall outside it. Crypto is no longer tax-free. Under a new article 20E of the Income Tax Law (tax reform 2026), gains from disposing of crypto-assets (selling, gifting, swapping one crypto for another, or spending it as payment) are taxed at a flat 8% from tax year 2026. Losses can be set off only against crypto gains of the same tax year and cannot be carried forward. Crypto obtained by mining is taxed under the normal rules. Check with a Cyprus-registered accountant how this applies to you.",
+				body: "Cyprus capital gains tax applies only to gains on Cypriot real estate and on shares of companies that hold Cypriot real estate directly or through other companies (from 2026, if at least 20% of their value comes from it). Capital gains tax is charged on the gain, and lifetime exemptions and allowances may reduce it. The rate, amounts and conditions (including the rules for a main residence) can change, so check tax.gov.cy for the current figures before you sell, and confirm the procedure with the Tax Department or your adviser. Cyprus capital gains tax applies to Cypriot immovable property and to shares in companies owning it, so most other disposals fall outside it. Crypto is no longer tax-free. Under a new article 20E of the Income Tax Law (tax reform 2026), gains from disposing of crypto-assets (selling, gifting, swapping one crypto for another, or spending it as payment) are taxed at a flat 8% from tax year 2026. Losses can be set off only against crypto gains of the same tax year and cannot be carried forward. Crypto obtained by mining is taxed under the normal rules. Check with a Cyprus-registered accountant how this applies to you.",
 			},
 			{
 				heading: "Filing, deadlines and getting it right",
@@ -370,7 +370,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		sections: [
 			{
 				heading: "Before you move",
-				body: "Relocating to Cyprus is usually a 6 to 12 month project from decision to settled, and much of it happens before you land.\n\nSix months or more out: visit at least twice, once in low season (November to February) and once in July or August, and shortlist a region (the [best places to live guide](/guides/best-areas-to-live-cyprus/) compares them). Confirm your residency route with the [residency guide](/guides/residency-and-visas/) and talk to a Cyprus tax adviser, because your exit from your current country's tax system needs planning, not improvising. If you have school-age children, start early: admissions for the top international schools open 9 to 12 months ahead and senior-year waitlists are real. Start collecting documents: apostilled birth and marriage certificates, a criminal records check from your home country and 12 months of bank statements.\n\nThree to six months out: apply for your residency permit. If you are buying, engage a Cypriot lawyer (fees are not regulated, so get two or three written quotes) and apply for any Cypriot mortgage early, since approval can take weeks; ask your bank for its timeline.\n\nOne to three months out: book shipping if you are moving belongings. Get written quotes from two or three international movers, as costs and transit times depend on origin port, volume and season. Customs duty applies to shipments arriving more than 12 months after your residency permit start date, so check the timing with your lawyer. Notify your home tax authority of your move date, arrange temporary accommodation if your home is not ready, and keep a cash float for set-up costs such as a car, furniture and deposits. The full pre-move plan, step by step, is on the [Moving to Cyprus hub](/moving-to-cyprus/).",
+				body: "Relocating to Cyprus is usually a 6 to 12 month project from decision to settled, and much of it happens before you land.\n\nSix months or more out: visit at least twice, once in low season (November to February) and once in July or August, and shortlist a region (the [best places to live guide](/guides/best-areas-to-live-cyprus/) compares them). Confirm your residency route with the [residency guide](/guides/residency-and-visas/) and talk to a Cyprus tax adviser, because your exit from your current country's tax system needs planning, not improvising. If you have school-age children, start early: admissions for the top international schools open 9 to 12 months ahead and senior-year waitlists are real. Start collecting documents: apostilled birth and marriage certificates, a criminal records check from your home country and 12 months of bank statements.\n\nThree to six months out: apply for your residency permit. If you are buying, engage a Cypriot lawyer (fees are not regulated, so get two or three written quotes) and apply for any Cypriot mortgage early, since approval can take weeks; ask your bank for its timeline.\n\nOne to three months out: book shipping if you are moving belongings. Get written quotes from two or three international movers, as costs and transit times depend on origin port, volume and season. Customs duty applies to shipments arriving more than 12 months after your residency permit start date, so check the timing with your lawyer. Notify your home tax authority of your move date, arrange temporary accommodation if your home is not ready, and keep a cash float for set-up costs such as a car, furniture and deposits. The full pre-move plan, step by step, is on the [Moving to Cyprus hub](/moving-to-cyprus/), and the [before-you-leave checklist](/guides/moving-to-cyprus-checklist/) lists each step with links.",
 			},
 			{
 				heading:
@@ -387,7 +387,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "Week 3–4: GeSY, utilities, and broadband",
-				body: "Register with GeSY (General Healthcare System) at hio.org.cy, you need your ARC or Yellow Slip number, or the registration details the HIO portal asks for, so check hio.org.cy for the current requirements. Registration gives you access to free or subsidised primary care, GP referrals, and most hospital procedures with small co-payments. It's worth registering even if you also carry private health insurance, since it costs nothing and provides emergency coverage. Electricity (EAC) and water are set up through your landlord's transfer, your letting agent handles the paperwork, but you provide your passport and ARC/Yellow Slip. Plan ahead: ask EAC for the current connection timeline. Broadband: Cablenet, Primetel, Epic and Cyta all offer fibre packages; compare current prices and order on your first day in the apartment, as installation is not instant. For the gap period, your mobile data SIM (from week one) and most landlords' existing WiFi get you through. If you have no car yet, a [monthly car rental](/guides/long-term-car-rental-cyprus/) covers the errands these first weeks involve (appointments, viewings, the supermarket run).",
+				body: "Register with GeSY (General Healthcare System) at gesy.org.cy, you need your ARC or Yellow Slip number, or the registration details the HIO portal asks for, so check gesy.org.cy for the current requirements. Registration gives you access to free or subsidised primary care, GP referrals, and most hospital procedures with small co-payments. It's worth registering even if you also carry private health insurance, since it costs nothing and provides emergency coverage. Electricity (EAC) and water are set up through your landlord's transfer, your letting agent handles the paperwork, but you provide your passport and ARC/Yellow Slip. Plan ahead: ask EAC for the current connection timeline. Broadband: Cablenet, Primetel, Epic and Cyta all offer fibre packages; compare current prices and order on your first day in the apartment, as installation is not instant. For the gap period, your mobile data SIM (from week one) and most landlords' existing WiFi get you through. If you have no car yet, a [monthly car rental](/guides/long-term-car-rental-cyprus/) covers the errands these first weeks involve (appointments, viewings, the supermarket run).",
 			},
 			{
 				heading: "Month 1: car, direct debits and local services",
@@ -740,9 +740,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 		],
 		category: "immigration",
-		title: "Cyprus Permanent Residency After 5 Years",
+		title: "Cyprus Permanent Residence After 5 Years: Requirements",
 		description:
-			"The qualifying residency period, points criteria, language requirements, application documents, timeline, and how PR rights compare to citizenship. Prices and rules change — verify with official Cyprus sources before acting.",
+			"Cyprus long-term resident permit after five years of legal residence: qualifying period, language and points, documents, timeline. Not the investment route.",
 		sections: [
 			{
 				heading: "Two routes to permanent residency",
@@ -1497,64 +1497,80 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "gesy-registration-guide",
 		datePublished: "2026-05-29",
-		dateModified: "2026-10-02",
-		lastChecked: "2026-10-02",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
 		sources: [
+			{
+				label: "Cyprus Mail: How healthcare works in Cyprus, GESY explained (28 January 2026)",
+				url: "https://cyprus-mail.com/2026/01/28/how-healthcare-works-in-cyprus-gesy-explained-costs-compared-and-who-qualifies",
+			},
+			{
+				label: "Zeno Legal: GESY registration for new residents (updated 20 November 2026)",
+				url: "https://www.zenolegal.com/resources/cyprus-gesy-registration-new-residents-2026",
+			},
+			{
+				label: "Cyprus Mail: two new functions added to the GESY system (24 November 2022)",
+				url: "https://cyprus-mail.com/2022/11/24/two-new-functions-added-to-users-gesy-system",
+			},
+			{
+				label: "Cyprus Mail: GESY beneficiaries asked to update their online medical profile (28 March 2024)",
+				url: "https://cyprus-mail.com/2024/03/28/gesy-beneficiaries-requested-to-update-their-online-medical-profile",
+			},
+			{
+				label: "Health Insurance Organisation (GESY): official site",
+				url: "https://www.gesy.org.cy/en-us/",
+			},
 			{
 				label: "Tax Department: Guide to the 2025 tax return (Greek, PDF)",
 				url: "https://www.gov.cy/media/sites/167/2026/06/Guide-for-completion-of-tax-return-2025-EL.pdf",
 			},
 		],
 		category: "healthcare",
-		title: "How to Register for GeSY in Cyprus (2026 Guide)",
+		title: "GeSY Portal Login and Registration: Cyprus 2026 Guide",
 		description:
-			"How to register for GeSY, Cyprus's public healthcare system: who can enrol, documents, and choosing a personal doctor.",
+			"How GeSY registration works in Cyprus: the beneficiary portal at gesy.org.cy, who is eligible, how to pick a personal doctor, what you pay and who to call.",
 		sections: [
 			{
-				heading: "Who must register and why it matters",
-				body: "GeSY is Cyprus's public health insurance. You pay 2.65% of income (4.00% on self-employed profits), capped at annual income of €180,000, as of the 2025 tax-year Tax Department guide (accessed 2026-10-05). Register and choose a personal doctor through the HIO beneficiary portal; confirm eligibility with HIO (17000) if all your income is foreign.\n\nGeSY (General Healthcare System, from the Greek Γενικό Σύστημα Υγείας) launched in June 2019 and became fully operational for all services in June 2020. The GeSY portal is at gesyportal.hio.org.cy: this is where you register, choose your personal doctor, and manage your account. Employees, self-employed people and pensioners contribute through their income. Whether other residents, such as Digital Nomad Visa holders whose income is all from abroad, count as GeSY beneficiaries depends on HIO rules, so ask the Health Insurance Organisation (gesy.org.cy, contact centre 17000) about your own case. Unlike the old system where public healthcare was free but largely inaccessible to non-citizens and of highly variable quality, GeSY creates a single-payer insurance model where all registered residents have equal access to GPs, specialists, and public hospitals. The practical reason to register immediately upon arrival: without a registered personal doctor (GeSY uses the term 'personal doctor'), you cannot get GP referrals or prescription coverage, and attending a public hospital A&E without a GeSY card results in higher co-payments. Registration takes about 20 minutes online at gesyportal.hio.org.cy if you have your documents ready.",
+				heading: "Who is covered and why it matters",
+				body: "GeSY is Cyprus's public health insurance, run by the Health Insurance Organisation (HIO). Cover depends on legal residence in Cyprus, not on nationality alone. Cyprus Mail (28 January 2026) lists Cypriots who normally live here, EU, EEA and Swiss citizens who work, are self-employed, hold permanent residence or have an S1 form, non-EU nationals with a valid residence permit and permanent or long-term residence or equal-treatment rights, and refugees. Tourists and short-term visitors are not covered.\n\nA residence document alone does not decide it. Zeno Legal (updated 20 November 2026) says HIO checks which beneficiary category you fall into: a Yellow Slip alone is not enough for an EU citizen, a Pink Slip alone is not enough for a non-EU employee, and an S1 form needs its own HIO assessment. Each family member enrols individually. If you are unsure about your own case, call the GeSY contact centre on 17000 before you rely on it.\n\nYou pay by contribution from income: 2.65% for employees and pensioners (their employer pays a further 2.90%) and 4.00% for the self-employed, on income up to €180,000 a year (Tax Department guide to the 2025 tax return; Zeno Legal).",
 			},
 			{
-				heading: "5-step GeSY registration checklist",
-				body: "Step 1 — Gather your documents: your ARC number (non-EU residents) or Yellow Slip number (EU residents), valid passport, a Cypriot mobile number for SMS verification, and an active email address. Step 2 — Create your HIO account: go to hio.org.cy, navigate to Beneficiaries > New Registration, and enter your identity details. The portal is available in English, Greek, Russian, and Arabic. Step 3 — Complete SMS verification: a one-time password is sent to your Cypriot mobile number; codes are valid for five minutes only. Step 4 — Confirm your details: select your employment status (employed, self-employed, pensioner, or unemployed), enter your residential address in Cyprus, and choose your preferred language. Step 5 — Receive your beneficiary number: the system issues your GeSY beneficiary number immediately on completion — this is your active credential from day one. The physical HIO card (blue, with a magnetic strip) is posted to your registered address within 2–4 weeks. Use your beneficiary number at GP visits and pharmacies while you wait for the card to arrive.",
+				heading: "Registering as a beneficiary",
+				body: "Registration is done on the Beneficiary Portal of the GeSY website, gesy.org.cy. Zeno Legal says you need an email address and a Cyprus mobile number to create and activate your account. HIO checks your details against the Civil Registry, the Migration Department and the Social Insurance Services. Non-Cypriots use their ARC or the other identity details HIO asks for in their category, and Cypriots use their identity card.\n\nIf HIO cannot identify you in those registers, you send an online request, then print it and post it to HIO with the evidence it asks for. We could not open gesy.org.cy when we wrote this, so the exact screens and wording may differ: follow what the portal shows, and call 17000 if you get stuck.",
 			},
 			{
-				heading: "Registration process on hio.org.cy",
-				body: "The Health Insurance Organisation (HIO) portal at hio.org.cy is the registration entry point. You will need your ARC number (for non-EU residents) or Yellow Slip registration number (for EU residents), your passport, a valid email address, and a Cypriot mobile number for the SMS verification step. Navigate to the 'Beneficiaries' section, select 'New Registration', and complete the identity verification. You will be asked to confirm your residential address in Cyprus, your employment status (employed, self-employed, pensioner, unemployed), and your preferred language. After completing registration, the system assigns you a GeSY beneficiary number, which is your permanent reference. The physical HIO card — a blue card with a magnetic strip — is posted to your registered address within 2–4 weeks; in the meantime your beneficiary number and the HIO app (iOS and Android) serve as your credential. Keep the beneficiary number written down separately: you will need it the first time you visit a doctor before the card arrives.",
+				heading: "Choosing a personal doctor",
+				body: "Registering as a beneficiary is one step. You must also be on a personal doctor's list. Zeno Legal describes two routes: register online through the portal, then visit the doctor, who accepts you, to sign a Mutual Acceptance Form, or walk into the surgery and the doctor submits the registration during your visit.\n\nWhich doctor you can pick depends on age (Zeno Legal, citing HIO): under 15, a children's doctor (or an adult-care doctor where there is no paediatrician); 15 to 18, either; 18 and over, an adult-care doctor; 65 and over, an adult-care or geriatric doctor. Your personal doctor is where referrals to specialists start.\n\nHow often you can change doctor is not clear: Zeno Legal reports that two HIO pages give different intervals. Ask on 17000 before you plan a switch.",
 			},
 			{
-				heading: "Choosing your personal doctor",
-				body: "After registering as a beneficiary, you must choose a personal doctor (GeSY-contracted GP) within 30 days. The HIO portal lists all GPs who accept GeSY patients; you can search by city, language spoken, and gender. In Limassol and Paphos, finding an English-speaking GeSY GP is straightforward — most clinics in expat areas have at least one English-fluent doctor. In rural areas or smaller towns, language can be a constraint. Your personal doctor is the gatekeeper for specialist referrals: without a referral from your GeSY GP, specialist visits are either not covered or attract a higher co-payment. You can change your personal doctor once every six months via the HIO portal. The practical tip: visit your chosen GP once for a routine check in your first month, even if you have no medical needs — it establishes the relationship and ensures you know how the system works before you actually need it.",
+				heading: "Seeing your medical record online",
+				body: "Once your account is created and activated, the portal can show your medical history, including referrals, prescriptions and services, and the expected and final co-payment for each service (HIO statement, reported by Cyprus Mail, 24 November 2022). Zeno Legal says to get access to your record you ask your doctor for a verification code, and a second code is sent to your registered email. The doctor's code is not a new username or password.\n\nKeep your mobile number and email up to date in the GeSY database. The patients' association Osak (Cyprus Mail, 28 March 2024) says many files have wrong details, and that activating your profile lets you spot services recorded in your name that you did not receive.",
 			},
 			{
-				heading: "Contribution rates and what they cover",
-				body: "GeSY is funded through payroll contributions. For employed individuals: the employee contributes 2.65% of gross salary, the employer contributes 2.90%, and the state contributes an additional 4.70% for the beneficiary pool (employer and state rates: not re-checked against a primary source). For self-employed individuals: the contribution is 4.00% of profit. For pensioners: 2.65% of pension income. The contribution applies to annual earnings up to €180,000 (Tax Department 2025 return guide, accessed 2026-10-05). Contributions are deducted automatically for employees; self-employed individuals pay via tax return. What is covered: visits to your personal doctor (free, no co-payment), specialist visits via referral (€6 co-payment per visit; not re-checked), prescription medications (€1 co-payment for generics, higher for branded drugs; not re-checked), accident and emergency, most public hospital procedures and admissions, physiotherapy (limited sessions), mental health services (limited sessions). Dental is covered in a limited way, see the Dental Care guide for specifics. Items not covered include aesthetic procedures, elective cosmetic surgery, and some specialist procedures that exceed GeSY's reference pricing schedule.",
-			},
-			{
-				heading: "GeSY for self-employed and non-standard residents",
-				body: "Self-employed residents register under the 'self-employed' beneficiary category and pay 4.00% of declared insurable income rather than the employed rate. If you hold a Digital Nomad Visa and all your income comes from abroad, ask the Health Insurance Organisation (gesy.org.cy, contact centre 17000) whether you are a GeSY beneficiary and what you would pay before you rely on it. If you hold both private health insurance and GeSY, you are still legally required to make GeSY contributions; opting out of the public system is not permitted. Most long-term residents keep both, using GeSY for routine care and private insurance for faster specialist access and private hospital admissions.",
+				heading: "What you pay at the point of care",
+				body: "Cyprus Mail (28 January 2026) gives these usual charges: no charge for your personal doctor, about €6 for a specialist with a referral and about €25 without one, about €1 per prescription item and about €10 for A&E, with yearly caps. Treat these as a guide and check the current amounts on gesy.org.cy.\n\nFor dental care see the Dental Care guide. If you also hold private health insurance, ask HIO on 17000 how it fits with your GeSY contributions.",
 			},
 		],
 		faqs: [
 			{
 				q: "What is the GeSY portal URL?",
-				a: "The GeSY patient portal is at gesyportal.hio.org.cy. This is where you register as a beneficiary, choose your personal doctor, view your medical history, and manage your GeSY account. The main HIO organisation website is hio.org.cy.",
+				a: "Registration and the beneficiary portal are on the GeSY website, gesy.org.cy, which is run by the Health Insurance Organisation. We could not open the site when we updated this guide, so start from gesy.org.cy and follow its Beneficiaries section rather than a bookmarked link.",
 			},
 			{
 				q: "How do I register for GeSY in Cyprus?",
-				a: "Register at gesyportal.hio.org.cy. You need your ARC number (non-EU residents) or Yellow Slip number (EU citizens), a valid passport, a Cyprus mobile number for SMS verification, and an email address. The process takes around 20 minutes. After completing registration you receive a GeSY beneficiary number immediately; the physical HIO card arrives by post within 2–4 weeks.",
+				a: "Create and activate an account on the Beneficiary Portal at gesy.org.cy using an email address and a Cyprus mobile number. HIO checks you against the Civil Registry, Migration Department and Social Insurance Services, using your ARC or identity details. Then join a personal doctor's list, online or at the surgery. If you cannot be identified, send the online request and post the printed copy to HIO.",
 			},
 			{
 				q: "How much does GeSY cost in 2026?",
-				a: "For employees: 2.65% of gross salary (employee share), with the employer contributing a further 2.90%. For self-employed individuals: 4.00% of declared income, up to €180,000 a year. For pensioners: 2.65% of pension income. Contributions are deducted automatically for employees and paid via tax return for the self-employed.",
+				a: "Employees and pensioners pay 2.65% of income, and employers add 2.90% for their staff. Self-employed people pay 4.00% of profit. All are charged on income up to €180,000 a year.",
 			},
 			{
 				q: "Can I register for GeSY on a Digital Nomad Visa?",
-				a: "Check with the Health Insurance Organisation (gesy.org.cy, contact centre 17000) first. Whether a Digital Nomad Visa holder whose income is all from abroad counts as a GeSY beneficiary, and what they would pay, depends on HIO rules this guide has not been able to confirm. If you are eligible, you register at gesyportal.hio.org.cy using your ARC number.",
+				a: "Call the GeSY contact centre on 17000 first. Cover depends on your beneficiary category, and we could not confirm how HIO treats Digital Nomad Visa holders whose income is all from abroad.",
 			},
 			{
-				q: "What does GeSY cover?",
-				a: "GeSY covers GP visits (no co-payment for your registered personal doctor), specialist visits via referral (€6 co-payment), prescription medications (€1 for generics), A&E, most public hospital admissions and procedures, physiotherapy (limited sessions), and mental health sessions (limited). Dental cover under GeSY is limited and its scope changes; check the HIO dental services page (gesy.org.cy) before assuming you will pay privately. Private health insurance is commonly held alongside GeSY for faster specialist access and private hospital admissions.",
+				q: "What does GeSY cost when I see a doctor?",
+				a: "Cyprus Mail (January 2026) reports no charge for your personal doctor, about €6 for a specialist with a referral (about €25 without), about €1 per prescription item and about €10 for A&E, with yearly caps. Check current amounts on gesy.org.cy.",
 			},
 		],
 	},
@@ -1677,7 +1693,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "Private dental insurance options",
-				body: "Private dental insurance in Cyprus is available but relatively limited compared to the UK market. Dental cover, where offered, is usually an optional extra on a general private health policy rather than a standalone product. Benefit levels, annual limits, excesses and waiting periods differ by insurer and plan, and we have not verified any insurer's current terms, so ask each insurer for its policy schedule before buying. Some clinics also run their own membership or discount plans; ask for the terms in writing. For anyone planning significant dental work, getting quotes from 2–3 clinics before committing is standard practice.",
+				body: "Private dental insurance in Cyprus is available but relatively limited compared to the UK market. Dental cover, where offered, is usually an optional extra on a general private health policy rather than a standalone product. Benefit levels, annual limits, excesses and waiting periods differ by insurer and plan; see our guide Dental Insurance in Cyprus 2026 for what three insurers' published tables of benefits include, and ask each insurer for its policy schedule before buying. Some clinics also run their own membership or discount plans; ask for the terms in writing. For anyone planning significant dental work, getting quotes from 2–3 clinics before committing is standard practice.",
 			},
 			{
 				heading: "Dental tourism context: Cyprus as a destination",
@@ -1925,7 +1941,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "ferry-routes-guide",
 		datePublished: "2026-05-29",
-		dateModified: "2026-10-02",
+		dateModified: "2026-12-11",
 		lastChecked: "2026-10-02",
 		sources: FERRY_SOURCES,
 		category: "transport",
@@ -1933,6 +1949,10 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		description:
 			"We found no published 2026 ferry from Cyprus to Egypt or Israel. The only route is Limassol to Piraeus, summer only. Fares, cars and 2027 status.",
 		sections: [
+			{
+				heading: "Short answer",
+				body: `The only scheduled passenger ferry from the Republic of Cyprus is the summer link between Limassol and Piraeus (Athens), run by ${FERRY_OPERATOR} on the ${FERRY_VESSEL}. In 2026 it sailed from ${FERRY_2026_FIRST} to ${FERRY_2026_LAST}, took about ${FERRY_CROSSING_HOURS} hours each way, and cost from ${eur(FERRY_ADULT_ONE_WAY.seat)} for a seat and ${eur(FERRY_VEHICLE_ONE_WAY.car)} for a car, one way. There is no winter service, and we found no published passenger ferry to Egypt, Israel or Lebanon. On 11 December 2026 the operator's site still showed only the 2026 season; in 2026 the dates were announced on 16 April.\n\nNext step: outside summer, flying is the only way off the island, so compare routes with the [flight connectivity tool](/tools/flight-connectivity/). Moving with a pet? Read the [pet import guide](/guides/moving-to-cyprus-with-pets/) first.`,
+			},
 			{
 				heading: "The state of Cyprus ferry services",
 				body: `Cyprus is an island, and for most residents flying is the normal way off it. In 2026 the only scheduled passenger ferry from the Republic of Cyprus was the seasonal link between Limassol and Piraeus (the port of Athens), set up by the Republic of Cyprus and announced each year by the Shipping Deputy Ministry. It ran for its fifth year in 2026, operated by ${FERRY_OPERATOR} with the ship ${FERRY_VESSEL}. It is a summer-only route: the first sailing left Limassol on ${FERRY_2026_FIRST} and the last left Piraeus on ${FERRY_2026_LAST}. There is no winter service, so from September until the next season starts there is no passenger ferry between Cyprus and Greece. The ship sails direct between Limassol and Piraeus with no calls in Crete or anywhere else, and there is no scheduled passenger ferry from Larnaca port. Cruise ships do call at Limassol, but those are holidays sold by cruise lines, not point-to-point transport.\n\nPlanning for 2027: the route is confirmed year by year, and at the time of checking (October 2026) the operator's website showed only the 2026 schedule. Watch for the Shipping Deputy Ministry's announcement in spring (in 2026 it came on 16 April, and bookings opened on ${FERRY_2026_BOOKINGS_OPENED}) and check the timetable and price list at scandroholding.com. The ship, dates and fares can all change from one year to the next.`,
@@ -2141,15 +2161,37 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "food-delivery-apps",
 		datePublished: "2026-05-29",
-		dateModified: "2026-07-05",
+		dateModified: "2026-12-11",
+		lastChecked: "2026-12-11",
+		sources: [
+			{ label: "Wolt Cyprus: cities and restaurants", url: "https://wolt.com/en/cyp" },
+			{
+				label: "Wolt+ in Cyprus: price and trial",
+				url: "https://wolt.com/en/cyp/paphos/article/CYP_WOLTPLUS_ARTICLE",
+			},
+			{ label: "Bolt Cyprus: cities", url: "https://bolt.eu/en-cy/cities/" },
+			{ label: "Bolt Plus Cyprus: terms", url: "https://bolt.eu/en-cy/plus/" },
+			{
+				label: "Foody app listing (Google Play)",
+				url: "https://play.google.com/store/apps/details?id=com.ideas2life.foodymobile&hl=en",
+			},
+			{
+				label: "Wolt blog: Wolt launches in Cyprus (March 2020)",
+				url: "http://blog.wolt.com/hq/2020/03/05/hello-cyprus/",
+			},
+		],
 		category: "lifestyle",
 		title: "Food Delivery in Cyprus 2026: Wolt, Bolt Food, Foody",
 		description:
 			"Which food delivery apps work in Cyprus: Wolt, Bolt Food and Foody compared by city, delivery fees, late-night options and groceries.",
 		sections: [
 			{
+				heading: "Short answer: which delivery apps work in Cyprus",
+				body: "Three apps cover food delivery in Cyprus: Wolt, Foody and Bolt Food. Install Wolt and Foody first. Wolt lists Limassol, Larnaca, Paphos, the capital and the Famagusta district (which includes Ayia Napa and Paralimni), and Foody says it delivers from 2,100+ stores in all cities of Cyprus. Deliveroo and efood do not operate here. For free delivery, Wolt+ costs €5.99 a month after a 30-day free trial, and Bolt Plus covers Bolt Food delivery fees up to €3 on restaurant orders of €8 or more. Wolt Market also delivers groceries within the hour. Outside the main towns, expect little or no delivery. Prices and coverage checked on each app's own pages on 11 December 2026.",
+			},
+			{
 				heading: "The three main apps and how they divide the market",
-				body: "Cyprus has three meaningful food delivery platforms. Bolt Food is the dominant player with the widest restaurant selection in the three main cities — Limassol, Paphos, and Larnaca. It entered the Cyprus market around 2020 and has been aggressive in signing up restaurants, giving it the broadest coverage for both international cuisine and local Cypriot restaurants. Wolt has a smaller restaurant catalogue but strong quality curation — it tends to onboard restaurants that present well and deliver consistently, so average order quality is often better even if selection is narrower. Foody is the local Cypriot alternative, launched by a Cypriot company, with particular strength in signing up independent Cypriot restaurants that the international platforms have not yet reached. For a relocator, the practical strategy is to have all three installed: use Bolt Food for selection and speed, Wolt when you want a reliable result from a known restaurant, and Foody to discover local spots not listed elsewhere.",
+				body: "Cyprus has three food delivery platforms: Wolt, Foody and Bolt Food. We found no independent figures on which one has the most restaurants or the largest share of orders, so treat any claim that one app dominates with caution. Foody is the Cyprus-only platform, owned by Delivery Hero, and its app listing says it delivers from 2,100+ stores in all cities of Cyprus. Wolt launched in Cyprus in early 2020 and lists Limassol, Larnaca, Paphos, the capital and the Famagusta district. Bolt, which runs ride-hailing and Bolt Food on the island, lists Limassol, Larnaca, Paphos, the capital, Famagusta and Ayia Napa among its Cyprus cities. Restaurant line-ups differ from app to app and from town to town, so the practical approach is to install all three and compare what each one shows for your address.",
 			},
 			{
 				heading: "Coverage by city: where it works and where it doesn't",
@@ -2157,11 +2199,11 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				heading: "Fees, minimums, and subscription plans",
-				body: "Delivery fees across all three platforms are modest by EU standards: typical range is €1–3 per order depending on distance and whether the restaurant has a promotional rate. Platform fees (service charges) add another €0.30–0.70 in most cases. Minimum order values are typically €8–15 depending on the restaurant; most Cypriot restaurants set their minimum at €10–12. The platforms all offer subscription plans that eliminate delivery fees: Bolt Food's Bolt Pass runs approximately €5–7/month and covers unlimited free deliveries from eligible restaurants. Wolt+ is similarly priced. These subscriptions pay for themselves quickly for anyone ordering 2–3 times per week, and both plans include other Bolt/Wolt service discounts (rides, etc.) which makes them particularly useful to new residents. Foody does not currently have an equivalent subscription plan. Promo codes are common on all three apps in the first month after sign-up — check in-app on first launch.",
+				body: "Delivery fees across all three platforms are modest by EU standards: typical range is €1–3 per order depending on distance and whether the restaurant has a promotional rate. Platform fees (service charges) add another €0.30–0.70 in most cases. Minimum order values are typically €8–15 depending on the restaurant; most Cypriot restaurants set their minimum at €10–12. Wolt and Bolt both sell subscriptions that remove delivery fees: Wolt+ costs €5.99 a month after a 30-day free trial, and Bolt Plus covers Bolt Food delivery fees up to €3 on restaurant orders of €8 or more (Bolt does not publish the monthly price on its Cyprus page). These subscriptions pay for themselves quickly for anyone ordering 2–3 times per week, and both plans include other Bolt/Wolt service discounts (rides, etc.) which makes them particularly useful to new residents. Promo codes are common on all three apps in the first month after sign-up, check in-app on first launch.",
 			},
 			{
 				heading: "Delivery times and late-night options",
-				body: "Expected delivery time for a prepared order is 25–45 minutes in the main cities under normal conditions. This stretches to 45–60 minutes during peak hours (Friday and Saturday 7–9pm in Limassol particularly) and can exceed 60 minutes on public holidays or during storms. Bolt Food typically gives the most accurate real-time tracking. Late-night delivery is available but limited: most Cypriot restaurants stop taking delivery orders by 10pm or 11pm. The apps continue to operate until midnight–1am in the larger cities, but the available restaurants after 10pm are largely fast food chains, pizza outlets, and a small number of late-service restaurants. Genuine late-night food variety (post-midnight) is effectively only available in Limassol. Ayia Napa in summer is an exception: July–August late-night delivery coverage briefly improves due to seasonal restaurant activity.",
+				body: "Expected delivery time for a prepared order is 25–45 minutes in the main cities under normal conditions. This stretches to 45–60 minutes during peak hours (Friday and Saturday 7–9pm in Limassol particularly) and can exceed 60 minutes on public holidays or during storms. Late-night delivery is available but limited: most Cypriot restaurants stop taking delivery orders by 10pm or 11pm. The apps continue to operate until midnight–1am in the larger cities, but the available restaurants after 10pm are largely fast food chains, pizza outlets, and a small number of late-service restaurants. Genuine late-night food variety (post-midnight) is effectively only available in Limassol. Ayia Napa in summer is an exception: July–August late-night delivery coverage briefly improves due to seasonal restaurant activity.",
 			},
 			{
 				heading: "Grocery delivery: Bolt Market and Wolt Market",
@@ -2175,11 +2217,11 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		faqs: [
 			{
 				q: "What is the best food delivery app in Cyprus?",
-				a: "Bolt Food is the best all-round option in Cyprus — it has the largest restaurant selection across Limassol, Larnaca, and Paphos, the most accurate tracking, and a Bolt Pass subscription (approximately €5–7/month) that eliminates delivery fees. Wolt is the better choice when you want a reliably good result from a curated restaurant. Foody is worth installing specifically to find independent Cypriot restaurants not listed on the other two platforms.",
+				a: "There is no clear winner: we found no independent data ranking Wolt, Foody or Bolt Food by restaurants or orders in Cyprus. Foody says it covers 2,100+ stores in all cities of Cyprus, Wolt offers Wolt+ at €5.99 a month after a 30-day free trial, and Bolt Plus covers Bolt Food delivery fees up to €3 on restaurant orders of €8 or more. Install all three and compare what each one shows for your address.",
 			},
 			{
 				q: "Does Deliveroo operate in Cyprus?",
-				a: "No. Deliveroo does not operate in Cyprus. The three platforms active in Cyprus are Bolt Food, Wolt, and the locally founded Foody. UK expats relocating to Cyprus should expect Bolt Food to be the closest functional equivalent to Deliveroo in terms of coverage and app experience.",
+				a: "No. Deliveroo does not operate in Cyprus. The three platforms active in Cyprus are Wolt, Foody and Bolt Food. efood, common in Greece, does not deliver in Cyprus either.",
 			},
 			{
 				q: "Is there 24-hour food delivery in Cyprus?",
@@ -2187,7 +2229,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},
 			{
 				q: "How much does food delivery cost in Cyprus?",
-				a: "Delivery fees are typically €1–3 per order, with a platform service charge of €0.30–0.70. Most restaurants set a minimum order of €10–12. With a Bolt Pass or Wolt+ subscription (approximately €5–7/month), delivery fees are eliminated on eligible restaurants, which pays for itself in 2–3 orders per week.",
+				a: "Delivery fees are typically €1–3 per order, with a platform service charge of €0.30–0.70. Most restaurants set a minimum order of €10–12. With Wolt+ (€5.99 a month after a 30-day free trial) or Bolt Plus (covers delivery fees up to €3 on restaurant orders of €8 or more), delivery fees are removed on eligible orders.",
 			},
 			{
 				q: "Does food delivery work in Paphos?",
@@ -2459,9 +2501,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		datePublished: "2026-05-29",
 		dateModified: "2026-10-01",
 		category: "environment",
-		title: "Recycling in Cyprus: Bins, Drop-Offs and What Goes Where",
+		title: "Recycling in Cyprus: Green Dot Bins, Collection Days, Glass",
 		description:
-			"How recycling works in Cyprus: what goes in the blue bin, where glass goes, and where to drop off electronics, batteries and textiles.",
+			"Green Dot recycling in Cyprus: what goes in the blue bin, how to find your collection day, where glass goes, and Green Point drop-offs for bulky items and electronics.",
 		sections: [
 			{
 				heading: "Kerbside bins: what goes where",
@@ -2586,9 +2628,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		datePublished: "2026-05-29",
 		dateModified: "2026-07-05",
 		category: "environment",
-		title: "Cyprus Climate Month by Month: Seasonal Guide",
+		title: "Cyprus Weather by Month: Temperatures and Best Season",
 		description:
-			"A practical month-by-month breakdown of what living in Cyprus actually feels like through the year — what to do, what to avoid, and how to budget your time and activity by season.",
+			"Cyprus weather by season: December days of 15 to 18°C on the coast, 35 to 40°C in July and August, and why September to November is the best time to live there.",
 		sections: [
 			{
 				heading: "Winter: December through February",
@@ -2789,9 +2831,9 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		lastChecked: "2026-10-02",
 		sources: [HT_SRC.gesyCopay, HT_SRC.medicinesPriceList],
 		category: "healthcare",
-		title: "Healthcare in Cyprus 2026: GeSY & Private Guide",
+		title: "Healthcare in Cyprus 2026: How GeSY Works and Costs",
 		description:
-			"How healthcare works in Cyprus in 2026 — the national GeSY system, private hospitals, insurance, dental, mental health and emergencies.",
+			"How healthcare works in Cyprus in 2026: who GeSY covers, how to register, what it costs (2.65% employee payroll deduction), public and private care, dental.",
 		sections: [
 			{
 				heading: "The GeSY revolution",
@@ -2868,7 +2910,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "long-term-car-rental-cyprus",
 		datePublished: "2026-06-18",
-		dateModified: "2026-10-02",
+		dateModified: "2026-12-11",
 		lastChecked: "2026-10-02",
 		sources: [
 			HT_SRC.astra,
@@ -2884,6 +2926,10 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		description:
 			"Long term car rental in Cyprus from about €450/month: provider rates, what is included, deposits and contract checks for Paphos, Limassol and Larnaca.",
 		sections: [
+			{
+				heading: "Short answer",
+				body: "Long-term car rental in Cyprus starts at about €450 a month for an economy car (MAS Cars, Priority Rentals) and about €680 for a small SUV (MAS Cars), going by the prices providers publish on their own pages (checked 2 October 2026). Before you sign, check three things: whether the price includes 19% VAT, the monthly mileage limit (Priority Rentals and Hertz allow 2,000 km), and the deposit, which ranges from €300 (Infinite Car Rentals) to an advance of three months' rent (Hertz, 12-month rentals).\n\nNext step: ask two or three providers for a written quote on the same terms (mileage, excess, VAT). Staying longer than a year? Compare with [buying and registering a car](/guides/car-import-registration/).",
+			},
 			{
 				heading:
 					"Monthly car rental vs daily hire: they are different products",
@@ -2973,13 +3019,13 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 	{
 		slug: "property-lawyers-cyprus",
 		datePublished: "2026-06-18",
-		dateModified: "2026-10-02",
+		dateModified: "2026-12-12",
 		lastChecked: "2026-10-02",
 		sources: [HT_SRC.advocatesLaw],
 		category: "property",
-		title: "Property Lawyers in Cyprus 2026: Fees & Guide",
+		title: "Property (Real Estate) Lawyer in Cyprus: Fees and Red Flags",
 		description:
-			"A practical guide to using a property lawyer when buying in Cyprus: what they do that your estate agent does not, what fees typically look like (often 1% to 1.5% plus VAT), how to find a reputable one, and the red flags that cost buyers tens of thousands of euros.",
+			"What a Cyprus property lawyer does that your estate agent does not, typical fees (often 1% to 1.5% plus VAT), how to find a licensed one, and the red flags that cost buyers money.",
 		sections: [
 			{
 				heading: "Why a property lawyer is not optional in Cyprus",

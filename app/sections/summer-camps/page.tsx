@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
-import { SUMMER_CAMP_TIPS } from "@/lib/summer-camps";
+import { SUMMER_CAMP_TIPS, SUMMER_CAMPS } from "@/lib/summer-camps";
 import { topicCrumb } from "@/lib/topic-map";
 import SummerCampsClient from "./client";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
-const title = "Summer Camps in Cyprus: Day and Residential";
+const title = `Kids Camps in Cyprus: ${SUMMER_CAMPS.length} Day and Residential Camps`;
 const description =
-	"Residential and day camps for children: language immersion, sports, STEM, and arts.";
+	"Kids camps in Paphos, Limassol, Larnaca and Ayia Napa: day and residential camps for language, sports, STEM and arts, with a tip list for choosing one.";
 
 export const metadata: Metadata = {
 	title,

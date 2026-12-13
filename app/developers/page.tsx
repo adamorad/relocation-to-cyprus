@@ -12,8 +12,28 @@ const topDevelopers = [...DEVELOPERS]
 	.sort((a, b) => b.listings.length - a.listings.length)
 	.slice(0, 3);
 const projectCount = DEVELOPERS.reduce((n, d) => n + d.listings.length, 0);
-const title = `Developers in Cyprus: ${DEVELOPERS.length} property developers compared`;
-const description = `Developers in Cyprus: ${DEVELOPERS.length} property developers and ${projectCount} new-build projects in Paphos, Limassol, Larnaca and Ayia Napa, with locations and price ranges.`;
+/** Cities with the developers active there, busiest city first. */
+const byCity = (() => {
+	const map = new Map<string, typeof DEVELOPERS>();
+	for (const dev of DEVELOPERS) {
+		for (const city of new Set(dev.listings.map((l) => l.regionCity))) {
+			map.set(city, [...(map.get(city) ?? []), dev]);
+		}
+	}
+	return [...map.entries()]
+		.map(([city, devs]) => ({
+			city,
+			devs: [...devs].sort((a, b) =>
+				titleCaseName(a.name).localeCompare(titleCaseName(b.name)),
+			),
+		}))
+		.sort((a, b) => b.devs.length - a.devs.length);
+})();
+const cityList = byCity.map((c) => `${c.city} (${c.devs.length})`).join(", ");
+const title = `Property Developers in Cyprus: List of ${DEVELOPERS.length} by City`;
+const description = `List of ${DEVELOPERS.length} property developers in Cyprus and their ${projectCount} new-build projects, by city: ${cityList}. Locations and price ranges.`;
+const cityAnchor = (city: string) =>
+	`developers-${city.toLowerCase().replace(/\s+/g, "-")}`;
 
 export const metadata: Metadata = {
 	title,
@@ -29,6 +49,18 @@ export const metadata: Metadata = {
 };
 
 export default function DevelopersIndexPage() {
+	const itemListJsonLd = {
+		"@context": "https://schema.org",
+		"@type": "ItemList",
+		name: "Property developers in Cyprus",
+		numberOfItems: DEVELOPERS.length,
+		itemListElement: DEVELOPERS.map((dev, i) => ({
+			"@type": "ListItem",
+			position: i + 1,
+			name: titleCaseName(dev.name),
+			url: `${SITE_URL}/developers/${dev.slug}/`,
+		})),
+	};
 	return (
 		<HubTemplate
 			header={{
@@ -41,8 +73,19 @@ export default function DevelopersIndexPage() {
 				title: h1,
 				intro: (
 					<>
-						Realcy lists {DEVELOPERS.length} property developers in Cyprus
-						behind {projectCount} new-build projects, including{" "}
+						<strong>Short answer:</strong> Realcy lists {DEVELOPERS.length}{" "}
+						property developers in Cyprus behind {projectCount} new-build
+						projects, by city:{" "}
+						{byCity.map((c, i) => (
+							<span key={c.city}>
+								{i > 0 ? ", " : ""}
+								<a href={`#${cityAnchor(c.city)}`} className="underline">
+									{c.city}
+								</a>{" "}
+								({c.devs.length})
+							</span>
+						))}
+						. The developers with the most projects are{" "}
 						{topDevelopers.map((dev, i) => (
 							<span key={dev.slug}>
 								{i > 0 ? (i === topDevelopers.length - 1 ? " and " : ", ") : ""}
@@ -51,8 +94,8 @@ export default function DevelopersIndexPage() {
 								</Link>
 							</span>
 						))}
-						. Pick a developer to see its projects, locations and price
-						ranges, or browse every new-build home in the{" "}
+						. Pick a developer to see its projects, locations and price ranges,
+						or browse every new-build home in the{" "}
 						<Link href="/listings/" className="underline">
 							new developments listings
 						</Link>
@@ -77,6 +120,11 @@ export default function DevelopersIndexPage() {
 					.
 				</li>
 			</ul>
+			<script
+				type="application/ld+json"
+				// biome-ignore lint/security/noDangerouslySetInnerHtml: SEO JSON-LD
+				dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
+			/>
 			<h2 className="sr-only">All developers</h2>
 			<CardGrid>
 				{DEVELOPERS.map((dev) => {
@@ -98,6 +146,29 @@ export default function DevelopersIndexPage() {
 					);
 				})}
 			</CardGrid>
+			<h2 className="mt-10 text-xl font-semibold">
+				Property developers by city
+			</h2>
+			<p className="mt-2">
+				A developer can build in more than one city, so it can appear under
+				each.
+			</p>
+			{byCity.map((c) => (
+				<section key={c.city} id={cityAnchor(c.city)} className="mt-6">
+					<h3 className="text-lg font-semibold">
+						Developers in {c.city} ({c.devs.length})
+					</h3>
+					<ul className="mt-2 list-disc space-y-1 pl-5 md:columns-2">
+						{c.devs.map((dev) => (
+							<li key={dev.slug}>
+								<Link href={`/developers/${dev.slug}/`} className="underline">
+									{titleCaseName(dev.name)}
+								</Link>
+							</li>
+						))}
+					</ul>
+				</section>
+			))}
 		</HubTemplate>
 	);
 }

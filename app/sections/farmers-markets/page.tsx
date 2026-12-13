@@ -2,23 +2,24 @@ import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { SourcesNote } from "@/components/ui/SourcesNote";
-import { MARKET_TIPS } from "@/lib/farmers-markets";
+import { FARMERS_MARKETS, MARKET_TIPS } from "@/lib/farmers-markets";
 import { topicCrumb } from "@/lib/topic-map";
 import FarmersMarketsClient from "./client";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Farmers Markets & Local Produce in Cyprus";
+const metaTitle = `Farmers Markets in Cyprus: ${FARMERS_MARKETS.length} Markets, Days and Hours`;
 const description =
-	"Municipal and weekly produce markets in Limassol, Larnaca and Paphos, with operating days.";
+	"Produce markets in Limassol, Larnaca, Paphos and Nicosia: municipal markets open Monday to Saturday, Limassol's Saturday Laiki Agora, and Strovolos on Fridays.";
 
 export const metadata: Metadata = {
-	title,
+	title: metaTitle,
 	description,
 	alternates: { canonical: "/sections/farmers-markets/" },
 	openGraph: {
 		images: [DEFAULT_OG_IMAGE],
-		title,
+		title: metaTitle,
 		description,
 		url: `${SITE_URL}/sections/farmers-markets/`,
 		type: "website",
