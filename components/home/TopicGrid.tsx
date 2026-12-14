@@ -5,7 +5,7 @@ import { topicFigure } from "@/lib/home-topic-figures";
 import type { TopicSlug } from "@/lib/topics";
 
 /**
- * Home topic cards, figure first: the hub's guide count, one headline figure
+ * Home topic cards, figure first: the topic's guide count, one headline figure
  * with its label, then the topic name as the link line.
  */
 export function TopicGrid() {

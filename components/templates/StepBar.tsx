@@ -65,7 +65,7 @@ export function StepBar({
 						<>
 							<span
 								aria-hidden="true"
-								className={`text-[20px] font-extrabold leading-none tracking-[-0.02em] ${here ? "" : "rc-step-num group-hover:[-webkit-text-stroke:0] group-hover:text-white"}`}
+								className={`text-[20px] font-extrabold leading-none tracking-[-0.02em] ${here ? "" : "text-primary-hover group-hover:text-white group-focus-visible:text-white"}`}
 							>
 								{num(i)}
 							</span>

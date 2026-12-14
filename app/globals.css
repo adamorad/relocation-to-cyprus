@@ -474,6 +474,10 @@ footer :focus-visible,
 .rc-answer:focus-visible {
 	background-color: var(--color-sky);
 }
+.rc-step:hover .bg-sky,
+.rc-step:focus-visible .bg-sky {
+	background-color: #fff;
+}
 .rc-step:hover .rc-step-num,
 .rc-step:focus-visible .rc-step-num {
 	color: var(--color-primary);
@@ -562,9 +566,12 @@ footer :focus-visible,
 
 /* Phone scrolling: skip layout and paint for sections far below the fold,
    and keep the sticky header on its own compositor layer. */
-.rc-defer {
-	content-visibility: auto;
-	contain-intrinsic-size: auto 720px;
+@media (max-width: 47.99rem) {
+	/* Phones only: the containment would clip the card shadows shown from md up. */
+	.rc-defer {
+		content-visibility: auto;
+		contain-intrinsic-size: auto 720px;
+	}
 }
 .rc-header-layer {
 	transform: translateZ(0);
@@ -707,6 +714,10 @@ main a:is(.underline, [class*="hover:underline"]):is(:hover, :focus-visible),
 .rc-figure:focus-visible * {
 	color: #fff;
 }
+.rc-figure:hover .rc-figure-track,
+.rc-figure:focus-visible .rc-figure-track {
+	background-color: rgb(255 255 255 / 0.22);
+}
 .rc-figure:hover .rc-figure-bar,
 .rc-figure:focus-visible .rc-figure-bar {
 	background-color: var(--color-sky-strong);
@@ -744,7 +755,6 @@ nav[data-settled] .rc-pill:not([aria-current]):hover {
 	margin: 0 0 1.25rem;
 	max-width: 65ch;
 	border: 1px solid var(--color-line);
-	border-left: 4px solid var(--color-primary);
 	border-radius: 12px;
 	background: #fff;
 	padding: 0.875rem 1.125rem;

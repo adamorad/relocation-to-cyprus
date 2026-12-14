@@ -1,6 +1,7 @@
 /**
- * Home "What are you looking for?" cards: per topic, the number of guides on
- * its hub and one headline figure. Figures reuse the /tools/ card figures
+ * Home "What are you looking for?" cards: per topic, the number of guides with
+ * it as primary topic (the same count as /guides/, so each guide counts once)
+ * and one headline figure. Figures reuse the /tools/ card figures
  * (TOOL_HEADLINES, each stated with its source on the tool page) or count a
  * directory's own entries, so nothing here is hand-kept. Server only.
  */
@@ -36,5 +37,6 @@ const HEADLINE: Record<TopicSlug, ToolHeadline> = {
 };
 
 export function topicFigure(slug: TopicSlug): TopicFigure {
-	return { ...HEADLINE[slug], guides: itemsForTopic(slug).guides.length };
+	const guides = itemsForTopic(slug).guides.filter((g) => g.topic === slug);
+	return { ...HEADLINE[slug], guides: guides.length };
 }
