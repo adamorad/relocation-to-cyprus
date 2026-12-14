@@ -185,7 +185,8 @@ export function TopicIndexClient({
 								{t.name}
 							</h3>
 							<span className="mb-1 ml-auto shrink-0 rounded-full bg-sky px-3 py-1 text-[13px] font-bold text-primary-hover">
-								{group.length} {noun}
+								{group.length}{" "}
+								{group.length === 1 ? noun.replace(/s$/, "") : noun}
 							</span>
 						</div>
 						<CardGrid>

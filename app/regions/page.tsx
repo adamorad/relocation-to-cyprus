@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { HeaderFigures } from "@/components/templates/HeaderFigures";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
-import { CITY_FIGURES, stepTag } from "@/lib/index-blocks";
+import { CITY_FIGURES } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { REGIONS } from "@/lib/regions";
 
@@ -78,11 +78,16 @@ export default function RegionsIndexPage() {
 							href={`/regions/${region.slug}/`}
 							title={region.name}
 							text={region.oneLiner}
-							meta={
-								<span className="inline-flex rounded-full bg-sky px-2.5 py-1 text-[12px] font-bold leading-none text-primary-hover">
-									{stepTag(`/regions/${region.slug}/`)}
-								</span>
-							}
+							meta={(() => {
+								const rent = CITY_FIGURES.figures.find(
+									(f) => f.href === `/regions/${region.slug}/` && "share" in f,
+								)?.value;
+								return rent ? (
+									<span className="inline-flex rounded-full bg-sky px-2.5 py-1 text-[12px] font-bold leading-none text-primary-hover">
+										{rent} two-bed rent a month
+									</span>
+								) : undefined;
+							})()}
 						/>
 					</CardGridItem>
 				))}

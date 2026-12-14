@@ -218,12 +218,12 @@ export const CITY_FIGURES = (() => {
 				share: RENTS[RENT_CITY[c]][2].median / top,
 			})),
 			{
-				value: "€2.00",
-				label: "Nicosia: no rent sample yet; one bus ride",
+				value: "n/a",
+				label: "Nicosia (no rent sample yet)",
 				href: "/regions/nicosia/",
 			},
 		],
-		source: `Median asking rent, ${RENT_SOURCE_NAME}, ${RENT_MONTH_LABEL}. Nicosia bus fare: Cyprus Public Transport, Motion card.`,
+		source: `Median asking rent, ${RENT_SOURCE_NAME}, ${RENT_MONTH_LABEL}.`,
 	};
 })();
 
@@ -388,11 +388,6 @@ const SERVES_STEP: Readonly<Record<string, string>> = {
 	"/tools/school-finder/": "/guides/schools-in-cyprus/",
 	"/tools/isp-comparison/": "/guides/best-internet-providers-cyprus/",
 	"/tools/budget-builder/": "/tools/relocation-cost-calculator/",
-	"/regions/limassol/": "/guides/best-areas-to-live-cyprus/",
-	"/regions/paphos/": "/guides/best-areas-to-live-cyprus/",
-	"/regions/larnaca/": "/guides/best-areas-to-live-cyprus/",
-	"/regions/ayia-napa/": "/guides/best-areas-to-live-cyprus/",
-	"/regions/nicosia/": "/guides/best-areas-to-live-cyprus/",
 };
 
 /**
