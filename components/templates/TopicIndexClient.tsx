@@ -1,7 +1,7 @@
 "use client";
 
 import type { IconName } from "@/components/icons/Icon";
-import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
+import { Card, CardGrid, CardGridItem, fillSpan } from "@/components/ui/Card";
 import { ChipGroup, type ChipOption } from "@/components/ui/Chip";
 import {
 	type ItemTopicSlug,
@@ -175,7 +175,7 @@ export function TopicIndexClient({
 									height={Math.round((img.height / img.width) * 120)}
 									loading="lazy"
 									decoding="async"
-									className={`h-14 w-auto shrink-0 md:h-[72px] ${isPhoto ? "rounded-xl object-cover" : ""}`}
+									className={`h-16 w-auto shrink-0 md:h-24 ${isPhoto ? "rounded-xl object-cover" : ""}`}
 								/>
 							) : null}
 							<h3
@@ -189,10 +189,22 @@ export function TopicIndexClient({
 								{group.length === 1 ? noun.replace(/s$/, "") : noun}
 							</span>
 						</div>
-						<CardGrid>
-							{group.map((i) =>
-								variant === "text" ? (
-									<CardGridItem key={i.href} filter={i.topic}>
+						<CardGrid cols={6}>
+							{group.map((i, n) => {
+								const span = fillSpan(n, group.length);
+								// A card that spans a whole row lays out sideways on large screens.
+								const wideText = span.wide
+									? "lg:grid lg:grid-cols-[240px_1fr] lg:gap-x-10 lg:[&>*:first-child]:row-span-3"
+									: "";
+								const wideIcon = span.wide
+									? "lg:flex-row lg:items-center lg:gap-6 lg:[&>div]:mt-0"
+									: "";
+								return variant === "text" ? (
+									<CardGridItem
+										key={i.href}
+										filter={i.topic}
+										className={span.className}
+									>
 										<Card
 											variant="text"
 											href={i.href}
@@ -204,9 +216,14 @@ export function TopicIndexClient({
 										/>
 									</CardGridItem>
 								) : i.figure ? (
-									<CardGridItem key={i.href} filter={i.topic}>
+									<CardGridItem
+										key={i.href}
+										filter={i.topic}
+										className={span.className}
+									>
 										<Card
 											variant="text"
+											className={wideText}
 											href={i.href}
 											eyebrow={
 												<span className="flex min-h-16 flex-col justify-start">
@@ -226,9 +243,14 @@ export function TopicIndexClient({
 										/>
 									</CardGridItem>
 								) : (
-									<CardGridItem key={i.href} filter={i.topic}>
+									<CardGridItem
+										key={i.href}
+										filter={i.topic}
+										className={span.className}
+									>
 										<Card
 											variant="icon"
+											className={wideIcon}
 											icon={i.icon ?? t.icon ?? "pin"}
 											href={i.href}
 											title={i.title}
@@ -238,8 +260,8 @@ export function TopicIndexClient({
 											meta={<Tag text={i.tag} />}
 										/>
 									</CardGridItem>
-								),
-							)}
+								);
+							})}
 						</CardGrid>
 					</section>
 				);

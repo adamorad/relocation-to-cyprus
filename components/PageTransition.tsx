@@ -4,15 +4,14 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef } from "react";
 
 /**
- * Page changes: internal link clicks are caught before next/link handles them.
- * The old page slides out and fades at once (.rc-leaving), then the client
- * navigation runs inside document.startViewTransition, resolved once the new
- * path renders, and the new page rises in (CSS in globals.css, "Page
- * transition"). Without the API, app/template.tsx eases the new page in.
- * With reduced motion, next/link navigates as usual.
+ * Page changes: internal link clicks are caught before next/link handles them
+ * and the client navigation runs inside document.startViewTransition,
+ * resolved once the new path renders. The old page stays on screen until the
+ * new one is ready, then the two crossfade (CSS in globals.css, "Page
+ * transition"), so there is never a blank frame. Without the API,
+ * app/template.tsx eases the new page in. With reduced motion, next/link
+ * navigates as usual.
  */
-/** Matches the .rc-leaving transition in globals.css. */
-const LEAVE_MS = 260;
 
 export function PageTransition() {
 	const router = useRouter();
@@ -54,27 +53,20 @@ export function PageTransition() {
 				return;
 			e.preventDefault();
 			const href = url.pathname + url.search + url.hash;
-			const root = document.documentElement;
-			// The old page starts leaving at once (CSS on .rc-leaving), while the
-			// next page's data loads; then the new page rises in.
 			router.prefetch(href);
-			root.classList.add("rc-leaving");
-			setTimeout(() => {
-				const go = () =>
-					new Promise<void>((resolve) => {
-						const done = () => {
-							clearTimeout(timer);
-							root.classList.remove("rc-leaving");
-							resolve();
-						};
-						const timer = setTimeout(done, 2500);
-						// No requestAnimationFrame here: rendering is paused until this resolves.
-						pending.current = done;
-						router.push(href);
-					});
-				if ("startViewTransition" in document) document.startViewTransition(go);
-				else void go();
-			}, LEAVE_MS);
+			const go = () =>
+				new Promise<void>((resolve) => {
+					const done = () => {
+						clearTimeout(timer);
+						resolve();
+					};
+					const timer = setTimeout(done, 2500);
+					// No requestAnimationFrame here: rendering is paused until this resolves.
+					pending.current = done;
+					router.push(href);
+				});
+			if ("startViewTransition" in document) document.startViewTransition(go);
+			else void go();
 		};
 		document.addEventListener("click", onClick, true);
 		return () => document.removeEventListener("click", onClick, true);
