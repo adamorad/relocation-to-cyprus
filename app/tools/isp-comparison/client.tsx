@@ -10,7 +10,8 @@ type BroadbandISP = {
 	name: string;
 	type: "fibre" | "cable";
 	checkerUrl: string;
-	englishSupport: boolean;
+	/** Average download, Mbps, Speedchecker Jan to Apr 2025 (all plans). */
+	downloadMbps: number;
 	notes: string;
 	website: string;
 };
@@ -24,36 +25,36 @@ type MobileCarrier = {
 const BROADBAND: BroadbandISP[] = [
 	{
 		name: "Cyta",
+		downloadMbps: 76.5,
 		type: "fibre",
 		checkerUrl: "https://www.cyta.com.cy/check-fiber-availability",
-		englishSupport: true,
 		notes:
 			"State-owned incumbent. Sells fibre to the home from 200 Mbps to 2 Gbps, plus TV (Cytavision) and mobile. Has its own fibre availability checker. Cyta is a separate company from Epic.",
 		website: "https://www.cyta.com.cy",
 	},
 	{
 		name: "Epic",
+		downloadMbps: 98.9,
 		type: "fibre",
 		checkerUrl: "https://www.epic.com.cy/en/page/EfoTinQQu/epic-fiber",
-		englishSupport: true,
 		notes:
 			"Formerly MTN Cyprus, renamed Epic in 2019. Separate from Cyta. Sells fibre, mobile and TV, with bundle discounts if you take mobile as well.",
 		website: "https://www.epic.com.cy",
 	},
 	{
 		name: "Primetel",
+		downloadMbps: 41.6,
 		type: "fibre",
 		checkerUrl: "https://order.primetel.com.cy/fixed/en",
-		englishSupport: true,
 		notes:
 			"Sells fibre to the home and gives a discount to its mobile customers. Check availability at your specific address before signing.",
 		website: "https://www.primetel.com.cy",
 	},
 	{
 		name: "Cablenet",
+		downloadMbps: 105.9,
 		type: "cable",
 		checkerUrl: "https://cablenet.com.cy/en/coverage/",
-		englishSupport: true,
 		notes:
 			"Cable-based network (DOCSIS), so upload speeds are much lower than fibre. Also sells 5G mobile and TV. Has its own coverage checker.",
 		website: "https://www.cablenet.com.cy",
@@ -84,6 +85,23 @@ const MOBILE: MobileCarrier[] = [
 		website: "https://www.primetel.com.cy",
 	},
 ];
+
+/** Upload by network type, from the providers' own plan pages. */
+const UPLOAD_LABEL = {
+	fibre: "60 to 250 Mbps",
+	cable: "50 Mbps",
+};
+const UPLOAD_NOTE = {
+	fibre: "200 Mbps to 1 Gbps plans",
+	cable: "on the 1000M plan",
+};
+
+const SPEED_SOURCE = "https://observatory.medux.com/?p=4986";
+const FASTEST = Math.max(...BROADBAND.map((b) => b.downloadMbps));
+
+/** Site section heading (same scale as hub and guide H2s). */
+const H2 =
+	"text-[clamp(24px,2.4vw,32px)] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink";
 
 const TYPE_LABEL = {
 	fibre: "Fibre (FTTH)",
@@ -119,57 +137,41 @@ export default function ISPComparisonPage() {
 
 			{tab === "broadband" && (
 				<>
-					<div className="rounded-card border border-line bg-sky p-4 md:p-5">
-						<h2 className="mb-2 text-xl font-semibold text-ink">
+					<section
+						aria-labelledby="isp-short"
+						className="max-w-3xl rounded-card border border-line bg-sky px-5 py-5 md:px-6"
+					>
+						<h2
+							id="isp-short"
+							className="text-[13px] font-bold uppercase tracking-[0.14em] text-primary"
+						>
 							Short answer
 						</h2>
-						<p className="text-sm leading-relaxed text-ink">
-							Four companies sell home internet in Cyprus: Cyta, Epic and
-							Primetel (fibre) and Cablenet (cable). All four have an English
-							website. Which network reaches your street matters more than
-							price, so check your address on each provider&apos;s own checker
-							below before comparing plans. Fibre has the higher upload speed
-							(60 to 250 Mbps on 200 Mbps to 1 Gbps plans, against 50 Mbps on
-							Cablenet&apos;s 1000M plan). In an independent test by
-							Speedchecker (January to April 2025, all plans), average download
-							speeds were Cablenet 105.9 Mbps, Epic 98.9, Cyta 76.5 and Primetel
-							41.6. Prices read from each provider&apos;s page on 11 December
-							2026 are in our{" "}
+						<p className="mt-2 text-[17px] leading-relaxed text-ink">
+							Four companies sell home internet: Cyta, Epic and Primetel (fibre)
+							and Cablenet (cable). Which network reaches your street matters
+							more than price, so check your address first. Fibre uploads far
+							faster; Cablenet had the fastest average download in the latest
+							independent test. Current prices are in our{" "}
 							<Link
 								href="/guides/best-internet-providers-cyprus/"
-								className="underline"
+								className="underline underline-offset-4"
 							>
 								internet providers guide
 							</Link>
-							; for mobile see the{" "}
-							<Link
-								href="/guides/best-mobile-providers-cyprus/"
-								className="underline"
-							>
-								mobile providers guide
-							</Link>
-							. Source:{" "}
-							<a
-								href="https://observatory.medux.com/?p=4986"
-								target="_blank"
-								rel="noopener noreferrer"
-								className="underline"
-							>
-								Speedchecker, Cyprus fixed broadband
-							</a>
 							.
 						</p>
-					</div>
+					</section>
 
-					<h2 className="text-xl font-semibold text-ink">
-						Home internet in Cyprus: fibre and cable providers compared
-					</h2>
-					<p className="text-sm leading-relaxed text-muted">
-						Speeds, prices and contract terms change often and depend on bundles
-						and promotions, so this page does not quote them. Use the links
-						below to see current plans on each provider site.
-					</p>
-					{/* Phones: one stacked block per provider; the 4-column table wraps badly below 640px. */}
+					<div className="pt-4">
+						<h2 className={H2}>Home internet speeds by provider</h2>
+						<p className="mt-2 max-w-3xl text-base leading-relaxed text-muted">
+							Measured download is the average across all plans, so a provider
+							with many cheap plans scores lower. Upload is what the network
+							type allows. Prices change often: use each provider&apos;s link.
+						</p>
+					</div>
+					{/* Phones: one stacked block per provider; the table wraps badly below 640px. */}
 					<ul
 						aria-label="Home broadband providers in Cyprus"
 						className="space-y-3 sm:hidden"
@@ -179,16 +181,17 @@ export default function ISPComparisonPage() {
 								key={isp.name}
 								className="rounded-card border border-line bg-white px-4 py-2"
 							>
-								{providerLink(isp.name, isp.website)}
-								<dl className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-3 text-sm">
-									<dt className="text-muted">Type</dt>
-									<dd>
-										<Badge>{TYPE_LABEL[isp.type]}</Badge>
+								<div className="flex items-center justify-between gap-3">
+									{providerLink(isp.name, isp.website)}
+									<Badge>{TYPE_LABEL[isp.type]}</Badge>
+								</div>
+								<dl className="grid grid-cols-[auto_minmax(0,1fr)] items-baseline gap-x-3 gap-y-1 text-sm">
+									<dt className="text-muted">Measured download</dt>
+									<dd className="font-bold text-ink">
+										{isp.downloadMbps} Mbps
 									</dd>
-									<dt className="text-muted">English website</dt>
-									<dd className="text-ink">
-										{isp.englishSupport ? "Yes" : "No"}
-									</dd>
+									<dt className="text-muted">Upload</dt>
+									<dd className="text-ink">{UPLOAD_LABEL[isp.type]}</dd>
 								</dl>
 								<a
 									href={isp.website}
@@ -208,13 +211,39 @@ export default function ISPComparisonPage() {
 						className="hidden sm:block"
 						columns={[
 							{ header: "Provider" },
-							{ header: "Type" },
-							{ header: "Current plans and prices" },
-							{ header: "English website" },
+							{ header: "Network" },
+							{ header: "Measured download" },
+							{ header: "Upload" },
+							{ header: "Plans and prices" },
 						]}
 						rows={BROADBAND.map((isp) => [
 							providerLink(isp.name, isp.website),
 							<Badge key="t">{TYPE_LABEL[isp.type]}</Badge>,
+							<span key="d" className="block min-w-40">
+								<span className="text-lg font-extrabold tracking-[-0.02em] text-ink">
+									{isp.downloadMbps}
+								</span>{" "}
+								<span className="text-sm text-muted">Mbps</span>
+								<span
+									aria-hidden="true"
+									className="mt-1 block h-1.5 rounded-full bg-sky"
+								>
+									<span
+										className="block h-full rounded-full bg-primary"
+										style={{
+											width: `${Math.round((isp.downloadMbps / FASTEST) * 100)}%`,
+										}}
+									/>
+								</span>
+							</span>,
+							<span key="u" className="block">
+								<span className="font-bold text-ink">
+									{UPLOAD_LABEL[isp.type]}
+								</span>
+								<span className="block text-sm text-muted">
+									{UPLOAD_NOTE[isp.type]}
+								</span>
+							</span>,
 							<a
 								key="l"
 								href={isp.website}
@@ -224,14 +253,33 @@ export default function ISPComparisonPage() {
 							>
 								Check plans
 							</a>,
-							isp.englishSupport ? "Yes" : "No",
 						])}
 					/>
+					<p className="text-sm text-muted">
+						Download: Speedchecker, about 40,000 tests, 20 January to 10 April
+						2025 (
+						<a
+							href={SPEED_SOURCE}
+							target="_blank"
+							rel="noopener noreferrer"
+							className="underline underline-offset-4"
+						>
+							Cyprus fixed broadband report
+						</a>
+						). For mobile, see the{" "}
+						<Link
+							href="/guides/best-mobile-providers-cyprus/"
+							className="underline underline-offset-4"
+						>
+							mobile providers guide
+						</Link>
+						.
+					</p>
 
-					<h2 className="text-xl font-semibold text-ink">
-						Check availability at your address
-					</h2>
-					<p className="text-sm leading-relaxed text-muted">
+					<div className="pt-4">
+						<h2 className={H2}>Check availability at your address</h2>
+					</div>
+					<p className="max-w-3xl text-base leading-relaxed text-muted">
 						Fibre and cable coverage differs street by street. Confirm
 						availability for your exact address on the provider site before
 						signing.
@@ -242,9 +290,7 @@ export default function ISPComparisonPage() {
 								key={isp.name}
 								className="rounded-card border border-line bg-white p-4"
 							>
-								<h2 className="mb-1 text-base font-semibold text-ink">
-									{isp.name}
-								</h2>
+								<h3 className="mb-1 text-lg font-bold text-ink">{isp.name}</h3>
 								<p className="text-sm leading-relaxed text-muted">
 									{isp.notes}
 								</p>
@@ -292,9 +338,9 @@ export default function ISPComparisonPage() {
 								key={carrier.name}
 								className="rounded-card border border-line bg-white p-4"
 							>
-								<h2 className="mb-1 text-base font-semibold text-ink">
+								<h3 className="mb-1 text-lg font-bold text-ink">
 									{carrier.name}
-								</h2>
+								</h3>
 								<p className="text-sm leading-relaxed text-muted">
 									{carrier.notes}
 								</p>

@@ -403,3 +403,46 @@ export function stepTag(href: string): string | undefined {
 	}
 	return undefined;
 }
+
+/** Hub band "start with" links under the intro (guides, tools, cities). */
+export const HUB_START_LINKS = {
+	guides: {
+		title: "Most asked",
+		items: [
+			{ label: "Taxes for expats", href: "/guides/taxes-for-expats/" },
+			{
+				label: "Registering for GeSY",
+				href: "/guides/gesy-registration-guide/",
+			},
+			{ label: "Cost of living", href: "/guides/cost-of-living/" },
+			{ label: "Banking in Cyprus", href: "/guides/banking-in-cyprus/" },
+		],
+	},
+	tools: {
+		title: "Start with",
+		items: [
+			{
+				label: "Relocation cost estimator",
+				href: "/tools/relocation-cost-calculator/",
+			},
+			{ label: "Monthly budget builder", href: "/tools/budget-builder/" },
+			{ label: "Visa pathway finder", href: "/tools/visa-pathway-finder/" },
+			{ label: "City comparison", href: "/tools/city-comparison/" },
+		],
+	},
+	cities: {
+		title: "Compare them",
+		items: [
+			{ label: "City comparison", href: "/tools/city-comparison/" },
+			{
+				label: "Neighbourhood explorer",
+				href: "/tools/neighbourhood-explorer/",
+			},
+			{ label: "Rental price trends", href: "/tools/rental-price-trends/" },
+			{
+				label: "Relocation cost estimator",
+				href: "/tools/relocation-cost-calculator/",
+			},
+		],
+	},
+} as const;

@@ -3,7 +3,12 @@ import { HeaderFigures } from "@/components/templates/HeaderFigures";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { TopicIndexClient } from "@/components/templates/TopicIndexClient";
 import { Callout } from "@/components/ui/Callout";
-import { stepTag, TOOL_HEADLINES, TOOLS_ANSWERS } from "@/lib/index-blocks";
+import {
+	HUB_START_LINKS,
+	stepTag,
+	TOOL_HEADLINES,
+	TOOLS_ANSWERS,
+} from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { TOOLS } from "@/lib/tools-index";
 import { primaryTopic, toolSlug } from "@/lib/topic-map";
@@ -27,6 +32,7 @@ export const metadata: Metadata = {
 export default function ToolsIndexPage() {
 	return (
 		<HubTemplate
+			links={HUB_START_LINKS.tools}
 			figures={
 				<HeaderFigures
 					title={TOOLS_ANSWERS.heading}

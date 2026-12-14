@@ -236,7 +236,7 @@ export function Card({
 		<article className={`${BASE} ${layout} h-full w-full ${className}`}>
 			{inner}
 			{footer ? (
-				<div className="w-full pt-4">
+				<div className="mt-auto w-full pt-4">
 					<div className="border-t border-line pt-2 text-sm">{footer}</div>
 				</div>
 			) : null}
