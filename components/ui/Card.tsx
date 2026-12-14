@@ -238,6 +238,7 @@ export function Card({
 	const packed = variant === "text" && !!footer;
 	return (
 		<article
+			data-packed={packed ? "" : undefined}
 			className={`${BASE} ${layout} ${packed ? "self-start" : "h-full"} w-full ${className}`}
 		>
 			{inner}
@@ -285,7 +286,11 @@ export function fillSpan(
 	return { className: `${lg} ${sm}`.trim(), wide: lastRow && rest === 1 };
 }
 
-/** Responsive list of cards (1/2/3 columns by default). Renders a `ul`. */
+/**
+ * Responsive list of cards (1/2/3 columns by default). Renders a `ul`. A grid
+ * of packed directory cards becomes a masonry of columns (globals.css,
+ * "Directory masonry") so shorter cards leave no holes.
+ */
 export function CardGrid({
 	cols = 3,
 	className = "",
@@ -296,7 +301,12 @@ export function CardGrid({
 	children: ReactNode;
 }) {
 	return (
-		<ul className={`grid gap-4 ${COLS[cols]} ${className}`}>{children}</ul>
+		<ul
+			data-cols={cols}
+			className={`rc-grid grid gap-4 ${COLS[cols]} ${className}`}
+		>
+			{children}
+		</ul>
 	);
 }
 

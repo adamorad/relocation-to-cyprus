@@ -7,7 +7,7 @@ import { useEffect, useRef } from "react";
  * Page changes: internal link clicks are caught before next/link handles them
  * and the client navigation runs inside document.startViewTransition,
  * resolved once the new path renders. The old page stays on screen until the
- * new one is ready, then the two crossfade (CSS in globals.css, "Page
+ * new one is ready, then the old page fades out and the new one fades in (CSS in globals.css, "Page
  * transition"), so there is never a blank frame. Without the API,
  * app/template.tsx eases the new page in. With reduced motion, next/link
  * navigates as usual.

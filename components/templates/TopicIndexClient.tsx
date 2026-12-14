@@ -165,7 +165,7 @@ export function TopicIndexClient({
 						aria-labelledby={`group-${t.slug}`}
 						className="rc-defer mt-10 first-of-type:mt-6"
 					>
-						<div className="mb-4 flex items-end gap-4 border-b border-line pb-3">
+						<div className="mb-4 flex items-center gap-3 border-b border-line pb-3 md:gap-4">
 							{img ? (
 								// biome-ignore lint/performance/noImgElement: static export, pre-sized WebP
 								<img
@@ -175,7 +175,7 @@ export function TopicIndexClient({
 									height={Math.round((img.height / img.width) * 120)}
 									loading="lazy"
 									decoding="async"
-									className={`h-16 w-auto shrink-0 md:h-24 ${isPhoto ? "rounded-xl object-cover" : ""}`}
+									className={`h-12 w-auto shrink-0 md:h-14 ${isPhoto ? "rounded-xl object-cover" : ""}`}
 								/>
 							) : null}
 							<h3
@@ -184,7 +184,7 @@ export function TopicIndexClient({
 							>
 								{t.name}
 							</h3>
-							<span className="mb-1 ml-auto shrink-0 rounded-full bg-sky px-3 py-1 text-[13px] font-bold text-primary-hover">
+							<span className="shrink-0 rounded-full bg-sky px-3 py-1 text-[13px] font-bold text-primary-hover">
 								{group.length}{" "}
 								{group.length === 1 ? noun.replace(/s$/, "") : noun}
 							</span>

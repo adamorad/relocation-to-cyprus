@@ -57,7 +57,7 @@ export function StepBar({
 			</div>
 			<ol
 				data-stepbar-row
-				className="-mx-4 mt-3 flex snap-x snap-mandatory scroll-px-4 gap-2 overflow-x-auto px-4 pb-1 md:mx-0 md:grid md:grid-cols-5 md:overflow-visible md:px-0 md:pb-0"
+				className="rc-stepbar-row -mx-4 mt-3 flex snap-x snap-mandatory scroll-px-4 gap-2 overflow-x-auto px-4 pb-1 md:mx-0 md:grid md:grid-cols-5 md:overflow-visible md:px-0 md:pb-0"
 			>
 				{steps.map((s, i) => {
 					const here = i === at;
@@ -102,7 +102,7 @@ export function StepBar({
 					);
 				})}
 			</ol>
-			{at > 0 ? <StepBarScroll /> : null}
+			<StepBarScroll />
 			{next ? (
 				<Link
 					href={next.href}
