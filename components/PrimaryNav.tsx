@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useRef } from "react";
 import { isActive, PRIMARY_NAV } from "@/lib/nav-links";
 import { Icon } from "./icons/Icon";
 import { MoreMenu, TopicsMenu } from "./MoreMenu";
@@ -11,8 +12,24 @@ import { MoreMenu, TopicsMenu } from "./MoreMenu";
  */
 export function PrimaryNav() {
 	const pathname = usePathname() ?? "/";
+	const navRef = useRef<HTMLElement>(null);
+	// After a page change (a click, or Back) the pointer often still rests on
+	// the pill it last used, so that pill would keep its hover fill. Drop focus
+	// and hover fills until the pointer moves again; only the current page's
+	// pill stays marked.
+	useEffect(() => {
+		const nav = navRef.current;
+		if (!nav || !pathname) return;
+		const el = document.activeElement;
+		if (el instanceof HTMLElement && nav.contains(el)) el.blur();
+		nav.dataset.settled = "";
+		const wake = () => delete nav.dataset.settled;
+		window.addEventListener("pointermove", wake, { once: true });
+		return () => window.removeEventListener("pointermove", wake);
+	}, [pathname]);
 	return (
 		<nav
+			ref={navRef}
 			aria-label="Primary"
 			className="hidden items-center gap-0.5 md:flex lg:gap-2"
 		>

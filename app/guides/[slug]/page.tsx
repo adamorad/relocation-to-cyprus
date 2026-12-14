@@ -22,6 +22,12 @@ import { Section } from "@/components/ui/Section";
 import { formatChecked, SourcesNote } from "@/components/ui/SourcesNote";
 import { AUTHORS } from "@/lib/authors";
 import { CITY_BUSES_ID, CITY_BUSES_TITLE } from "@/lib/city-buses";
+import {
+	isDocumentLead,
+	type KeyFigure,
+	pullKeyFigures,
+	splitSentences,
+} from "@/lib/guide-figures";
 import { GUIDE_REDIRECTS } from "@/lib/guide-redirects";
 import { GUIDES, type GuideCategory, guideBySlug } from "@/lib/guides";
 import { guideSteps } from "@/lib/index-blocks";
@@ -97,29 +103,6 @@ type BodyBlock =
 	| { kind: "ul" | "ol"; items: string[] };
 
 const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
-
-/** Splits prose into sentences, never inside [link text](/path) or (brackets). */
-function splitSentences(text: string): string[] {
-	const out: string[] = [];
-	let depth = 0;
-	let start = 0;
-	for (let i = 0; i < text.length; i++) {
-		const c = text[i];
-		if (c === "(" || c === "[") depth++;
-		else if ((c === ")" || c === "]") && depth > 0) depth--;
-		else if (
-			depth === 0 &&
-			(c === "." || c === "!" || c === "?") &&
-			/^\s+[A-Z"]/.test(text.slice(i + 1, i + 3))
-		) {
-			out.push(text.slice(start, i + 1).trim());
-			start = i + 1;
-		}
-	}
-	const tail = text.slice(start).trim();
-	if (tail) out.push(tail);
-	return out;
-}
 
 /** Splits on a separator only outside (brackets) and [link text]. */
 function splitTopLevel(text: string, sep: string): string[] {
@@ -280,13 +263,30 @@ function bodyBlocks(text: string): BodyBlock[] {
 const MEASURE = "max-w-[65ch] leading-[1.7]";
 
 function GuideBody({ text }: { text: string }) {
-	return bodyBlocks(text).map((b, i) => {
+	const blocks = bodyBlocks(text);
+	return blocks.map((b, i) => {
 		if (b.kind === "p") {
 			return (
 				// biome-ignore lint/suspicious/noArrayIndexKey: blocks are positional
 				<p key={i} className={MEASURE}>
 					{renderBody(b.text)}
 				</p>
+			);
+		}
+		const prev = blocks[i - 1];
+		if (prev?.kind === "p" && isDocumentLead(prev.text)) {
+			// A list of documents to have ready: a checklist.
+			return (
+				// biome-ignore lint/suspicious/noArrayIndexKey: blocks are positional
+				<ul key={i} className={`rc-checklist ${MEASURE}`}>
+					{b.items.map((item, k) => (
+						// biome-ignore lint/suspicious/noArrayIndexKey: items are positional
+						<li key={k}>
+							<span aria-hidden="true" className="rc-checkbox" />
+							<span>{renderBody(item)}</span>
+						</li>
+					))}
+				</ul>
 			);
 		}
 		const List = b.kind;
@@ -300,6 +300,23 @@ function GuideBody({ text }: { text: string }) {
 			</List>
 		);
 	});
+}
+
+/** The section's key figures, pulled out of its prose, as a straight-answer block. */
+function KeyFigures({ items }: { items: KeyFigure[] }) {
+	return (
+		<aside aria-label="Key figures" className="rc-figures">
+			<p className="rc-figures-label">Key figures</p>
+			<ul>
+				{items.map((f) => (
+					<li key={f.text}>
+						<span className="rc-figures-num">{f.figure}</span>
+						<span className="rc-figures-text">{renderBody(f.text)}</span>
+					</li>
+				))}
+			</ul>
+		</aside>
+	);
 }
 
 // Which interactive calculator to embed mid-guide, by slug (override) then category.
@@ -630,7 +647,15 @@ export default async function GuidePage({
 							const n = s.regulationNote;
 							const cut = n ? s.body.indexOf(n.after) : -1;
 							if (!n || cut === -1) {
-								return <GuideBody text={s.body} />;
+								const pulled = pullKeyFigures(s.body, 3);
+								return (
+									<>
+										{pulled.figures.length > 0 ? (
+											<KeyFigures items={pulled.figures} />
+										) : null}
+										<GuideBody text={pulled.body} />
+									</>
+								);
 							}
 							const end = cut + n.after.length;
 							const rest = s.body.slice(end).trimStart();

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Arrow } from "@/components/home/Arrow";
+import { SectionSpy } from "@/components/SectionSpy";
 import { type ItemTopicSlug, PROPERTY_AREA, TOPICS } from "@/lib/topics";
 
 export type GuideRow = {
@@ -48,7 +49,7 @@ export function GuideIndex({ rows }: { rows: ReadonlyArray<GuideRow> }) {
 						<li key={g.slug} className="shrink-0 lg:border-b lg:border-line">
 							<a
 								href={`#topic-${g.slug}`}
-								className="rc-explore-link flex min-h-11 items-center justify-between gap-3 whitespace-nowrap rounded-full border border-line bg-white px-4 text-[15px] font-semibold text-ink lg:rounded-md lg:border-0 lg:bg-transparent lg:px-2"
+								className="rc-explore-link rc-topic-link flex min-h-11 items-center justify-between gap-3 whitespace-nowrap rounded-full border border-line bg-white px-4 text-[15px] font-semibold text-ink lg:rounded-md lg:border-0 lg:bg-transparent lg:px-2"
 							>
 								{g.short}
 								<span className="text-[13px] font-bold opacity-70">
@@ -58,6 +59,7 @@ export function GuideIndex({ rows }: { rows: ReadonlyArray<GuideRow> }) {
 						</li>
 					))}
 				</ul>
+				<SectionSpy navLabel="Guide topics" />
 			</nav>
 			<div>
 				{groups.map((g) => (
