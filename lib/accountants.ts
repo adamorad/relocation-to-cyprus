@@ -242,7 +242,13 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
 		address: "16 Charalampou Kalaitzi, 2015 Nicosia, Cyprus",
 		phone: "+357 22 424050",
 		website: "https://doviandi.com",
-		specializations: [],
+		specializations: [
+			"non-dom",
+			"vat",
+			"corporate",
+			"expat-individual",
+			"crypto",
+		],
 	},
 ];
 
@@ -322,5 +328,18 @@ export const REGISTERED_OFFICE_PROVIDERS: ReadonlyArray<RegisteredOfficeProvider
 				"VAT registration assistance",
 			],
 			why: "Larnaca-based corporate services firm with competitive pricing. Useful for companies tied to Larnaca Airport, logistics, or shipping sectors. Includes VAT registration assistance, which is often a separate fee elsewhere.",
+		},
+		// ── Nicosia ────────────────────────────────────────────────────────────
+		{
+			name: "Doviandi Ltd",
+			city: "Nicosia",
+			includes: [
+				"Registered office address",
+				"Company secretarial duties",
+				"Statutory registers",
+				"Annual filings",
+			],
+			why: "Licensed Cyprus administrative service provider, ICPAC-registered. Offers a registered office together with corporate structuring and non-dom relocation work.",
+			website: "https://doviandi.com",
 		},
 	];
