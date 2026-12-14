@@ -5,7 +5,7 @@ import { useEffect } from "react";
 /**
  * Marks the link to the section being read with aria-current="location" in
  * the nav labelled `navLabel` (its links are #id anchors). The current
- * section is the last one whose top has passed the upper quarter of the
+ * section is the last one whose top has passed the upper 45% of the
  * screen. Styles: globals.css, "Current section".
  */
 export function SectionSpy({ navLabel }: { navLabel: string }) {
@@ -21,7 +21,7 @@ export function SectionSpy({ navLabel }: { navLabel: string }) {
 		if (targets.length === 0) return;
 		let current: string | null = null;
 		const mark = () => {
-			const line = window.innerHeight * 0.25;
+			const line = window.innerHeight * 0.45;
 			let id: string | null = null;
 			for (const el of targets) {
 				if (el.getBoundingClientRect().top <= line) id = el.id;
@@ -57,7 +57,7 @@ export function SectionSpy({ navLabel }: { navLabel: string }) {
 		// Sections cross the line only as they pass it, so a handful of
 		// observer thresholds trigger the cheap check instead of every scroll.
 		const io = new IntersectionObserver(mark, {
-			rootMargin: "0px 0px -75% 0px",
+			rootMargin: "0px 0px -55% 0px",
 		});
 		for (const el of targets) io.observe(el);
 		window.addEventListener("scroll", onEnd, { passive: true });
