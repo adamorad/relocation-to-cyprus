@@ -567,8 +567,6 @@ export default async function GuidePage({
 					<>
 						By <span className="font-semibold text-ink">{author.name}</span>
 						{" · "}
-						{author.role}
-						{" · "}
 						{g.lastChecked
 							? `Last checked ${formatChecked(g.lastChecked)}`
 							: `Last reviewed ${lastReviewed}`}

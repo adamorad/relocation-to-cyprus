@@ -282,30 +282,35 @@ export const SECTIONS_ORDER: IndexBlock<HomeStep> = {
 	items: [
 		{
 			title: "An immigration lawyer",
+			short: "Immigration lawyer",
 			note: "For visas, work permits and residence by investment.",
 			when: "3 months out",
 			href: "/sections/immigration-lawyers/",
 		},
 		{
 			title: "People who moved before you",
+			short: "Expat groups",
 			note: "Expat clubs and groups that answer the questions guides miss.",
 			when: "Week 1",
 			href: "/sections/expat-communities/",
 		},
 		{
 			title: "A plumber, electrician or cleaner",
+			short: "Home services",
 			note: "Home services in Limassol, Paphos and Larnaca.",
 			when: "Week 2",
 			href: "/sections/home-services/",
 		},
 		{
 			title: "An English-speaking doctor",
+			short: "A doctor",
 			note: "Specialists with GeSY status and private prices.",
 			when: "Week 3",
 			href: "/sections/specialist-doctors/",
 		},
 		{
 			title: "An accountant",
+			short: "An accountant",
 			note: "ICPAC-registered, used to expat and company filings.",
 			when: "First tax year",
 			href: "/sections/accountants/",
@@ -321,30 +326,35 @@ export const OWNER_ORDER: IndexBlock<HomeStep> = {
 	items: [
 		{
 			title: "Check the rental yield",
+			short: "Rental yield",
 			note: "Rent, costs and tax against the price you would pay.",
 			when: "Before you buy",
 			href: "/tools/rental-yield-calculator/",
 		},
 		{
 			title: "A property lawyer",
+			short: "Property lawyer",
 			note: "Checks the title and the contract before you sign.",
 			when: "Before you sign",
 			href: "/sections/property-lawyers/",
 		},
 		{
 			title: "A property manager",
+			short: "Property manager",
 			note: "Tenants or guests, rent and repairs while you are away.",
 			when: "Before you let",
 			href: "/sections/property-management/",
 		},
 		{
 			title: "The rules for short-term lets",
+			short: "Short-let rules",
 			note: "Deputy Ministry of Tourism registration before the first guest.",
 			when: "Before the first guest",
 			href: "/guides/airbnb-short-term-rental-cyprus/",
 		},
 		{
 			title: "Tax on your rental income",
+			short: "Rental income tax",
 			note: "What you declare, what you can deduct and when.",
 			when: "First tax year",
 			href: "/guides/rental-income-tax-cyprus/",

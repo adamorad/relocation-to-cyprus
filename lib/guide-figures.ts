@@ -5,15 +5,18 @@
  * documents so they can render as a checklist.
  */
 
+/** A number with thousands commas and decimals, never a sentence's full stop. */
+const NUM = String.raw`\d(?:[\d,]*\d)?(?:\.\d+)?`;
+const SCALE = String.raw`(?:\s?(?:million|billion|m|k)\b)?`;
+const MONEY = String.raw`(?:€|EUR\s?)${NUM}${SCALE}`;
 /** A money amount, a percentage, or a number of days, weeks, months or years. */
-const MONEY = String.raw`(?:€|EUR\s?)\d[\d,.]*(?:\s?(?:million|billion|m|k)\b)?`;
 const FIGURE_RE = new RegExp(
 	[
 		// €8,500 to €13,000 / €1 to 1.50
-		`${MONEY}(?:\\s?(?:to|-|\u2013)\\s?(?:€|EUR\\s?)?\\d[\\d,.]*(?:\\s?(?:million|billion|m|k)\\b)?)?`,
+		String.raw`${MONEY}(?:\s?(?:to|-|\u2013)\s?(?:€|EUR\s?)?${NUM}${SCALE})?`,
 		// 4 to 5% / 3% to 4%
-		String.raw`\b\d[\d,.]*%?(?:\s?(?:to|-|\u2013)\s?)\d[\d,.]*\s?%`,
-		String.raw`\b\d[\d,.]*\s?%`,
+		String.raw`\b${NUM}%?\s?(?:to|-|\u2013)\s?${NUM}\s?%`,
+		String.raw`\b${NUM}\s?%`,
 		String.raw`\b\d+(?:\s?(?:to|-|\u2013)\s?\d+)?\s(?:working\s|calendar\s)?(?:days|weeks|months|years)\b`,
 	].join("|"),
 	"i",

@@ -775,3 +775,12 @@ nav[data-settled] .rc-pill:not([aria-current]):hover {
 	border-radius: 4px;
 	background: #fff;
 }
+
+/* Phones: cards keep their border but drop the soft shadow. Painting it on
+   every card cost about a third of the frames while scrolling /tools/ and
+   /regions/ on a throttled phone. */
+@media (max-width: 767px) {
+	.shadow-rc {
+		box-shadow: none;
+	}
+}

@@ -68,3 +68,19 @@ test("keeps the whole range as the figure", () => {
 		"6 to 10 weeks",
 	);
 });
+
+test("a figure at the end of a sentence leaves the full stop behind", () => {
+	const fig = (s) => pullKeyFigures(s).figures[0]?.figure;
+	assert.equal(
+		fig("Failing to register makes you liable to a fine of up to €2,500."),
+		"€2,500",
+	);
+	assert.equal(
+		fig("The standard VAT rate on new homes in Cyprus is 19%."),
+		"19%",
+	);
+	assert.equal(
+		fig("A Cyprus coffee in a village cafe costs €1 to €1.50."),
+		"€1 to €1.50",
+	);
+});

@@ -232,11 +232,22 @@ export function Card({
 			</Link>
 		);
 	}
+	// Directory entries (text cards with contact details) size to their own
+	// content, the contact block right under the text, instead of stretching to
+	// the tallest card in the row and leaving a gap in the middle.
+	const packed = variant === "text" && !!footer;
 	return (
-		<article className={`${BASE} ${layout} h-full w-full ${className}`}>
+		<article
+			className={`${BASE} ${layout} ${packed ? "self-start" : "h-full"} w-full ${className}`}
+		>
 			{inner}
+			{packed && !text ? (
+				<p className="mt-1 text-base leading-normal text-muted">
+					No description yet: ask what it offers and what it costs.
+				</p>
+			) : null}
 			{footer ? (
-				<div className="mt-auto w-full pt-4">
+				<div className={`${packed ? "" : "mt-auto "}w-full pt-4`}>
 					<div className="border-t border-line pt-2 text-sm">{footer}</div>
 				</div>
 			) : null}

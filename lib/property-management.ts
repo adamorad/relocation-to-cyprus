@@ -116,6 +116,7 @@ export const PROPERTY_MANAGERS: ReadonlyArray<PropertyManager> = [
 		phone: "+357 97 744 090",
 		website: "https://blucovestays.com",
 		email: "contact@blucovestays.com",
+		why: "Paphos district holiday-let manager. Its own pages list cleaning, guest communication, listing management, maintenance and help with the tourism registration. The full-service fee is 15% to 25% of booking revenue with no setup fee; structural repairs, insurance and utility bills are not included.",
 	},
 	{
 		name: "NiSea Realty",
@@ -124,6 +125,7 @@ export const PROPERTY_MANAGERS: ReadonlyArray<PropertyManager> = [
 			"Omirou 38, Pavoka Center Block A-B, No 5, Ag. Nicolaos, 3095, Limassol",
 		phone: "+357 99 033 733",
 		website: "https://nisea.cy",
+		why: "Licensed Limassol agency (R.N. 1378, L.N. 690/E). The pages we read describe sales, not management, so ask whether it manages properties for owners and what it charges.",
 	},
 	{
 		name: "Maximus Cyprus",

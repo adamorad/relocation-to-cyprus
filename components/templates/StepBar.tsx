@@ -63,7 +63,7 @@ export function StepBar({
 								href={s.href}
 								aria-current={here ? "step" : undefined}
 								title={s.title}
-								className={`rc-stepbar-item group flex min-h-11 flex-col gap-1 rounded-md border px-2 py-2 transition-colors duration-150 md:px-3 ${
+								className={`rc-stepbar-item group flex h-full min-h-11 flex-col gap-1 rounded-md border px-2 py-2 transition-colors duration-150 md:px-3 ${
 									here
 										? "border-ink bg-ink text-white"
 										: "border-line bg-white text-ink hover:border-primary hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:text-white"
@@ -75,8 +75,8 @@ export function StepBar({
 								>
 									{num(i)}
 								</span>
-								<span className="hidden text-[13px] font-semibold leading-snug md:line-clamp-2">
-									{s.title}
+								<span className="hidden text-[13px] font-semibold leading-snug md:block">
+									{s.short ?? s.title}
 								</span>
 								<span className="sr-only md:hidden">{s.title}</span>
 							</Link>
