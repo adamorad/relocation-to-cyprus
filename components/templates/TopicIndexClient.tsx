@@ -1,5 +1,6 @@
 "use client";
 
+import type { IconName } from "@/components/icons/Icon";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
 import { ChipGroup, type ChipOption } from "@/components/ui/Chip";
 import {
@@ -18,6 +19,10 @@ export type IndexCard = {
 	description: string;
 	/** Primary topic, or "property" for the Property area. */
 	topic: ItemTopicSlug;
+	/** `icon` variant: a headline figure with a short label, shown instead of the icon. */
+	figure?: { value: string; label: string };
+	/** `icon` variant: the card's own icon (falls back to the topic icon). */
+	icon?: IconName;
 };
 
 /** "none" = an unknown `?topic=` value: shows the empty note, not every item. */
@@ -29,6 +34,16 @@ const HOME_SLUGS: ReadonlyArray<ItemTopicSlug> = [
 	...TOPIC_SLUGS,
 	PROPERTY_AREA.slug,
 ];
+
+/**
+ * The Property area has no spot illustration of its own; it uses the
+ * painted home-page neighbourhood scene (same watercolour style).
+ */
+const PROPERTY_IMAGE = {
+	srcSmall: "/images/home/hero-neighborhood-780.webp",
+	width: 780,
+	height: 390,
+};
 
 const parseTopic = (q: string): Filter => (isItemTopicSlug(q) ? q : "none");
 
@@ -126,7 +141,13 @@ export function TopicIndexClient({
 			{HOMES.map((t) => {
 				const group = visible.filter((i) => i.topic === t.slug);
 				if (group.length === 0) return null;
-				const img = "image" in t ? t.image : undefined;
+				const img =
+					"image" in t && t.image
+						? t.image
+						: t.slug === PROPERTY_AREA.slug
+							? PROPERTY_IMAGE
+							: undefined;
+				const isPhoto = img === PROPERTY_IMAGE;
 				return (
 					<section
 						key={t.slug}
@@ -144,7 +165,7 @@ export function TopicIndexClient({
 									height={Math.round((img.height / img.width) * 120)}
 									loading="lazy"
 									decoding="async"
-									className="h-14 w-auto shrink-0 md:h-[72px]"
+									className={`h-14 w-auto shrink-0 md:h-[72px] ${isPhoto ? "rounded-xl object-cover" : ""}`}
 								/>
 							) : null}
 							<h3
@@ -170,11 +191,32 @@ export function TopicIndexClient({
 											}
 										/>
 									</CardGridItem>
+								) : i.figure ? (
+									<CardGridItem key={i.href} filter={i.topic}>
+										<Card
+											variant="text"
+											href={i.href}
+											eyebrow={
+												<span className="flex min-h-16 flex-col justify-start">
+													<span className="block text-[30px] font-extrabold leading-none tracking-[-0.03em] text-primary-hover">
+														{i.figure.value}
+													</span>
+													<span className="mt-1.5 block text-[13px] font-semibold leading-snug text-muted">
+														{i.figure.label}
+													</span>
+												</span>
+											}
+											title={i.title}
+											text={
+												<span className="line-clamp-3">{i.description}</span>
+											}
+										/>
+									</CardGridItem>
 								) : (
 									<CardGridItem key={i.href} filter={i.topic}>
 										<Card
 											variant="icon"
-											icon={t.icon ?? "pin"}
+											icon={i.icon ?? t.icon ?? "pin"}
 											href={i.href}
 											title={i.title}
 											text={

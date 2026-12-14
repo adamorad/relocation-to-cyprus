@@ -90,11 +90,11 @@ export default function ExplorePage() {
 				</Suspense>
 
 				<Section title="Browse by topic or area" className="mt-12">
-					<div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+					<div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
 						{BROWSE.filter((group) => group.items.length > 0).map((group) => (
 							<div
 								key={group.title}
-								className="rounded-card border border-line bg-white p-5"
+								className="mb-4 break-inside-avoid rounded-card border border-line bg-white p-5"
 							>
 								<h3 className="mb-3 text-sm font-bold uppercase tracking-wide text-ink">
 									{group.href ? (

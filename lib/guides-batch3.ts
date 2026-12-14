@@ -160,7 +160,7 @@ export const GUIDES_BATCH3: GuideInfo[] = [
 		category: "immigration",
 		title: "Moving to Cyprus from Germany: 2026 Guide",
 		description:
-			"Complete 2026 guide for Germans moving to Cyprus — EU residency, the Wegzugsteuer exit tax, the Germany–Cyprus tax treaty, and non-dom benefits.",
+			"Complete 2026 guide for Germans moving to Cyprus: EU residency, the Wegzugsteuer exit tax, the Germany–Cyprus tax treaty, and non-dom benefits.",
 		sections: [
 			{
 				heading: "Why Germans Move to Cyprus",

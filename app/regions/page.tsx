@@ -5,6 +5,7 @@ import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
 import { REGIONS_ANSWERS } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { REGIONS } from "@/lib/regions";
+import { topicImage } from "@/lib/topics";
 
 const title = "Cities";
 const description =
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
 export default function RegionsIndexPage() {
 	return (
 		<HubTemplate
+			headerImage={topicImage("community-and-leisure", 1067)}
 			header={{
 				breadcrumbs: [{ label: "Home", href: "/" }, { label: "Cities" }],
 				eyebrow: `${REGIONS.length} cities`,
@@ -53,7 +55,11 @@ export default function RegionsIndexPage() {
 			<h2 className="mb-5 text-[clamp(24px,2.4vw,32px)] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink">
 				Browse by city
 			</h2>
-			<CardGrid cols={2}>
+			{/* Five cities: two per row on tablets (the odd last card spans the row), 3 + 2 on desktop. */}
+			<CardGrid
+				cols={2}
+				className="sm:max-lg:[&>li:last-child:nth-child(odd)]:col-span-2 lg:grid-cols-6 lg:[&>li]:col-span-2 lg:[&>li:nth-last-child(-n+2):nth-child(n+4)]:col-span-3"
+			>
 				{REGIONS.map((region, i) => (
 					<CardGridItem key={region.slug}>
 						<Card

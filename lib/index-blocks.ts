@@ -5,6 +5,8 @@
  * with its source, on the page it links to.
  */
 
+import type { IconName } from "@/components/icons/Icon";
+import { GESY_ANNUAL_CAP, LICENCE_FEE } from "./facts/health-transport";
 import {
 	eur,
 	RENT_MONTH_LABEL,
@@ -13,7 +15,17 @@ import {
 	type RentCity,
 	rentMedian,
 } from "./facts/rents";
-import { GESY_RATE, SI_EMPLOYEE_RATE } from "./facts/tax";
+import {
+	CORPORATE_TAX_RATE,
+	DNV_NET_MONTHLY_INCOME,
+	DNV_RENEWAL_MAX_YEARS,
+	GESY_RATE,
+	MEU1_FEE,
+	REDUCED_VAT_VALUE_CAP,
+	SI_EMPLOYEE_RATE,
+	VAT_REDUCED_RATE,
+	VAT_STANDARD_RATE,
+} from "./facts/tax";
 import { HOME_STAGES, type HomeAnswer, type HomeStep } from "./home-steps";
 
 export type IndexBlock<T> = {
@@ -55,13 +67,6 @@ export const TOOLS_ANSWERS: IndexBlock<HomeAnswer> = {
 		"Common questions, answered in one line. Each opens the tool that works it out for you.",
 	items: [
 		{
-			question: "What will a month cost?",
-			answer: "Pick a city",
-			detail: "Add your household and lifestyle, get a monthly budget",
-			source: `${RENT_SOURCE_NAME} rents, ${RENT_MONTH_LABEL}`,
-			href: "/tools/budget-builder/",
-		},
-		{
 			question: "How many days make me tax resident?",
 			answer: "183 days",
 			detail: "Or 60, under the 60-day rule",
@@ -76,13 +81,116 @@ export const TOOLS_ANSWERS: IndexBlock<HomeAnswer> = {
 			href: "/tools/social-insurance-calculator/",
 		},
 		{
-			question: "Which visa route is mine?",
-			answer: "2 questions",
-			detail: "EU registration, Digital Nomad Visa or residency by investment",
+			question: "What income does the Digital Nomad Visa need?",
+			answer: eur(DNV_NET_MONTHLY_INCOME),
+			detail: "Net a month, after tax and contributions",
 			source: "Migration Department",
 			href: "/tools/visa-pathway-finder/",
 		},
+		{
+			question: "How much VAT is on a new home?",
+			answer: pct(VAT_REDUCED_RATE),
+			detail: `On a main home, up to ${eur(REDUCED_VAT_VALUE_CAP)}; ${pct(VAT_STANDARD_RATE)} above`,
+			source: "Tax Department, Circular 11/2023",
+			href: "/tools/rent-vs-buy-calculator/",
+		},
 	],
+};
+
+/**
+ * /tools/ cards: one headline per tool. A figure (with a short label) where
+ * the tool page states one, from lib/facts or the page itself; otherwise a
+ * distinct icon. Keyed by tool href.
+ */
+export type ToolHeadline =
+	| { figure: string; label: string }
+	| { icon: IconName };
+
+export const TOOL_HEADLINES: Readonly<Record<string, ToolHeadline>> = {
+	// Property
+	"/tools/rent-vs-buy-calculator/": {
+		figure: `${pct(VAT_REDUCED_RATE)} VAT`,
+		label: `On a new main home, up to ${eur(REDUCED_VAT_VALUE_CAP)}`,
+	},
+	"/tools/mortgage-calculator/": { icon: "home" },
+	"/tools/rental-yield-calculator/": { icon: "budget" },
+	"/tools/development-comparison/": { icon: "building" },
+	"/tools/price-benchmarker/": { icon: "search" },
+	// Moving here
+	"/tools/city-comparison/": { icon: "map" },
+	"/tools/visa-pathway-finder/": {
+		figure: eur(DNV_NET_MONTHLY_INCOME),
+		label: "Net a month for the Digital Nomad Visa",
+	},
+	"/tools/country-comparison/": {
+		figure: "35%",
+		label: "Top income tax rate in Cyprus",
+	},
+	"/tools/relocation-checklist/": {
+		figure: "4 phases",
+		label: "From planning to settling in",
+	},
+	"/tools/tax-savings-calculator/": {
+		figure: "0%",
+		label: "SDC on dividends for a non-dom",
+	},
+	"/tools/relocation-cost-calculator/": { icon: "suitcase" },
+	"/tools/pet-import-checklist/": { icon: "heart" },
+	// Money and paperwork
+	"/tools/meu1-tracker/": {
+		figure: eur(MEU1_FEE),
+		label: "MEU1 application fee",
+	},
+	"/tools/tax-residency-tracker/": {
+		figure: "183 days",
+		label: "Or 60, under the 60-day rule",
+	},
+	"/tools/social-insurance-calculator/": {
+		figure: pct(SI_EMPLOYEE_RATE),
+		label: "Employee social insurance, 2026",
+	},
+	"/tools/banking-fee-comparison/": {
+		figure: "5 banks",
+		label: "Fees and features side by side",
+	},
+	"/tools/tax-filing-calendar/": { icon: "checklist" },
+	"/tools/double-tax-treaty-finder/": { icon: "legal" },
+	"/tools/sole-trader-vs-ltd/": {
+		figure: pct(CORPORATE_TAX_RATE),
+		label: "Corporate tax on Ltd profits",
+	},
+	"/tools/grants-finder/": { icon: "info" },
+	"/tools/visa-renewal-reminder/": {
+		figure: `${DNV_RENEWAL_MAX_YEARS} years`,
+		label: "Longest Digital Nomad Visa renewal",
+	},
+	"/tools/budget-builder/": { icon: "budget" },
+	// Health
+	"/tools/health-insurance-comparison/": {
+		figure: eur(GESY_ANNUAL_CAP),
+		label: "GeSY co-payment cap a year",
+	},
+	// Getting around
+	"/tools/drivers-licence-exchange/": {
+		figure: eur(LICENCE_FEE),
+		label: "Fee to exchange a licence",
+	},
+	"/tools/flight-connectivity/": { icon: "transport" },
+	// Community and leisure
+	"/tools/events-calendar/": { icon: "community" },
+	"/tools/weather-climate/": { figure: "340+", label: "Sunny days a year" },
+	// Home and bills
+	"/tools/isp-comparison/": {
+		figure: "4 providers",
+		label: "Cyta, Epic, Primetel, Cablenet",
+	},
+	"/tools/neighbourhood-explorer/": { icon: "pin" },
+	"/tools/rental-price-trends/": {
+		figure: rentMedian("Limassol", 2),
+		label: "Two-bed median asking rent, Limassol",
+	},
+	// Family and schools
+	"/tools/school-finder/": { icon: "school" },
 };
 
 const RENT_CITY: Record<string, RentCity> = {

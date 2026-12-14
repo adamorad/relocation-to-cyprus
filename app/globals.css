@@ -491,3 +491,16 @@ main :is(p, td) a:not([class*="rc-"]):hover {
   background-color: var(--color-sky);
   box-shadow: 0 0 0 4px var(--color-sky);
 }
+
+/* Round 5 */
+/* Inline prose links: 3px block padding lifts the hit area to about 24px
+   without changing line height. In the base layer so any py-* utility wins. */
+@layer base {
+  main :is(p, li, td) a:not([class*="flex"]):not([class*="block"]):not([class*="grid"]) {
+    padding-block: 3px;
+  }
+}
+main :is(p, td) a:not([class*="rc-"]):focus-visible {
+  text-decoration-thickness: 2px;
+  background-color: var(--color-sky);
+}

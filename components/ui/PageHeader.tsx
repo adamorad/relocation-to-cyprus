@@ -29,6 +29,9 @@ export type PageHeaderProps = {
 
 const TITLE =
 	"min-w-0 text-3xl font-extrabold leading-tight tracking-tight text-ink md:text-4xl";
+/** Hub bands: headline at least 3x the 16px body text on wide screens. */
+const BAND_TITLE =
+	"min-w-0 text-4xl font-extrabold leading-[1.05] tracking-tight text-ink md:text-5xl";
 
 /** Breadcrumb, eyebrow, H1, intro and actions with the same top spacing everywhere. */
 export function PageHeader({
@@ -67,11 +70,13 @@ export function PageHeader({
 						<div
 							className={`flex items-start justify-between gap-3 md:justify-start md:gap-5 ${eyebrow ? "mt-2" : ""}`}
 						>
-							<TitleTag className={TITLE}>{title}</TitleTag>
+							<TitleTag className={band ? BAND_TITLE : TITLE}>{title}</TitleTag>
 							<div className="shrink-0">{titleAction}</div>
 						</div>
 					) : (
-						<TitleTag className={`${TITLE} ${eyebrow ? "mt-2" : ""}`}>
+						<TitleTag
+							className={`${band ? BAND_TITLE : TITLE} ${eyebrow ? "mt-2" : ""}`}
+						>
 							{title}
 						</TitleTag>
 					)}

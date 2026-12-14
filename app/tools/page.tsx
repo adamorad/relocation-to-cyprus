@@ -3,10 +3,11 @@ import { AnswerList } from "@/components/home/AnswerList";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { TopicIndexClient } from "@/components/templates/TopicIndexClient";
 import { Callout } from "@/components/ui/Callout";
-import { TOOLS_ANSWERS } from "@/lib/index-blocks";
+import { TOOL_HEADLINES, TOOLS_ANSWERS } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { TOOLS } from "@/lib/tools-index";
 import { primaryTopic, toolSlug } from "@/lib/topic-map";
+import { topicImage } from "@/lib/topics";
 
 const title = "Practical tools";
 const description = `${TOOLS.length} free interactive tools for life in Cyprus: rent vs buy calculator, visa pathway finder, tax residency planner, social insurance calculator, banking fee comparison, and more.`;
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
 export default function ToolsIndexPage() {
 	return (
 		<HubTemplate
+			headerImage={topicImage("money-and-paperwork", 1067)}
 			header={{
 				breadcrumbs: [{ label: "Home", href: "/" }, { label: "Tools" }],
 				eyebrow: `${TOOLS.length} tools`,
@@ -54,12 +56,20 @@ export default function ToolsIndexPage() {
 				path="/tools/"
 				noun="tools"
 				variant="icon"
-				items={TOOLS.map((t) => ({
-					href: t.href,
-					title: t.title,
-					description: t.description,
-					topic: primaryTopic("tool", toolSlug(t.href)),
-				}))}
+				items={TOOLS.map((t) => {
+					const h = TOOL_HEADLINES[t.href];
+					return {
+						href: t.href,
+						title: t.title,
+						description: t.description,
+						topic: primaryTopic("tool", toolSlug(t.href)),
+						figure:
+							h && "figure" in h
+								? { value: h.figure, label: h.label }
+								: undefined,
+						icon: h && "icon" in h ? h.icon : undefined,
+					};
+				})}
 			/>
 		</HubTemplate>
 	);

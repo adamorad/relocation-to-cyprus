@@ -34,7 +34,7 @@ export type SiteImage = {
 };
 
 /** Topic spot illustration (transparent WebP) at /images/topics/{slug}-{w}.webp. */
-const topicImage = (slug: string, height: number): SiteImage => ({
+export const topicImage = (slug: string, height: number): SiteImage => ({
 	src: `/images/topics/${slug}-1600.webp`,
 	srcSmall: `/images/topics/${slug}-800.webp`,
 	width: 1600,

@@ -39,7 +39,7 @@ export function SourcesNote({
 							href={s.url}
 							target="_blank"
 							rel="noopener noreferrer"
-							className="text-primary-hover underline underline-offset-2 hover:text-ink"
+							className="rounded-sm text-primary-hover underline underline-offset-2 transition-colors hover:bg-sky hover:text-ink hover:decoration-2 focus-visible:bg-sky focus-visible:text-ink focus-visible:decoration-2"
 						>
 							{s.label}
 						</a>

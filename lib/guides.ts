@@ -290,7 +290,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "tax",
 		title: "Cyprus Expat Tax Guide 2026: Non-Dom Regime",
 		description:
-			"How Cyprus's tax system works for new residents — the famous non-domiciled rules, the tax-free income band, capital gains and crypto.",
+			"How Cyprus's tax system works for new residents: the famous non-domiciled rules, the tax-free income band, capital gains and crypto.",
 		sections: [
 			{
 				heading: "The headline: why Cyprus attracts tax migrants",
@@ -411,7 +411,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Moving to Cyprus With Pets: Import Rules 2026",
 		description:
-			"The exact requirements for bringing a dog or cat to Cyprus — covering EU passport holders, post-Brexit UK residents, and non-EU countries including Israel, the US and the UAE — with backwards-planning timelines so you don't miss a step.",
+			"Bringing a dog or cat to Cyprus: rules for EU passport holders, post-Brexit UK residents and non-EU countries (Israel, US, UAE), with step-by-step timelines.",
 		sections: [
 			{
 				heading: "Why Cyprus pet import is stricter than most EU entry",
@@ -560,7 +560,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "property",
 		title: "Short-Term to Long-Term Rental in Cyprus",
 		description:
-			"Standard lease terms, typical deposit amounts, what landlords require from foreign tenants, furnished versus unfurnished market realities, breaking a lease, and rent increase rules.",
+			"Standard lease terms, typical deposits, what landlords ask of foreign tenants, furnished versus unfurnished, breaking a lease, and rent increase rules.",
 		sections: [
 			{
 				heading: "How the long-term rental market actually works",
@@ -606,7 +606,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "immigration",
 		title: "Cyprus Digital Nomad Visa 2026: Requirements",
 		description:
-			"Cyprus digital nomad visa: €3,500/mo net income requirement, required documents, fees, processing time, application process, and renewal (one year, renewable for up to two more). Updated 2026.",
+			"Cyprus digital nomad visa 2026: €3,500/mo net income requirement, documents, fees, processing time, how to apply, and renewal (one year, plus up to two more).",
 		sections: [
 			{
 				heading: "Who qualifies for the Cyprus Digital Nomad Visa",
@@ -696,7 +696,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "immigration",
 		title: "Bringing Your Family to Cyprus: Reunification",
 		description:
-			"How the primary visa holder brings a spouse, children, and parents to Cyprus — documents by dependent type, income thresholds, processing timelines, and rights granted to dependents. Prices and rules change — verify with official Cyprus sources before acting.",
+			"How the primary visa holder brings a spouse, children and parents to Cyprus: documents by dependent type, income thresholds, timelines and dependents' rights.",
 		sections: [
 			{
 				heading: "The framework: which permit type determines the options",
@@ -781,7 +781,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "immigration",
 		title: "Cyprus Company Residency Permit: Full Guide",
 		description:
-			"Which visa categories require a Cyprus entity, minimum substance requirements, company formation steps, typical costs, and common pitfalls. Prices and rules change — verify with official Cyprus sources before acting.",
+			"Which visa categories require a Cyprus entity, minimum substance requirements, company formation steps, typical costs, and common pitfalls.",
 		sections: [
 			{
 				heading: "Which visa categories require a Cyprus company",
@@ -828,7 +828,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "property",
 		title: "Buying a New Development in Cyprus 2026",
 		description:
-			"The reservation process, off-plan payment stages and deposit protection, the contract of sale, VAT on new builds, the Land Registry deposit, title deed timelines and snagging. Prices and rules change: verify with official Cyprus sources before acting.",
+			"Reservation, off-plan payment stages and deposit protection, the contract of sale, VAT on new builds, Land Registry deposit, title deed timelines and snagging.",
 		sections: [
 			{
 				heading: "The reservation process",
@@ -889,7 +889,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "immigration",
 		title: "Work Permits for Non-EU Nationals in Cyprus",
 		description:
-			"How employment of non-EU nationals works in Cyprus: which authority handles which category, the employer-specific residence permit, and where to check current rules. Rules change: verify with the Migration Department.",
+			"How employment of non-EU nationals works in Cyprus: which authority handles which category, the employer-specific residence permit, and where to check rules.",
 		sections: [
 			{
 				heading: "Employer obligations and the quota system",
@@ -926,7 +926,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "immigration",
 		title: "Cyprus Citizenship by Naturalisation 2026",
 		description:
-			"What to check before applying for Cypriot citizenship by naturalisation: where the rules are set, form M127, and why older residence and language figures may be out of date. Verify with the Ministry of Interior.",
+			"Before applying for Cypriot citizenship by naturalisation: where the rules are set, form M127, and why older residence and language figures may be out of date.",
 		sections: [
 			{
 				heading: "How the residence requirement works",
@@ -964,7 +964,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "tax",
 		title: "Cyprus IP Box Regime: 3% Effective Tax on IP",
 		description:
-			"How Cyprus's IP Box works, which types of IP qualify, how the nexus fraction determines the effective rate, practical structuring considerations, and a worked example. Prices and rules change — verify with official Cyprus sources before acting.",
+			"How Cyprus's IP Box works, which IP qualifies, how the nexus fraction sets the effective rate, practical structuring considerations, and a worked example.",
 		sections: [
 			{
 				heading: "What the IP Box is and why Cyprus built it",
@@ -1003,7 +1003,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "tax",
 		title: "VAT Registration in Cyprus: Thresholds & OSS",
 		description:
-			"When you must register for VAT in Cyprus, how to register via TaxisNet, quarterly filing obligations, the VAT rules for new property, and how the EU OSS scheme works for e-commerce sellers. Prices and rules change — verify with official Cyprus sources before acting.",
+			"When to register for VAT in Cyprus, registering via TaxisNet, quarterly filing, VAT on new property, and how the EU OSS scheme works for e-commerce sellers.",
 		sections: [
 			{
 				heading: "The €15,600 threshold and when registration is mandatory",
@@ -1045,7 +1045,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "tax",
 		title: "Cryptocurrency Tax in Cyprus (2026): The 8% Rule",
 		description:
-			"From 1 January 2026, gains from disposing of crypto-assets in the Republic of Cyprus are taxed at 8% under new Article 20E of the Income Tax Law. What counts as a disposal, how losses work, what is excluded, and what is still unclear. Tax rules change; confirm with a Cyprus tax adviser.",
+			"From 1 January 2026, crypto disposal gains in Cyprus are taxed at 8% (Income Tax Law Article 20E): what counts as a disposal, losses, exclusions, open points.",
 		sections: [
 			{
 				heading: "The rule since 1 January 2026: 8% on crypto disposal gains",
@@ -1118,7 +1118,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "business",
 		title: "Cyprus Ltd vs Sole Trader vs Partnership",
 		description:
-			"A frank comparison of the main business structures available in Cyprus — formation costs, tax treatment, liability exposure, audit requirements, and when each makes sense for a relocating founder.",
+			"A frank comparison of Cyprus business structures: formation costs, tax treatment, liability, audit rules, and when each makes sense for a relocating founder.",
 		sections: [
 			{
 				heading: "The four structures available to a relocating founder",
@@ -1170,7 +1170,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "business",
 		title: "Hiring Employees in Cyprus 2026: Costs & Law",
 		description:
-			"What Cyprus employment law requires when you hire your first employee — contracts, minimum wage, social insurance, probation, and how to calculate redundancy. Prices and rules change — verify with official Cyprus sources before acting.",
+			"What Cyprus employment law requires when you hire your first employee: contracts, minimum wage, social insurance, probation, and how to calculate redundancy.",
 		sections: [
 			{
 				heading: "Employment contracts and minimum terms",
@@ -1208,7 +1208,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "immigration",
 		title: "Cyprus Innovative Company Permit: Tech Founder",
 		description:
-			"How non-EU tech founders can get a 2-year Cyprus residence permit through the Innovative Company scheme — income requirements, the business plan evaluation, and what happens if you are rejected. Prices and rules change — verify with official Cyprus sources before acting.",
+			"Non-EU tech founders' 2-year Cyprus residence permit via the Innovative Company scheme: income requirements, business plan evaluation, and if you are rejected.",
 		sections: [
 			{
 				heading: "Who the permit is designed for",
@@ -1257,7 +1257,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "business",
 		title: "Registering IP in Cyprus: Trademarks & Patents",
 		description:
-			"How to protect a brand, patent an invention, and understand software copyright in Cyprus — covering the Cyprus Trademark Registry, EUIPO, the European Patent Office, and the .cy domain registry. Prices and rules change — verify with official Cyprus sources before acting.",
+			"Protecting a brand, patenting an invention and software copyright in Cyprus: the Trademark Registry, EUIPO, the European Patent Office and the .cy registry.",
 		sections: [
 			{
 				heading: "Cyprus Trademark Registry — national registration",
@@ -1308,7 +1308,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "business",
 		title: "Trade Licence Requirements in Cyprus 2026",
 		description:
-			"Which business activities require a license before trading in Cyprus, which authority issues each one, and what the typical costs and timelines look like. Prices and rules change — verify with official Cyprus sources before acting.",
+			"Which business activities require a license before trading in Cyprus, which authority issues each one, and what the typical costs and timelines look like.",
 		sections: [
 			{
 				heading: "The Municipal Business License — the baseline requirement",
@@ -1340,7 +1340,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "family",
 		title: "Universities in Cyprus: Guide for Students",
 		description:
-			"The public and private universities in Cyprus, fees for EU and non-EU students, English-medium programmes, degree recognition, and why some expat families factor university proximity into their relocation decision.",
+			"Cyprus's public and private universities, fees for EU and non-EU students, English-medium programmes, degree recognition, and why families weigh proximity.",
 		sections: [
 			{
 				heading: "The university landscape — public and private",
@@ -1382,7 +1382,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "family",
 		title: "Registering Your Child in Cyprus: School & ARC",
 		description:
-			"The documents and steps to register a child born in Cyprus or arriving as part of a relocating family — birth registration, ARC for minors, school enrollment paperwork, and the GeSY children's healthcare card. Prices and rules change — verify with official Cyprus sources before acting.",
+			"Registering a child born in Cyprus or arriving with a relocating family: birth registration, ARC for minors, school enrollment, and the GeSY children's card.",
 		sections: [
 			{
 				heading: "Birth registration for children born in Cyprus",
@@ -1413,7 +1413,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "family",
 		title: "Special Educational Needs in Cyprus: SEN Guide",
 		description:
-			"What SEN provision actually looks like in Cyprus public and private schools, how to request an assessment, the role of the Educational Support and Evaluation Service, and where to find English-speaking therapists.",
+			"SEN provision in Cyprus public and private schools, requesting an assessment, the Educational Support and Evaluation Service, and English-speaking therapists.",
 		sections: [
 			{
 				heading: "SEN in the public school system",
@@ -1470,7 +1470,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		title:
 			"Maternity and Paternity Rights in Cyprus — What Employed Parents Are Entitled To",
 		description:
-			"What employed and self-employed parents in Cyprus are actually entitled to — maternity leave duration, benefit rates, paternity leave, parental leave, and how Social Insurance calculates the payments. Prices and rules change — verify with official Cyprus sources before acting.",
+			"What employed and self-employed parents in Cyprus are entitled to: maternity leave, benefit rates, paternity and parental leave, and how Social Insurance pays.",
 		sections: [
 			{
 				heading: "Maternity leave: the 22-week structure",
@@ -1781,7 +1781,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "environment",
 		title: "Air Quality & Allergens in Cyprus: Expat Guide",
 		description:
-			"Saharan dust events, pollen seasons, wildfire smoke, where to find AQI data, and practical steps for relocators who suffer from hay fever or respiratory conditions.",
+			"Saharan dust, pollen seasons, wildfire smoke, where to find AQI data, and practical steps for relocators who suffer from hay fever or respiratory conditions.",
 		sections: [
 			{
 				heading: "Cyprus's overall air quality baseline",
@@ -1814,7 +1814,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "transport",
 		title: "Converting Your Driving Licence in Cyprus",
 		description:
-			"EU licences, reciprocal-agreement countries, non-reciprocal countries that require a test, documents required, Traffic Department offices, timeline, and cost. Prices and rules change — verify with official Cyprus sources before acting.",
+			"EU licences, reciprocal-agreement countries, non-reciprocal countries that require a test, documents required, Traffic Department offices, timeline, and cost.",
 		sections: [
 			{
 				heading: "EU licences: no exchange required",
@@ -1845,7 +1845,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "transport",
 		title: "Importing and Registering a Car in Cyprus",
 		description:
-			"What it actually costs to bring your car to Cyprus — customs duties, registration tax, KTEO roadworthiness testing, and an honest verdict on whether importing beats buying locally. Prices and rules change — verify with official Cyprus sources before acting.",
+			"What it actually costs to bring your car to Cyprus: customs duties, registration tax, KTEO roadworthiness testing, and whether importing beats buying locally.",
 		sections: [
 			{
 				heading: "Customs duty: EU vs non-EU origin",
@@ -2005,7 +2005,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "transport",
 		title: "Driving in Cyprus: Road Safety & Culture Guide",
 		description:
-			"Everything you need to know before driving in Cyprus — left-hand traffic, speed limits, camera locations, accident procedures, and an honest assessment of local driving culture.",
+			"What to know before driving in Cyprus: left-hand traffic, speed limits, camera locations, accident procedures, and an honest look at local driving culture.",
 		sections: [
 			{
 				heading: "Left-hand traffic: the British colonial legacy",
@@ -2036,7 +2036,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Learning Greek in Cyprus: Schools & Resources",
 		description:
-			"A frank guide to Cypriot dialect vs Standard Modern Greek, which one to learn, how much you actually need day-to-day, and the best schools and apps for learning while living in Cyprus.",
+			"Cypriot dialect vs Standard Modern Greek: which to learn, how much you need day-to-day, and the best schools and apps for learning while living in Cyprus.",
 		sections: [
 			{
 				heading:
@@ -2069,7 +2069,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Cypriot Culture & Social Etiquette Guide",
 		description:
-			"Filoxenia, name days, Orthodox holidays, the kafeneion as a social institution, tipping norms, and the practical cultural knowledge that helps newcomers build real relationships in Cyprus.",
+			"Filoxenia, name days, Orthodox holidays, the kafeneion, tipping norms, and the cultural knowledge that helps newcomers build real relationships in Cyprus.",
 		sections: [
 			{
 				heading: "Filoxenia: take the coffee, eat the food",
@@ -2100,7 +2100,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Hiking in Cyprus: Troodos, Akamas & Coastal Trails",
 		description:
-			"A practical guide to the best hiking in Cyprus — from the Troodos mountain circuit trails to the Akamas Peninsula and coastal paths — with difficulty ratings, trailhead logistics, and seasonal advice.",
+			"The best hiking in Cyprus, from Troodos circuit trails to the Akamas Peninsula and coastal paths, with difficulty ratings, trailhead logistics, seasonal advice.",
 		sections: [
 			{
 				heading:
@@ -2132,7 +2132,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Cyprus Beach Guide — Best Beaches by District",
 		description:
-			"A district-by-district guide to Cyprus's best beaches — from Limassol and Paphos to Larnaca, Ayia Napa, and Protaras — with crowd levels, facilities, Blue Flag status, and who each beach suits best.",
+			"Cyprus's best beaches by district, from Limassol and Paphos to Larnaca, Ayia Napa and Protaras: crowds, facilities, Blue Flag status and who each beach suits.",
 		sections: [
 			{
 				heading: "Limassol beaches: Lady's Mile, Governor's Beach, and Amathus",
@@ -2244,7 +2244,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Cypriot Food Culture: Eating Like a Local",
 		description:
-			"What to order, how to eat it, where to find it, and the food customs that define Cypriot dining — from meze to kafeneion to seasonal produce.",
+			"What to order, how to eat it, where to find it, and the food customs that define Cypriot dining, from meze to kafeneion to seasonal produce.",
 		sections: [
 			{
 				heading: "Meze: the Cypriot way of eating",
@@ -2275,7 +2275,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Coffee Culture in Cyprus: Freddo & Third Wave",
 		description:
-			"From Cypriot mud coffee to iced freddo espresso to the specialty third-wave scene in Limassol — how coffee works in Cyprus and where to find the best cup.",
+			"From Cypriot mud coffee to iced freddo espresso and the specialty third-wave scene in Limassol: how coffee works in Cyprus and where to find the best cup.",
 		sections: [
 			{
 				heading: "Cypriot coffee: what to order and how",
@@ -2323,7 +2323,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Finding International Ingredients in Cyprus",
 		description:
-			"Where to find international cooking ingredients in Cyprus — from Asian and Indian spices to Middle Eastern staples and online delivery — plus what is genuinely abundant and cheap locally.",
+			"Where to find international cooking ingredients in Cyprus, from Asian and Indian spices to Middle Eastern staples and delivery, plus what is abundant locally.",
 		sections: [
 			{
 				heading: "What is abundantly local and excellent",
@@ -2354,7 +2354,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Booking Restaurants in Cyprus: How It Works",
 		description:
-			"How to book restaurants in Cyprus, when you actually need to book versus walk in, which platforms work, and the social customs around dining that new residents often get wrong.",
+			"How to book restaurants in Cyprus, when you need to book versus walk in, which platforms work, and the dining customs new residents often get wrong.",
 		sections: [
 			{
 				heading: "Peak season vs shoulder season: when booking is mandatory",
@@ -2392,7 +2392,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Cyprus Utilities Setup 2026: Electricity & Water",
 		description:
-			"How to connect EAC electricity, water, broadband (Cyta, Cablenet, Epic, Primetel), and LPG gas after moving into a Cyprus home. Realistic timelines, 2026 costs, and the documents each utility requires.",
+			"Connecting EAC electricity, water, broadband (Cyta, Cablenet, Epic, Primetel) and LPG gas in a Cyprus home: realistic timelines, 2026 costs, documents needed.",
 		sections: [
 			{
 				heading: "EAC electricity: connection process and costs",
@@ -2424,7 +2424,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "environment",
 		title: "Solar Panels in Cyprus: Self-Consumption Rules & Costs",
 		description:
-			"Why Cyprus is a strong country for solar power, how home solar connects to the grid since net metering was replaced in 2026, and how to navigate the EAC connection process.",
+			"Why Cyprus is strong for solar power, how home solar connects to the grid since net metering was replaced in 2026, and how to navigate the EAC connection.",
 		sources: [
 			{
 				label:
@@ -2472,7 +2472,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "environment",
 		title: "Water Quality & Scarcity in Cyprus: Key Facts",
 		description:
-			"Tap water safety, the desalination infrastructure that underpins Cyprus's water supply, seasonal pressure issues, filtration options, and practical conservation tips for households and gardens.",
+			"Tap water safety, the desalination behind Cyprus's water supply, seasonal pressure issues, filtration options, and conservation tips for households and gardens.",
 		sections: [
 			{
 				heading: "Is tap water safe to drink?",
@@ -2503,7 +2503,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "environment",
 		title: "Recycling in Cyprus: Green Dot Bins, Collection Days, Glass",
 		description:
-			"Green Dot recycling in Cyprus: what goes in the blue bin, how to find your collection day, where glass goes, and Green Point drop-offs for bulky items and electronics.",
+			"Green Dot recycling in Cyprus: what goes in the blue bin, your collection day, where glass goes, and Green Point drop-offs for bulky items and electronics.",
 		sections: [
 			{
 				heading: "Kerbside bins: what goes where",
@@ -2599,7 +2599,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "environment",
 		title: "Wildfire Risk in Cyprus: How to Prepare",
 		description:
-			"Which areas of Cyprus face genuine wildfire exposure, when the fire season runs, how to receive CY-Alert emergency alerts, and practical steps to prepare your property and evacuation routes.",
+			"Which areas of Cyprus face real wildfire exposure, when fire season runs, how to get CY-Alert emergency alerts, and preparing your property and escape routes.",
 		sections: [
 			{
 				heading: "Where the risk is real — and where it is not",
@@ -2879,7 +2879,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Cyprus vs Portugal for Relocation 2026",
 		description:
-			"Cyprus and Portugal are the two go-to EU relocation destinations for non-EU buyers. Compared head-to-head: visas, taxes, cost of living, climate, property markets, schools.",
+			"Cyprus and Portugal, the two go-to EU relocation picks for non-EU buyers, compared head-to-head: visas, taxes, cost of living, climate, property, schools.",
 		sections: [
 			{
 				heading: "Why people compare these two",
@@ -3025,7 +3025,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "property",
 		title: "Property (Real Estate) Lawyer in Cyprus: Fees and Red Flags",
 		description:
-			"What a Cyprus property lawyer does that your estate agent does not, typical fees (often 1% to 1.5% plus VAT), how to find a licensed one, and the red flags that cost buyers money.",
+			"What a Cyprus property lawyer does that your agent does not, typical fees (often 1% to 1.5% plus VAT), finding a licensed one, and red flags that cost buyers.",
 		sections: [
 			{
 				heading: "Why a property lawyer is not optional in Cyprus",
@@ -3084,7 +3084,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "lifestyle",
 		title: "Best Places to Live in Cyprus 2026: City Guide",
 		description:
-			"Which city to choose when moving to Cyprus — how Limassol, Paphos, Larnaca, and Ayia Napa differ on cost, pace of life, expat community, connectivity, and property availability. Including which city suits remote workers, families, retirees, and property investors.",
+			"Limassol, Paphos, Larnaca or Ayia Napa: cost, pace, expat community, connectivity and property, and which suits remote workers, families, retirees, investors.",
 		sections: [
 			{
 				heading: "How to choose: the four factors that actually matter",
@@ -3153,7 +3153,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 			},],
 		category: "lifestyle",
 		title: "Retiring in Cyprus 2026: Full Expat Guide",
-		description: `Everything retirees need to know about moving to Cyprus: how pension income is taxed (flat 5% after the first ${eur(FOREIGN_PENSION_THRESHOLD)}), which residency route applies, how GeSY public healthcare compares to private insurance, and what a comfortable retirement in Cyprus actually costs per month.`,
+		description: `Retiring to Cyprus: how pension income is taxed (flat 5% after the first ${eur(FOREIGN_PENSION_THRESHOLD)}), which residency route applies, GeSY vs private healthcare, monthly costs.`,
 		sections: [
 			{
 				heading: "Why Cyprus works for retirees",
@@ -3230,7 +3230,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "immigration",
 		title: "Moving to Cyprus from the UK After Brexit: 2026 Guide",
 		description:
-			"Practical guide for UK nationals relocating to Cyprus after Brexit: which visa route applies (Visitor permit, Digital Nomad, or Permanent Residency), how UK pension and employment income is taxed in Cyprus, the UK-Cyprus double taxation treaty, and what UK buyers need to know about property purchase.",
+			"UK nationals moving to Cyprus after Brexit: visa routes (Visitor permit, Digital Nomad, Permanent Residency), tax on UK pensions and pay, the treaty, property.",
 		sections: [
 			{
 				heading: "Post-Brexit: what changed for UK nationals in Cyprus",
@@ -3318,7 +3318,7 @@ export const GUIDES: ReadonlyArray<GuideInfo> = [
 		category: "business",
 		title: "Cyprus Company Formation 2026: Ltd Registration",
 		description:
-			"Step-by-step guide to forming a Cyprus private limited company — the registration process at the Registrar of Companies, typical costs (€1,500–€3,000 via a service provider), minimum requirements, tax registration, and when a Cyprus Ltd is and isn't worth the overhead.",
+			"Forming a Cyprus private limited company: Registrar of Companies steps, typical costs (€1,500–€3,000 via a provider), minimum requirements, tax registration.",
 		sections: [
 			{
 				heading: "Why form a Cyprus company",

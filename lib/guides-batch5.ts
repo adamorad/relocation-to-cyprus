@@ -31,7 +31,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "business",
 		title: "Employee Rights in Cyprus (2026 Guide)",
 		description:
-			"Minimum wage, annual leave, notice periods, social insurance and the 13th salary — a plain-English guide to Cyprus employment law for expats.",
+			"Minimum wage, annual leave, notice periods, social insurance and the 13th salary: a plain-English guide to Cyprus employment law for expats.",
 		sections: [
 			{
 				heading: "Your Employment Contract and Minimum Terms",
@@ -254,7 +254,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "property",
 		title: "Finding a Tradesperson in Cyprus: Licences, Checks and Quotes",
 		description:
-			"Which trades need a licence in Cyprus, how to check an electrician, air conditioning or gas installer before you hire, how to handle quotes and payment, and where to complain.",
+			"Which trades need a licence in Cyprus, checking an electrician, air conditioning or gas installer before you hire, quotes and payment, and where to complain.",
 		sections: [
 			{
 				heading: "Who Needs a Licence",
@@ -330,7 +330,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "lifestyle",
 		title: "Expats in Larnaca: Groups, Clubs and an English Church",
 		description:
-			"How many foreigners live in Larnaca, the online groups to join first, clubs that welcome newcomers every week, the English-language Anglican church and where to find services.",
+			"How many foreigners live in Larnaca, online groups to join first, clubs that welcome newcomers, the English-language Anglican church and where to find services.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -426,7 +426,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "healthcare",
 		title: "English-Speaking Therapists in Cyprus: How to Find and Check One",
 		description:
-			"Where to find an English-speaking psychologist or therapist in Cyprus, how to check they are registered, what GeSY covers, public mental health services and who to call in a crisis.",
+			"Finding an English-speaking psychologist or therapist in Cyprus, checking registration, what GeSY covers, public mental health services and crisis contacts.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -546,7 +546,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "lifestyle",
 		title: "Cyprus WhatsApp and Telegram Expat Groups: Which Ones Are Real",
 		description:
-			"The biggest Telegram groups for expats in Cyprus with checked member counts, groups by city, housing and job channels, how to find WhatsApp groups and how to avoid rental scams.",
+			"The biggest Telegram groups for Cyprus expats with checked member counts, groups by city, housing and job channels, WhatsApp groups and avoiding rental scams.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -658,7 +658,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "lifestyle",
 		title: "Best Internet Providers in Cyprus 2026: Cyta vs Epic vs Cablenet vs Primetel",
 		description:
-			"Cyta, Epic, Cablenet and Primetel compared with prices checked on their own sites in December 2026: fibre and cable speeds, contracts, installation fees, support numbers and how to check which one reaches your address.",
+			"Cyta, Epic, Cablenet and Primetel compared, prices checked on their sites in December 2026: speeds, contracts, installation fees, support numbers and coverage.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -766,7 +766,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "healthcare",
 		title: "Dental Insurance in Cyprus 2026: What GeSY and Private Plans Cover",
 		description:
-			"Does GeSY pay for dentists in Cyprus? What the dental cover in Universal Life, Cosmos and Bupa plans actually includes, the waiting periods, the limits and what some plans exclude.",
+			"Does GeSY pay for dentists in Cyprus? What dental cover in Universal Life, Cosmos and Bupa plans includes, waiting periods, limits and what some plans exclude.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -886,7 +886,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "lifestyle",
 		title: "Best Mobile Providers and SIM Plans in Cyprus 2026: Cyta, Epic, Cablenet, Primetel",
 		description:
-			"Cyta, Epic, Cablenet and Primetel mobile plans and prepaid SIMs compared with prices, contracts and fees read on their own sites in December 2026, plus what ID you need.",
+			"Cyta, Epic, Cablenet and Primetel mobile plans and prepaid SIMs compared: prices, contracts and fees read on their sites in December 2026, plus the ID you need.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -1002,7 +1002,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "tax",
 		title: "Cyprus Tax Deadlines 2026 and 2027: Return, Provisional Tax, GHS and Special Defence Contribution",
 		description:
-			"Cyprus tax deadlines for the end of 2026 and 2027, taken from the Tax Department's own calendar and pages: the 2025 return, provisional tax, GHS, Special Defence Contribution, PAYE and VAT.",
+			"Cyprus tax deadlines for late 2026 and 2027 from the Tax Department calendar: the 2025 return, provisional tax, GHS, Special Defence Contribution, PAYE and VAT.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -1126,7 +1126,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "property",
 		title: "Property Management in Cyprus 2026: What Managers Do, What They Charge and What to Check",
 		description:
-			"Property management in Cyprus: what managers do, the fees companies publish (10% to 25% for holiday lets), registration checks, contract terms, and Limassol and Larnaca notes.",
+			"Property management in Cyprus: what managers do, published fees (10% to 25% for holiday lets), registration checks, contract terms, Limassol and Larnaca notes.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -1222,7 +1222,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "lifestyle",
 		title: "Halal and Kosher Food in Cyprus 2026: What the Venues Say and What to Ask",
 		description:
-			"Halal and kosher food in Cyprus: the kosher restaurants and grocery Chabad of Limassol lists and who supervises them, which halal venues say so themselves, and what to ask before you eat.",
+			"Halal and kosher food in Cyprus: kosher restaurants and grocery listed by Chabad of Limassol and who supervises them, self-declared halal venues, what to ask.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -1326,7 +1326,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "family",
 		title: "Kids Camps and After-School Activities in Cyprus: Free Summer Schools, Camps and Costs",
 		description:
-			"Kids camps and after-school options in Cyprus: free public summer schools, school-run and club camps with 2026 prices, all-day schools and municipal Open School fees, and what to ask before you book.",
+			"Kids camps and after-school options in Cyprus: free public summer schools, school and club camps with 2026 prices, all-day schools and Open School fees.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -1433,7 +1433,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "family",
 		title: "Nurseries and Pre-School in Cyprus: Age Rules, Fees and Subsidies",
 		description:
-			"Nurseries and pre-school in Cyprus: the enrolment age for 2026-2027, free public pre-primary registration, how day nurseries are licensed, 2026-2027 private kindergarten fees and the fee subsidies.",
+			"Nurseries and pre-school in Cyprus: 2026-2027 enrolment age, free public pre-primary registration, nursery licensing, private kindergarten fees and subsidies.",
 		sections: [
 			{
 				heading: "Short Answer",
@@ -1517,7 +1517,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		category: "immigration",
 		title: "Moving to Cyprus Checklist: What to Do Before You Leave",
 		description:
-			"A moving to Cyprus checklist for the months before you leave: choose a residency route, gather and translate documents, plan schools, pets, a car and money, with links to the full guide for each step.",
+			"A moving to Cyprus checklist for the months before you leave: residency route, documents and translations, schools, pets, car and money, with a guide per step.",
 		sections: [
 			{
 				heading: "Short Answer",

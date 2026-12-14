@@ -24,7 +24,7 @@ export const GUIDES_BATCH2: GuideInfo[] = [
 		category: "property",
 		title: "Cyprus Mortgages for Foreigners: 2026 Guide",
 		description:
-			"Can foreigners get a Cyprus mortgage? Yes — which banks lend to non-residents, deposit requirements, rate ranges, and the total buying costs to budget for.",
+			"Can foreigners get a Cyprus mortgage? Yes. Which banks lend to non-residents, deposit requirements, rate ranges, and the total buying costs to budget for.",
 		sections: [
 			{
 				heading: "Can Foreigners and Non-Residents Get a Cyprus Mortgage?",
@@ -151,7 +151,7 @@ export const GUIDES_BATCH2: GuideInfo[] = [
 		category: "property",
 		title: "Airbnb & Short-Term Rentals in Cyprus 2026",
 		description:
-			"Cyprus Airbnb registration, tax, and short-term rental law for 2026 — the Deputy Ministry licence, 9% VAT, the SDC abolition, and the penalties for skipping it.",
+			"Cyprus Airbnb registration, tax, and short-term rental law for 2026: the Deputy Ministry licence, 9% VAT, the SDC abolition, and the penalties for skipping it.",
 		sections: [
 			{
 				heading: "Is Airbnb Legal in Cyprus?",

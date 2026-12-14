@@ -17,8 +17,8 @@ export function CookieConsentManager({
 }) {
 	const [consent, setConsent] = useState<Consent>(null);
 	const [visible, setVisible] = useState(false);
-	// Desktop only: after ~400px of scrolling without a choice the card folds
-	// into a small "Cookies" pill that reopens it.
+	// After scrolling without a choice (~120px on phones, ~400px on desktop)
+	// the bar folds into a small "Cookies" pill that reopens it.
 	const [collapsed, setCollapsed] = useState(false);
 
 	useEffect(() => {
@@ -30,8 +30,9 @@ export function CookieConsentManager({
 	useEffect(() => {
 		if (!visible || collapsed) return;
 		const start = window.scrollY;
+		const limit = window.matchMedia("(min-width: 768px)").matches ? 400 : 120;
 		const onScroll = () => {
-			if (Math.abs(window.scrollY - start) > 400) setCollapsed(true);
+			if (Math.abs(window.scrollY - start) > limit) setCollapsed(true);
 		};
 		window.addEventListener("scroll", onScroll, { passive: true });
 		return () => window.removeEventListener("scroll", onScroll);
@@ -88,7 +89,7 @@ fbq('init','${pixelId}');fbq('track','PageView');`}
 					data-pagefind-ignore
 					onClick={() => setCollapsed(false)}
 					aria-label="Cookie settings"
-					className="fixed bottom-4 right-4 z-50 hidden min-h-11 items-center rounded-full border border-white/20 bg-ink px-4 text-xs font-semibold text-white shadow-[0_6px_16px_rgb(11_33_69/24%)] transition-colors hover:bg-primary-hover focus-visible:bg-primary-hover md:inline-flex"
+					className="fixed bottom-4 right-4 z-50 inline-flex min-h-11 items-center rounded-full border border-white/20 bg-ink px-4 text-xs font-semibold text-white shadow-[0_6px_16px_rgb(11_33_69/24%)] transition-colors hover:bg-primary-hover focus-visible:bg-primary-hover"
 				>
 					Cookies
 				</button>
@@ -97,7 +98,7 @@ fbq('init','${pixelId}');fbq('track','PageView');`}
 				<section
 					data-pagefind-ignore
 					aria-label="Cookie consent"
-					className={`fixed bottom-0 left-0 right-0 z-50 border-t border-white/15 bg-ink px-3 py-1.5 md:bottom-4 md:left-auto md:right-4 md:w-full md:max-w-[340px] md:rounded-card md:border md:px-3 md:py-2 md:shadow-[0_8px_24px_rgb(11_33_69/24%)] ${collapsed ? "md:hidden" : ""}`}
+					className={`fixed bottom-0 left-0 right-0 z-50 border-t border-white/15 bg-ink px-3 py-1.5 md:bottom-4 md:left-auto md:right-4 md:w-full md:max-w-[340px] md:rounded-card md:border md:px-3 md:py-2 md:shadow-[0_8px_24px_rgb(11_33_69/24%)] ${collapsed ? "hidden" : ""}`}
 				>
 					<div className="flex items-center gap-2">
 						<p className="min-w-0 flex-1 text-xs leading-tight text-white/85">

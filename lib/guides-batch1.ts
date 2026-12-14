@@ -23,7 +23,7 @@ export const GUIDES_BATCH1: GuideInfo[] = [
 		category: "immigration",
 		title: "Cyprus Yellow Slip (MEU1): 2026 Complete Guide",
 		description:
-			"Everything EU citizens need to register for the Cyprus yellow slip (MEU1) in 2026: documents, appointment booking, fees, and what UK nationals should know about biometric cards.",
+			"EU citizens' guide to the Cyprus yellow slip (MEU1) in 2026: documents, appointment booking, fees, and biometric cards for UK nationals.",
 		sections: [
 			{
 				heading: "What the Yellow Slip Is and Why You Need It",

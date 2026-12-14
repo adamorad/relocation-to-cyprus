@@ -37,7 +37,7 @@ export function HubTemplate({
 	return (
 		<TemplateMain {...main}>
 			{headerImage ? (
-				<div className="relative">
+				<div className="relative xl:[&>header]:min-h-[400px] xl:[&_header_.max-w-3xl]:max-w-2xl">
 					<PageHeader
 						variant="band"
 						{...header}
@@ -80,7 +80,7 @@ function HeaderArt({ image }: { image: SiteImage }) {
 			height={Math.round(image.height / 2)}
 			loading="lazy"
 			decoding="async"
-			className="pointer-events-none h-auto w-48 object-contain sm:w-56 xl:absolute xl:bottom-8 xl:right-[max(2rem,calc((100%_-_1280px)/2_+_2rem))] xl:max-h-[calc(100%_-_3rem)] xl:w-[280px]"
+			className="pointer-events-none h-auto w-48 object-contain sm:w-56 xl:absolute xl:bottom-8 xl:right-[max(2rem,calc((100%_-_1280px)/2_+_2rem))] xl:max-h-[calc(100%_-_3rem)] xl:w-[520px]"
 		/>
 	);
 }
