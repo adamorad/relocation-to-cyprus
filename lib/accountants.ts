@@ -231,7 +231,7 @@ export const ACCOUNTANTS: ReadonlyArray<Accountant> = [
     address: "16 Charalampou Kalaitzi, 2015 Nicosia, Cyprus",
     phone: "+357 22 424050",
     website: "https://doviandi.com",
-    specializations: [],
+    specializations: ["corporate", "non-dom", "expat-individual", "tax"],
   },
 ];
 
