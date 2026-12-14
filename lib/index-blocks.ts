@@ -131,7 +131,7 @@ export const TOOL_HEADLINES: Readonly<Record<string, ToolHeadline>> = {
 	// Moving here
 	"/tools/city-comparison/": {
 		figure: "10 metrics",
-		label: "Across four cities",
+		label: "Limassol, Paphos, Larnaca, Ayia Napa",
 	},
 	"/tools/visa-pathway-finder/": {
 		figure: eur(DNV_NET_MONTHLY_INCOME),

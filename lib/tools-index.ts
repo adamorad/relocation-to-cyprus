@@ -23,7 +23,7 @@ export const TOOLS: ReadonlyArray<ToolEntry> = [
 		description:
 			"Side-by-side comparison of Limassol, Paphos, Larnaca, and Ayia Napa across 10 metrics including rent, property prices, schools, nightlife, and cost of living.",
 		summary:
-			"Four cities side by side on rent, schools and costs.",
+			"Four coastal cities side by side on rent and costs.",
 		category: "Location & Living",
 	},
 	{
