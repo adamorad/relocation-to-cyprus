@@ -100,7 +100,9 @@ export function PageHeader({
 						) : null}
 					</div>
 					{aside ? (
-						<div className={`mt-6 lg:shrink-0 ${asideWidth}`}>{aside}</div>
+						<div className={`mt-6 lg:ml-auto lg:shrink-0 ${asideWidth}`}>
+							{aside}
+						</div>
 					) : null}
 				</div>
 			</Wrap>

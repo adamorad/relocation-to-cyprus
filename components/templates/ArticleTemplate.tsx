@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { SectionSpy } from "@/components/SectionSpy";
 import { Callout } from "@/components/ui/Callout";
 import { Container } from "@/components/ui/Container";
 import { PageHeader, type PageHeaderProps } from "@/components/ui/PageHeader";
@@ -63,7 +64,7 @@ export function ArticleTemplate({
 				<div
 					className={
 						hasToc
-							? "lg:grid lg:grid-cols-[minmax(0,720px)_240px] lg:justify-center lg:gap-x-12 lg:[grid-template-areas:'header_toc'_'body_toc']"
+							? "lg:grid lg:grid-cols-[minmax(0,720px)_300px] lg:justify-between lg:gap-x-12 lg:[grid-template-areas:'header_toc'_'body_toc']"
 							: undefined
 					}
 				>
@@ -124,13 +125,14 @@ export function ArticleTemplate({
 										</span>
 										<a
 											href={`#${t.id}`}
-											className="-mr-2 inline-flex justify-self-start lg:-ml-2 min-h-11 items-center rounded-md px-2 py-1 text-primary-hover underline decoration-1 underline-offset-2 transition-colors hover:bg-white hover:text-ink hover:decoration-2 hover:shadow-[inset_3px_0_0_var(--color-primary)] focus-visible:bg-white focus-visible:decoration-2 lg:min-h-8"
+											className="rc-toc-link -mr-2 inline-flex justify-self-start lg:-ml-2 min-h-11 items-center rounded-md px-2 py-1 text-primary-hover underline decoration-1 underline-offset-2 transition-colors hover:bg-white hover:text-ink hover:decoration-2 hover:shadow-[inset_3px_0_0_var(--color-primary)] focus-visible:bg-white focus-visible:decoration-2 lg:min-h-8"
 										>
 											{t.label}
 										</a>
 									</li>
 								))}
 							</ol>
+							<SectionSpy navLabel={tocLabel} />
 						</nav>
 					) : null}
 

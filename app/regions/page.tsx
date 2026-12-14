@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { HeaderFigures } from "@/components/templates/HeaderFigures";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
-import { CITY_FIGURES } from "@/lib/index-blocks";
+import { CITY_FIGURES, HUB_START_LINKS } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { REGIONS } from "@/lib/regions";
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
 export default function RegionsIndexPage() {
 	return (
 		<HubTemplate
+			links={HUB_START_LINKS.cities}
 			figures={
 				<HeaderFigures
 					title={CITY_FIGURES.title}

@@ -116,8 +116,10 @@ export default function ExplorePage() {
 								<ul>
 									{group.items.map((item) => (
 										<li key={item.href} className="border-t border-line">
+											{/* No viewport prefetch: ~60 list links would each fetch a page payload while a phone scrolls. */}
 											<Link
 												href={item.href}
+												prefetch={false}
 												className="rc-explore-link -mx-1.5 flex min-h-11 items-center rounded px-1.5 text-[15px] text-ink lg:min-h-[30px] lg:text-sm"
 											>
 												{item.name}

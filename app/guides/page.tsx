@@ -8,7 +8,7 @@ import {
 import { HeaderFigures } from "@/components/templates/HeaderFigures";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { GUIDES } from "@/lib/guides";
-import { GUIDES_START, stepTag } from "@/lib/index-blocks";
+import { GUIDES_START, HUB_START_LINKS, stepTag } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { primaryTopic } from "@/lib/topic-map";
 
@@ -42,6 +42,7 @@ const MOST = Math.max(...GROUPS.map((g) => g.rows.length));
 export default function GuidesPage() {
 	return (
 		<HubTemplate
+			links={HUB_START_LINKS.guides}
 			figures={
 				<HeaderFigures
 					title="Guides by topic"

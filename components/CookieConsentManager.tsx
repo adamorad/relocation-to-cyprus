@@ -60,6 +60,14 @@ export function CookieConsentManager({
 		return () => window.removeEventListener("scroll", onScroll);
 	}, [visible, collapsed, waiting]);
 
+	// While the bar shows, the page gets matching bottom padding (globals.css)
+	// so the bar never covers the last lines of content.
+	const showing = visible && !collapsed && !waiting;
+	useEffect(() => {
+		document.documentElement.classList.toggle("rc-cookie-open", showing);
+		return () => document.documentElement.classList.remove("rc-cookie-open");
+	}, [showing]);
+
 	const accept = () => {
 		localStorage.setItem(STORAGE_KEY, "accepted");
 		setConsent("accepted");
@@ -109,10 +117,10 @@ fbq('init','${pixelId}');fbq('track','PageView');`}
 				<section
 					data-pagefind-ignore
 					aria-label="Cookie consent"
-					className={`fixed bottom-0 left-0 right-0 z-50 border-t border-white/15 bg-ink px-3 py-1.5 md:bottom-4 md:left-auto md:right-4 md:w-full md:max-w-[340px] md:rounded-card md:border md:px-3 md:py-2 md:shadow-[0_8px_24px_rgb(11_33_69/24%)] ${collapsed || waiting ? "hidden" : ""}`}
+					className={`rc-cookie-bar fixed bottom-0 left-0 right-0 z-50 border-t border-white/15 bg-ink ${collapsed || waiting ? "hidden" : ""}`}
 				>
-					<div className="flex items-center gap-2">
-						<p className="min-w-0 flex-1 text-xs leading-tight text-white/85">
+					<div className="mx-auto flex min-h-14 max-w-[1280px] items-center gap-2 px-3 py-1.5 md:gap-6 md:px-8">
+						<p className="min-w-0 flex-1 text-xs leading-tight text-white/85 md:text-sm">
 							Cookies for analytics and ads.{" "}
 							{/* Inline padding widens the tap area to ~44px without growing the line. */}
 							<Link

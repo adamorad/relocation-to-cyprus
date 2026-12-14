@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Arrow } from "@/components/home/Arrow";
 import type { HomeStep } from "@/lib/home-steps";
+import { StepBarScroll } from "./StepBarScroll";
 
 type Props = {
 	/** The ordered steps this page belongs to (or the ones to start with). */
@@ -54,36 +55,54 @@ export function StepBar({
 					</span>
 				) : null}
 			</div>
-			<ol className="mt-3 grid grid-cols-5 gap-2">
+			<ol
+				data-stepbar-row
+				className="rc-stepbar-row -mx-4 mt-3 flex snap-x snap-mandatory scroll-px-4 gap-2 overflow-x-auto px-4 pb-1 md:mx-0 md:grid md:grid-cols-5 md:overflow-visible md:px-0 md:pb-0"
+			>
 				{steps.map((s, i) => {
 					const here = i === at;
-					return (
-						<li key={s.href} className="min-w-0">
-							<Link
-								href={s.href}
-								aria-current={here ? "step" : undefined}
-								title={s.title}
-								className={`rc-stepbar-item group flex min-h-11 flex-col gap-1 rounded-md border px-2 py-2 transition-colors duration-150 md:px-3 ${
-									here
-										? "border-ink bg-ink text-white"
-										: "border-line bg-white text-ink hover:border-primary hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:text-white"
-								}`}
+					const body = (
+						<>
+							<span
+								aria-hidden="true"
+								className={`text-[20px] font-extrabold leading-none tracking-[-0.02em] ${here ? "" : "text-primary-hover group-hover:text-white group-focus-visible:text-white"}`}
 							>
-								<span
-									aria-hidden="true"
-									className={`text-[20px] font-extrabold leading-none tracking-[-0.02em] ${here ? "" : "rc-step-num group-hover:[-webkit-text-stroke:0] group-hover:text-white"}`}
+								{num(i)}
+							</span>
+							<span className="whitespace-nowrap text-[13px] font-semibold leading-snug md:whitespace-normal">
+								{s.short ?? s.title}
+							</span>
+						</>
+					);
+					const box =
+						"rc-stepbar-item flex h-full min-h-11 flex-col gap-1 rounded-md border px-3 py-2";
+					return (
+						<li
+							key={s.href}
+							className="min-w-[7.5rem] shrink-0 snap-start md:min-w-0 md:shrink"
+						>
+							{here ? (
+								<div
+									aria-current="step"
+									title={s.title}
+									className={`${box} border-ink bg-ink text-white`}
 								>
-									{num(i)}
-								</span>
-								<span className="hidden text-[13px] font-semibold leading-snug md:line-clamp-2">
-									{s.title}
-								</span>
-								<span className="sr-only md:hidden">{s.title}</span>
-							</Link>
+									{body}
+								</div>
+							) : (
+								<Link
+									href={s.href}
+									title={s.title}
+									className={`${box} group border-line bg-white text-ink transition-colors duration-150 hover:border-primary hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:text-white`}
+								>
+									{body}
+								</Link>
+							)}
 						</li>
 					);
 				})}
 			</ol>
+			<StepBarScroll />
 			{next ? (
 				<Link
 					href={next.href}

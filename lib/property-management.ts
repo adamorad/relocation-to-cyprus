@@ -58,6 +58,8 @@ export const PROPERTY_MANAGEMENT_TIPS: ReadonlyArray<PropertyManagementTip> = [
 // (Paphos Property Management Ltd, Larnaca Property Services, Century 21,
 // Prime Property) per REA-150 B11/B12. Re-add only with a verified source.
 // Remax re-added 2026-10-21 by owner decision.
+// DOM Real Estate removed 2026-12-14: its own pages describe sales and
+// rentals only, no management service.
 // ---------------------------------------------------------------------------
 
 export const PROPERTY_MANAGERS: ReadonlyArray<PropertyManager> = [
@@ -68,15 +70,6 @@ export const PROPERTY_MANAGERS: ReadonlyArray<PropertyManager> = [
 		why: "The property management arm of Aristo Developers, a Cyprus developer, handles apartments and villas in Limassol and Paphos. Check its scope of services with the company.",
 		licensedByRERA: false,
 		website: "https://www.aristodevelopers.com",
-	},
-	{
-		name: "DOM Real Estate",
-		cities: ["Limassol", "Nicosia", "Larnaca", "Paphos", "Ayia Napa"],
-		why: "Real estate agency with sale and rental listings. Its own pages give agent registration number 1100 and licence 338/E, say it is represented in Limassol, Nicosia, Larnaca, Paphos, Ayia Napa, Protaras and Famagusta, and describe no property management service. Ask the company directly whether it manages properties for owners.",
-		licensedByRERA: false,
-		website: "https://dom.com.cy",
-		phone: "+357 25 030 334",
-		email: "info@dom.com.cy",
 	},
 	{
 		name: "Ledra Estates",
@@ -123,6 +116,7 @@ export const PROPERTY_MANAGERS: ReadonlyArray<PropertyManager> = [
 		phone: "+357 97 744 090",
 		website: "https://blucovestays.com",
 		email: "contact@blucovestays.com",
+		why: "Paphos district holiday-let manager. Its own pages list cleaning, guest communication, listing management, maintenance and help with the tourism registration. The full-service fee is 15% to 25% of booking revenue with no setup fee; structural repairs, insurance and utility bills are not included.",
 	},
 	{
 		name: "NiSea Realty",
@@ -131,6 +125,7 @@ export const PROPERTY_MANAGERS: ReadonlyArray<PropertyManager> = [
 			"Omirou 38, Pavoka Center Block A-B, No 5, Ag. Nicolaos, 3095, Limassol",
 		phone: "+357 99 033 733",
 		website: "https://nisea.cy",
+		why: "Licensed Limassol agency (R.N. 1378, L.N. 690/E). The pages we read describe sales, not management, so ask whether it manages properties for owners and what it charges.",
 	},
 	{
 		name: "Maximus Cyprus",
@@ -138,6 +133,7 @@ export const PROPERTY_MANAGERS: ReadonlyArray<PropertyManager> = [
 		address: "9 Alonion, Peyia, 8560, Cyprus",
 		phone: "+357 96 331 064",
 		website: "https://maximuscyprus.com/en",
+		why: "Paphos and Peyia manager for both kinds of let. Short-term: Airbnb and Booking.com setup, pricing, cleaning and guest support, with a monthly income and expense report in English. Long-term: tenant finding and checks, contracts, rent collection, repairs, deposits and end-of-tenancy settlement. The fee is set in a written proposal.",
 	},
 	{
 		name: "STAY Short Lets",

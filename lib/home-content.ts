@@ -1,4 +1,5 @@
 import type { IconName } from "@/components/icons/Icon";
+import { TOOLS } from "./tools-index";
 import { hubHref, TOPICS, type TopicSlug } from "./topics";
 
 /**
@@ -85,8 +86,7 @@ export const HOME_CITIES: ReadonlyArray<HomeCity> = [
 ];
 
 export const HOME_TOOLS_HEADING = "Practical tools";
-export const HOME_TOOLS_SUBTITLE =
-	"Helpful tools to make everyday life simpler.";
+export const HOME_TOOLS_SUBTITLE = `${TOOLS.length} free calculators and checklists, from rent and tax to visas and schools. No sign-up.`;
 
 export const HOME_TOOLS: ReadonlyArray<{
 	id: string;
@@ -98,21 +98,21 @@ export const HOME_TOOLS: ReadonlyArray<{
 	{
 		id: "cost",
 		title: "Cost of living planner",
-		description: "Get a clearer picture of your monthly costs.",
+		description: "Monthly costs in 4 cities, by household and lifestyle.",
 		icon: "budget",
 		href: "/tools/budget-builder/",
 	},
 	{
 		id: "compare",
 		title: "Compare areas",
-		description: "Explore different cities and find the right fit for you.",
+		description: "17 areas to filter and compare side by side.",
 		icon: "map",
 		href: "/tools/neighbourhood-explorer/",
 	},
 	{
 		id: "contacts",
 		title: "Emergency contacts",
-		description: "Key phone numbers and services you might need.",
+		description: "112 for ambulance, fire and police, free from any phone.",
 		icon: "phone",
 		href: "/guides/emergency-services-guide/",
 	},

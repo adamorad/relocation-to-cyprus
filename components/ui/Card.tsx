@@ -232,11 +232,23 @@ export function Card({
 			</Link>
 		);
 	}
+	// Directory entries (text cards with contact details) size to their own
+	// content, the contact block right under the text, instead of stretching to
+	// the tallest card in the row and leaving a gap in the middle.
+	const packed = variant === "text" && !!footer;
 	return (
-		<article className={`${BASE} ${layout} h-full w-full ${className}`}>
+		<article
+			data-packed={packed ? "" : undefined}
+			className={`${BASE} ${layout} ${packed ? "self-start" : "h-full"} w-full ${className}`}
+		>
 			{inner}
+			{packed && !text ? (
+				<p className="mt-1 text-base leading-normal text-muted">
+					No description yet: ask what it offers and what it costs.
+				</p>
+			) : null}
 			{footer ? (
-				<div className="w-full pt-4">
+				<div className={`${packed ? "" : "mt-auto "}w-full pt-4`}>
 					<div className="border-t border-line pt-2 text-sm">{footer}</div>
 				</div>
 			) : null}
@@ -249,9 +261,36 @@ const COLS = {
 	2: "grid-cols-1 sm:grid-cols-2",
 	3: "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3",
 	4: "grid-cols-2 md:grid-cols-3 lg:grid-cols-4",
+	/** Three per row on large screens, on a 6-track grid so the last row can be filled (see `fillSpan`). */
+	6: "grid-cols-1 sm:grid-cols-2 lg:grid-cols-6",
 } as const;
 
-/** Responsive list of cards (1/2/3 columns by default). Renders a `ul`. */
+/**
+ * Column spans for item `i` of `n` in a `cols={6}` grid so the last row has
+ * no holes: three per row on large screens, a lone last card spans the row
+ * and a last pair splits it; on two columns a lone last card spans both.
+ * `wide` is true when the card spans a whole large-screen row.
+ */
+export function fillSpan(
+	i: number,
+	n: number,
+): { className: string; wide: boolean } {
+	const rest = n % 3;
+	const lastRow = i >= n - rest;
+	const lg = !lastRow
+		? "lg:col-span-2"
+		: rest === 1
+			? "lg:col-span-6"
+			: "lg:col-span-3";
+	const sm = n % 2 === 1 && i === n - 1 ? "sm:col-span-2" : "";
+	return { className: `${lg} ${sm}`.trim(), wide: lastRow && rest === 1 };
+}
+
+/**
+ * Responsive list of cards (1/2/3 columns by default). Renders a `ul`. A grid
+ * of packed directory cards becomes a masonry of columns (globals.css,
+ * "Directory masonry") so shorter cards leave no holes.
+ */
 export function CardGrid({
 	cols = 3,
 	className = "",
@@ -262,7 +301,12 @@ export function CardGrid({
 	children: ReactNode;
 }) {
 	return (
-		<ul className={`grid gap-4 ${COLS[cols]} ${className}`}>{children}</ul>
+		<ul
+			data-cols={cols}
+			className={`rc-grid grid gap-4 ${COLS[cols]} ${className}`}
+		>
+			{children}
+		</ul>
 	);
 }
 
@@ -273,9 +317,12 @@ export function CardGrid({
 export function CardGridItem({
 	filter,
 	id,
+	className = "",
 	children,
 }: {
 	filter?: string;
+	/** Extra classes on the cell, e.g. column spans from `fillSpan`. */
+	className?: string;
 	/** Anchor id for a shareable `#fragment` URL. */
 	id?: string;
 	children: ReactNode;
@@ -283,7 +330,7 @@ export function CardGridItem({
 	return (
 		<li
 			id={id}
-			className={id ? "flex scroll-mt-24" : "flex"}
+			className={`flex ${id ? "scroll-mt-24" : ""} ${className}`.trim()}
 			data-filter-item={filter}
 		>
 			{children}

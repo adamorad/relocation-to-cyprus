@@ -51,7 +51,7 @@ export default function PropertyManagementClient() {
 					No property managers listed for {cityFilter} yet. Check back soon.
 				</Callout>
 			) : (
-				<CardGrid cols={2} className="mt-5 items-start">
+				<CardGrid cols={2} className="mt-5">
 					{filtered.map((manager) => (
 						<CardGridItem key={manager.name} id={listingId(manager.name)}>
 							<Card

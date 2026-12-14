@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Container } from "@/components/ui/Container";
 import { PageHeader, type PageHeaderProps } from "@/components/ui/PageHeader";
 import type { SiteImage } from "@/lib/topics";
+import { type HeaderLink, HeaderLinks } from "./HeaderLinks";
 import { TemplateMain, type TemplateMainProps } from "./TemplateMain";
 
 /**
@@ -18,6 +19,7 @@ export function HubTemplate({
 	header,
 	headerImage,
 	figures,
+	links,
 	sponsor,
 	filters,
 	after,
@@ -29,6 +31,8 @@ export function HubTemplate({
 	headerImage?: SiteImage;
 	/** Data panel beside the title (HeaderFigures), in place of `headerImage`. */
 	figures?: ReactNode;
+	/** "Start with" link list under the intro, beside `figures`. */
+	links?: { title: string; items: ReadonlyArray<HeaderLink> };
 	/** Paid "Sponsored by" unit (SponsorSlot), first thing under the header. */
 	sponsor?: ReactNode;
 	/** Filter row (ChipGroup) shown above the grid. */
@@ -44,6 +48,16 @@ export function HubTemplate({
 					variant="band"
 					{...header}
 					width="wide"
+					actions={
+						links ? (
+							<>
+								{header.actions}
+								<HeaderLinks title={links.title} links={links.items} />
+							</>
+						) : (
+							header.actions
+						)
+					}
 					aside={figures}
 					asideWidth="lg:w-[440px] xl:w-[520px]"
 				/>

@@ -84,7 +84,7 @@ export function HeaderFigures({
 								{f.share !== undefined ? (
 									<span
 										aria-hidden="true"
-										className="col-span-2 mt-1.5 block h-1.5 rounded-full bg-sky"
+										className="rc-figure-track col-span-2 mt-1.5 block h-1.5 rounded-full bg-sky"
 									>
 										<span
 											className="rc-figure-bar block h-full rounded-full bg-primary"

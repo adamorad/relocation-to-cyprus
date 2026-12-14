@@ -20,7 +20,7 @@ export function StepStrip({ id, heading, subtitle, steps, className }: Props) {
 			<div className="mb-5 md:mb-6 md:flex md:items-end md:justify-between md:gap-8">
 				<h2
 					id={titleId}
-					className="text-[clamp(28px,3vw,40px)] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink"
+					className="text-balance text-[clamp(28px,3vw,40px)] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink"
 				>
 					{heading}
 				</h2>
