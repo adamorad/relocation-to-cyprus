@@ -84,12 +84,12 @@ Directories marked *(not listed)* were de-listed in Phase 3C (commit b0899d2). T
 | [Getting Married in Cyprus (2026 Guide)](/guides/getting-married-in-cyprus/) | Family & schools | Money & paperwork |  | Family life event; the steps are civil paperwork. |
 | [International School Fees in Cyprus 2026, by Age and City](/guides/international-school-fees-cyprus/) | Family & schools |  |  |  |
 | [Kids Camps and After-School Activities in Cyprus: Free Summer Schools, Camps and Costs](/guides/kids-camps-after-school-activities-cyprus/) | Family & schools |  |  | Camps and after-school care for children; companion to the summer camps and after-school directories. |
-| [Maternity and Paternity Rights in Cyprus: What Employed Parents Are Entitled To](/guides/maternity-paternity-rights/) | Family & schools | Money & paperwork |  |  |
+| [Maternity and Paternity Rights in Cyprus, What Employed Parents Are Entitled To](/guides/maternity-paternity-rights/) | Family & schools | Money & paperwork |  |  |
 | [Nurseries and Pre-School in Cyprus: Age Rules, Fees and Subsidies](/guides/nurseries-pre-school-cyprus/) | Family & schools |  |  | Nurseries and pre-primary school for young children; companion to the childcare and nurseries directory. |
 | [Schools in Cyprus for Expat Kids: Public vs International](/guides/schools-in-cyprus/) | Family & schools |  |  |  |
 | [Special Educational Needs in Cyprus: SEN Guide](/guides/sen-guide/) | Family & schools |  |  |  |
 | [Universities in Cyprus: Guide for Students](/guides/universities-in-cyprus/) | Family & schools |  |  |  |
-| [Cyprus Beach Guide: Best Beaches by District](/guides/beach-guide-by-district/) | Community & leisure |  |  |  |
+| [Cyprus Beach Guide, Best Beaches by District](/guides/beach-guide-by-district/) | Community & leisure |  |  |  |
 | [Cyprus Weather by Month: Temperatures and Best Season](/guides/climate-zones-seasonal/) | Community & leisure | Moving to Cyprus |  | Old category Environment; month-by-month living and what to do, so leisure first. |
 | [Cypriot Culture & Social Etiquette Guide](/guides/cultural-etiquette-guide/) | Community & leisure |  |  |  |
 | [Cyprus WhatsApp and Telegram Expat Groups: Which Ones Are Real](/guides/cyprus-whatsapp-telegram-groups/) | Community & leisure | Moving to Cyprus |  | Where expats talk online; also a first step after a move. |
