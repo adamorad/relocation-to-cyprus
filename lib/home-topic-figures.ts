@@ -24,7 +24,7 @@ const HEADLINE: Record<TopicSlug, ToolHeadline> = {
 	"home-and-bills": fromTool("/tools/rental-price-trends/"),
 	"money-and-paperwork": fromTool(
 		"/tools/tax-residency-tracker/",
-		"In Cyprus to be tax resident, or 60",
+		"A year to be tax resident, or 60 under the 60-day rule",
 	),
 	"food-and-shopping": {
 		figure: `${FARMERS_MARKETS.length} markets`,
