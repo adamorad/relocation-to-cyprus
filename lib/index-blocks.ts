@@ -40,26 +40,19 @@ export type IndexBlock<T> = {
 	items: ReadonlyArray<T>;
 };
 
-const ALL_HOME_STEPS = HOME_STAGES.flatMap((s) => s.steps);
+const FIRST_30_DAYS = HOME_STAGES.find((s) => s.id === "arrived");
+if (!FIRST_30_DAYS) throw new Error("No first 30 days stage");
 
-function homeStep(href: string): HomeStep {
-	const step = ALL_HOME_STEPS.find((s) => s.href === href);
-	if (!step) throw new Error(`No home step links to ${href}`);
-	return step;
-}
-
-/** /guides/: the five guides to read first, from the home page steps. */
+/**
+ * /guides/: the five guides to read first. The home page's "First 30 days"
+ * stage itself, so each guide keeps the same number everywhere it appears.
+ */
 export const GUIDES_START: IndexBlock<HomeStep> = {
 	id: "guides-start",
-	heading: "Start here, in order",
-	subtitle: "The five guides most people need first, from planning to week 3.",
-	items: [
-		"/guides/residency-and-visas/",
-		"/guides/best-areas-to-live-cyprus/",
-		"/guides/yellow-slip-meu1-guide/",
-		"/guides/banking-in-cyprus/",
-		"/guides/gesy-registration-guide/",
-	].map(homeStep),
+	heading: "Start here: your first 30 days, in order",
+	subtitle:
+		"The five things most people sort first after they land, from week 1 to week 4.",
+	items: FIRST_30_DAYS.steps,
 };
 
 const pct = (rate: number) => `${Number((rate * 100).toFixed(2))}%`;
@@ -222,16 +215,16 @@ export const REGIONS_ANSWERS: IndexBlock<HomeAnswer> = {
 	id: "regions-answers",
 	heading: "Each city in one line",
 	subtitle:
-		"Asking rents for a two-bedroom flat, district by district. Agreed rents are often lower.",
+		"Median asking rent for a two-bedroom flat in the four coastal districts; agreed rents are often lower. Our rent sample has no Nicosia figure yet, so its line is the bus fare.",
 	items: [
 		cityRent("limassol", "Limassol"),
 		cityRent("paphos", "Paphos"),
 		cityRent("larnaca", "Larnaca"),
 		cityRent("ayia-napa", "Ayia Napa"),
 		{
-			question: "What does a bus ride cost in Nicosia?",
-			answer: "€2.00",
-			detail: "A single on a Motion card, or €2.70 cash",
+			question: "And in Nicosia, the capital?",
+			answer: "€2.00 a bus ride",
+			detail: "No rent sample yet; a single on a Motion card, or €2.70 cash",
 			source: "Cyprus Public Transport",
 			href: "/regions/nicosia/",
 		},
@@ -251,10 +244,10 @@ export const SECTIONS_ORDER: IndexBlock<HomeStep> = {
 			href: "/sections/immigration-lawyers/",
 		},
 		{
-			title: "A rental agent or landlord",
-			note: "Rental areas in all four cities, with asking rents.",
-			when: "6 weeks out",
-			href: "/sections/long-term-rentals/",
+			title: "People who moved before you",
+			note: "Expat clubs and groups that answer the questions guides miss.",
+			when: "Week 1",
+			href: "/sections/expat-communities/",
 		},
 		{
 			title: "A plumber, electrician or cleaner",
@@ -277,19 +270,88 @@ export const SECTIONS_ORDER: IndexBlock<HomeStep> = {
 	],
 };
 
+/** Directory pages for owners: buying, letting and managing a property. */
+export const OWNER_ORDER: IndexBlock<HomeStep> = {
+	id: "owner-order",
+	heading: "Owning a property here, in order",
+	subtitle: "From checking the numbers to your first tax return on the rent.",
+	items: [
+		{
+			title: "Check the rental yield",
+			note: "Rent, costs and tax against the price you would pay.",
+			when: "Before you buy",
+			href: "/tools/rental-yield-calculator/",
+		},
+		{
+			title: "A property lawyer",
+			note: "Checks the title and the contract before you sign.",
+			when: "Before you sign",
+			href: "/sections/property-lawyers/",
+		},
+		{
+			title: "A property manager",
+			note: "Tenants or guests, rent and repairs while you are away.",
+			when: "Before you let",
+			href: "/sections/property-management/",
+		},
+		{
+			title: "The rules for short-term lets",
+			note: "Deputy Ministry of Tourism registration before the first guest.",
+			when: "Before the first guest",
+			href: "/guides/airbnb-short-term-rental-cyprus/",
+		},
+		{
+			title: "Tax on your rental income",
+			note: "What you declare, what you can deduct and when.",
+			when: "First tax year",
+			href: "/guides/rental-income-tax-cyprus/",
+		},
+	],
+};
+
 const STAGE_PHRASE: Record<HomeStage["id"], string> = {
 	planning: "before you move",
 	arrived: "your first 30 days",
 	settled: "living here",
 };
 
-/** The ordered steps a guide belongs to (a home page stage), or the five to start with. */
-export function guideSteps(href: string): {
+export type StepSequence = {
 	steps: ReadonlyArray<HomeStep>;
 	label: string;
-} {
-	const stage = HOME_STAGES.find((s) => s.steps.some((x) => x.href === href));
-	return stage
-		? { steps: stage.steps, label: STAGE_PHRASE[stage.id] }
-		: { steps: GUIDES_START.items, label: "the first five guides" };
+};
+
+/**
+ * Every numbered sequence on the site. A page appears in at most one of them
+ * (checked below, so the build fails otherwise), so its step number is the
+ * same everywhere.
+ */
+export const STEP_SEQUENCES: ReadonlyArray<StepSequence> = [
+	...HOME_STAGES.map((s) => ({ steps: s.steps, label: STAGE_PHRASE[s.id] })),
+	{ steps: SECTIONS_ORDER.items, label: "the directories most people need" },
+	{ steps: OWNER_ORDER.items, label: "owning a property here" },
+];
+
+{
+	const seen = new Set<string>();
+	for (const q of STEP_SEQUENCES)
+		for (const x of q.steps) {
+			if (seen.has(x.href))
+				throw new Error(`${x.href} is in two step sequences`);
+			seen.add(x.href);
+		}
+}
+
+/** The sequence a page belongs to, or `fallback` when it is in none. */
+export function stepsFor(href: string, fallback: StepSequence): StepSequence {
+	return (
+		STEP_SEQUENCES.find((q) => q.steps.some((x) => x.href === href)) ?? fallback
+	);
+}
+
+/** The ordered steps a guide belongs to, or the first 30 days to start with. */
+export function guideSteps(href: string): StepSequence {
+	return stepsFor(href, {
+		steps: GUIDES_START.items,
+		label: STAGE_PHRASE.arrived,
+	});
 }

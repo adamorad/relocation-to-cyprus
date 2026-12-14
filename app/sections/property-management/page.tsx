@@ -53,8 +53,8 @@ export default function PropertyManagementPage() {
 				intro: (
 					<>
 						Local companies that find tenants or guests, collect rent and handle
-						repairs while you are abroad: {PROPERTY_MANAGERS.length} in
-						Limassol, Paphos and Larnaca. Our guides cover{" "}
+						repairs while you are abroad: {PROPERTY_MANAGERS.length} covering
+						Limassol, Paphos, Larnaca, Nicosia and Ayia Napa. Our guides cover{" "}
 						<Link
 							href="/guides/property-management-cyprus/"
 							className="underline"

@@ -6,7 +6,7 @@ import { InfoCards, type InfoItem } from "@/components/ui/InfoCards";
 import { PageHeader, type PageHeaderProps } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
 import { SponsorSlot } from "@/components/ui/SponsorSlot";
-import { SECTIONS_ORDER } from "@/lib/index-blocks";
+import { SECTIONS_ORDER, stepsFor } from "@/lib/index-blocks";
 import { directorySponsor } from "@/lib/sponsors";
 import type { DirectorySlug } from "@/lib/topic-map";
 import { DirectoryFeaturedProvider } from "./DirectoryFeatured";
@@ -48,12 +48,18 @@ export function DirectoryTemplate({
 	children: ReactNode;
 }) {
 	const sponsor = slug ? directorySponsor(slug) : undefined;
-	const stepBar = slug
+	const sequence = slug
+		? stepsFor(`/sections/${slug}/`, {
+				steps: SECTIONS_ORDER.items,
+				label: "the directories most people need",
+			})
+		: null;
+	const stepBar = sequence
 		? (className: string) => (
 				<StepBar
-					steps={SECTIONS_ORDER.items}
+					steps={sequence.steps}
 					current={`/sections/${slug}/`}
-					label="the directories most people need"
+					label={sequence.label}
 					fallbackLabel="Who most people need first, in order"
 					className={className}
 				/>
