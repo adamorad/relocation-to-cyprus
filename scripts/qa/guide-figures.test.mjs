@@ -51,8 +51,20 @@ test("spots document list leads", () => {
 
 test("keeps the whole range as the figure", () => {
 	const fig = (s) => pullKeyFigures(s).figures[0]?.figure;
-	assert.equal(fig("Accounting fees for such a company run €3,000 to €8,000 per year."), "€3,000 to €8,000");
-	assert.equal(fig("Mortgage rates for buyers now sit at roughly 4 to 5% variable."), "4 to 5%");
-	assert.equal(fig("A resale costs roughly 3% to 4% of the price in total fees."), "3% to 4%");
-	assert.equal(fig("The RPF review typically takes 6 to 10 weeks in practice."), "6 to 10 weeks");
+	assert.equal(
+		fig("Accounting fees for such a company run €3,000 to €8,000 per year."),
+		"€3,000 to €8,000",
+	);
+	assert.equal(
+		fig("Mortgage rates for buyers now sit at roughly 4 to 5% variable."),
+		"4 to 5%",
+	);
+	assert.equal(
+		fig("A resale costs roughly 3% to 4% of the price in total fees."),
+		"3% to 4%",
+	);
+	assert.equal(
+		fig("The RPF review typically takes 6 to 10 weeks in practice."),
+		"6 to 10 weeks",
+	);
 });
