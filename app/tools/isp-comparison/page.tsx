@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
+import { QuickAnswers } from "@/components/templates/QuickAnswers";
 import { ToolTemplate } from "@/components/templates/ToolTemplate";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { toolWebAppJsonLd } from "@/lib/tool-schema";
@@ -46,6 +47,51 @@ export default function IspComparisonPage() {
 				],
 				eyebrow: getTopicForTool("isp-comparison").name,
 				title: "Internet & Mobile Providers in Cyprus",
+				actions: (
+					<section
+						aria-labelledby="isp-short"
+						className="w-full rounded-card border border-line bg-sky px-5 py-5 md:px-6"
+					>
+						<h2
+							id="isp-short"
+							className="text-[13px] font-bold uppercase tracking-[0.14em] text-primary"
+						>
+							Short answer
+						</h2>
+						<p className="mt-2 text-[17px] leading-relaxed text-ink">
+							Four companies sell home internet: Cyta, Epic and Primetel (fibre)
+							and Cablenet (cable). Which network reaches your street matters
+							more than price, so check your address first. Fibre uploads far
+							faster; Cablenet had the fastest average download in the latest
+							independent test. Current prices are in our{" "}
+							<Link
+								href="/guides/best-internet-providers-cyprus/"
+								className="underline underline-offset-4"
+							>
+								internet providers guide
+							</Link>
+							.
+						</p>
+					</section>
+				),
+				aside: (
+					<QuickAnswers
+						rows={[
+							{
+								question: "Which provider tested fastest?",
+								answer: "Cablenet",
+								detail: "105.9 Mbps average download, all plans",
+								source: "Speedchecker, January to April 2025",
+							},
+							{
+								question: "How fast is fibre upload?",
+								answer: "60 to 250 Mbps",
+								detail: "On 200 Mbps to 1 Gbps plans; cable gives 50 Mbps",
+								source: "Provider plan pages, December 2026",
+							},
+						]}
+					/>
+				),
 				intro: (
 					<>
 						Compare Cyprus home broadband and mobile carriers by technology.

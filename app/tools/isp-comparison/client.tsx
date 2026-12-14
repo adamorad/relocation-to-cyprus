@@ -137,32 +137,6 @@ export default function ISPComparisonPage() {
 
 			{tab === "broadband" && (
 				<>
-					<section
-						aria-labelledby="isp-short"
-						className="max-w-3xl rounded-card border border-line bg-sky px-5 py-5 md:px-6"
-					>
-						<h2
-							id="isp-short"
-							className="text-[13px] font-bold uppercase tracking-[0.14em] text-primary"
-						>
-							Short answer
-						</h2>
-						<p className="mt-2 text-[17px] leading-relaxed text-ink">
-							Four companies sell home internet: Cyta, Epic and Primetel (fibre)
-							and Cablenet (cable). Which network reaches your street matters
-							more than price, so check your address first. Fibre uploads far
-							faster; Cablenet had the fastest average download in the latest
-							independent test. Current prices are in our{" "}
-							<Link
-								href="/guides/best-internet-providers-cyprus/"
-								className="underline underline-offset-4"
-							>
-								internet providers guide
-							</Link>
-							.
-						</p>
-					</section>
-
 					<div className="pt-4">
 						<h2 className={H2}>Home internet speeds by provider</h2>
 						<p className="mt-2 max-w-3xl text-base leading-relaxed text-muted">

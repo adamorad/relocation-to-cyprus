@@ -237,7 +237,7 @@ export function TopicIndexClient({
 											}
 											title={i.title}
 											text={
-												<span className="line-clamp-3">{i.description}</span>
+												<span className="line-clamp-2">{i.description}</span>
 											}
 											meta={<Tag text={i.tag} />}
 										/>

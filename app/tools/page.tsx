@@ -70,13 +70,9 @@ export default function ToolsIndexPage() {
 					return {
 						href: t.href,
 						title: t.title,
-						description: t.description,
+						description: t.summary,
 						topic: primaryTopic("tool", toolSlug(t.href)),
-						figure:
-							h && "figure" in h
-								? { value: h.figure, label: h.label }
-								: undefined,
-						icon: h && "icon" in h ? h.icon : undefined,
+						figure: h ? { value: h.figure, label: h.label } : undefined,
 						tag: stepTag(t.href),
 					};
 				})}
