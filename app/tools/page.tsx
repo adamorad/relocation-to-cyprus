@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { AnswerList } from "@/components/home/AnswerList";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { TopicIndexClient } from "@/components/templates/TopicIndexClient";
 import { Callout } from "@/components/ui/Callout";
+import { TOOLS_ANSWERS } from "@/lib/index-blocks";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { TOOLS } from "@/lib/tools-index";
 import { primaryTopic, toolSlug } from "@/lib/topic-map";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const title = "Practical tools";
 const description = `${TOOLS.length} free interactive tools for life in Cyprus: rent vs buy calculator, visa pathway finder, tax residency planner, social insurance calculator, banking fee comparison, and more.`;
@@ -41,6 +43,13 @@ export default function ToolsIndexPage() {
 				</Callout>
 			}
 		>
+			<AnswerList
+				id={TOOLS_ANSWERS.id}
+				heading={TOOLS_ANSWERS.heading}
+				subtitle={TOOLS_ANSWERS.subtitle}
+				rows={TOOLS_ANSWERS.items}
+				className="mb-12 md:mb-14"
+			/>
 			<TopicIndexClient
 				path="/tools/"
 				noun="tools"

@@ -100,7 +100,7 @@ export default function ExplorePage() {
 									{group.href ? (
 										<Link
 											href={group.href}
-											className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:text-primary-hover hover:underline"
+											className="-mx-2 inline-flex min-h-11 items-center rounded-md px-2 text-primary underline-offset-4 transition-colors hover:bg-sky hover:text-primary-hover hover:underline hover:decoration-2 focus-visible:bg-sky focus-visible:underline focus-visible:decoration-2"
 										>
 											{group.title}
 										</Link>
@@ -113,7 +113,7 @@ export default function ExplorePage() {
 										<li key={item.href}>
 											<Link
 												href={item.href}
-												className="flex min-h-11 items-center py-1 text-sm text-ink transition-colors hover:text-primary-hover"
+												className="-mx-2 flex min-h-11 items-center rounded-md px-2 py-1 text-sm text-ink underline-offset-4 transition-colors hover:bg-sky hover:text-primary-hover hover:underline hover:decoration-2 hover:shadow-[inset_3px_0_0_var(--color-primary)] focus-visible:bg-sky focus-visible:underline focus-visible:decoration-2"
 											>
 												{item.name}
 											</Link>

@@ -36,9 +36,8 @@ const toId = (h: string) =>
 		.replace(/^-|-$/g, "");
 
 /**
- * Renders guide body text, turning in-prose /guides|tools|sections/{slug} paths
- * into real clickable links (plus [text](/moving-to-cyprus/) hub links). Splitting keeps the surrounding text (and its
- * newlines, for whitespace-pre-line) intact.
+ * Turns in-prose /guides|tools|sections/{slug} paths into real clickable
+ * links (plus [text](/moving-to-cyprus/) hub links), keeping the surrounding text.
  */
 const BODY_LINK_RE =
 	/(\[[^\]]+\]\(\/(?:(?:guides|tools|sections)\/[a-z0-9-]+|moving-to-cyprus)\/?\)|\/(?:guides|tools|sections)\/[a-z0-9-]+\/?)/g;
@@ -55,7 +54,7 @@ function pathLabel(path: string): string {
 				: SECTIONS_INDEX.find((x) => x.slug === slug)?.name;
 	return title ?? path;
 }
-function renderBody(text: string) {
+function renderLinks(text: string) {
 	return text.split(BODY_LINK_RE).map((part, i) => {
 		if (i % 2 === 1) {
 			// Supports [anchor text](/guides/slug/) as well as bare /guides/slug/ paths.
@@ -64,8 +63,8 @@ function renderBody(text: string) {
 			const label = md ? md[1] : pathLabel(part);
 			const href = path.endsWith("/") ? path : `${path}/`;
 			return (
-				// biome-ignore lint/suspicious/noArrayIndexKey: split output is positional
 				<Link
+					// biome-ignore lint/suspicious/noArrayIndexKey: split output is positional
 					key={i}
 					href={href}
 					className="text-primary font-medium underline underline-offset-2 hover:text-primary-hover"
@@ -75,6 +74,229 @@ function renderBody(text: string) {
 			);
 		}
 		return part;
+	});
+}
+
+/** Inline markup: **bold** plus the in-prose links above. */
+function renderBody(text: string) {
+	return text.split(/\*\*([^*]+)\*\*/).map((part, i) =>
+		i % 2 === 1 ? (
+			// biome-ignore lint/suspicious/noArrayIndexKey: split output is positional
+			<strong key={i}>{renderLinks(part)}</strong>
+		) : (
+			// biome-ignore lint/suspicious/noArrayIndexKey: split output is positional
+			<Fragment key={i}>{renderLinks(part)}</Fragment>
+		),
+	);
+}
+
+type BodyBlock =
+	| { kind: "p"; text: string }
+	| { kind: "ul" | "ol"; items: string[] };
+
+const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
+
+/** Splits prose into sentences, never inside [link text](/path) or (brackets). */
+function splitSentences(text: string): string[] {
+	const out: string[] = [];
+	let depth = 0;
+	let start = 0;
+	for (let i = 0; i < text.length; i++) {
+		const c = text[i];
+		if (c === "(" || c === "[") depth++;
+		else if ((c === ")" || c === "]") && depth > 0) depth--;
+		else if (
+			depth === 0 &&
+			(c === "." || c === "!" || c === "?") &&
+			/^\s+[A-Z"]/.test(text.slice(i + 1, i + 3))
+		) {
+			out.push(text.slice(start, i + 1).trim());
+			start = i + 1;
+		}
+	}
+	const tail = text.slice(start).trim();
+	if (tail) out.push(tail);
+	return out;
+}
+
+/** Splits on a separator only outside (brackets) and [link text]. */
+function splitTopLevel(text: string, sep: string): string[] {
+	const out: string[] = [];
+	let depth = 0;
+	let start = 0;
+	for (let i = 0; i < text.length; i++) {
+		const c = text[i];
+		if (c === "(" || c === "[") depth++;
+		else if ((c === ")" || c === "]") && depth > 0) depth--;
+		else if (depth === 0 && text.startsWith(sep, i)) {
+			out.push(text.slice(start, i).trim());
+			start = i + sep.length;
+		}
+	}
+	out.push(text.slice(start).trim());
+	return out;
+}
+
+/**
+ * "Bring: a passport, two photos, a form, and the fee." as a lead plus list
+ * items, when the part after the colon is a run of short comma or semicolon
+ * separated items. Null when the sentence is ordinary prose.
+ */
+function colonList(sentence: string): { lead: string; items: string[] } | null {
+	const m = /^([^:]{3,200}?):\s+(.+)$/.exec(sentence);
+	if (!m || /https?$/.test(m[1])) return null;
+	const rest = m[2].replace(/[.;]$/, "");
+	let items = splitTopLevel(rest, "; ");
+	if (items.length < 3) {
+		items = splitTopLevel(rest, ", ");
+		const last = items[items.length - 1] ?? "";
+		if (items.length < 4 || !/^(and|or|plus) /.test(last)) return null;
+	}
+	items = items.map((t) => t.replace(/^(and|or) /, "").trim());
+	// Every item a short phrase, none a clause hanging off the one before.
+	const bare = (t: string) => t.replace(/\([^)]*\)/g, "");
+	if (
+		items.some(
+			(t) =>
+				!t ||
+				words(bare(t)) > 10 ||
+				/^(\u2014|-|(including|such as|which|who|where|when|then|ideally|once|explicitly|plus|in|to|from|with)\b)/.test(
+					t,
+				),
+		) ||
+		// "Cypriot Greek retains ..., has ..." is a sentence, not a list.
+		/^[A-Z]\S* .*\b(is|are|has|have|retains)\b/.test(items[0]) ||
+		// A last item far longer than the rest carries on as a sentence.
+		words(bare(items[items.length - 1])) >
+			2 * Math.max(...items.slice(0, -1).map((t) => words(bare(t)))) + 2
+	) {
+		return null;
+	}
+	return { lead: `${m[1]}:`, items };
+}
+
+/** Inline "1) ... 2) ... 3) ..." runs, with any lead-in and closing prose. */
+function inlineNumbered(
+	text: string,
+): { lead: string; items: string[]; rest: string } | null {
+	const starts: number[] = [];
+	let from = 0;
+	for (let n = 1; ; n++) {
+		const re = new RegExp(`(^|\\s)${n}\\)\\s`, "g");
+		re.lastIndex = from;
+		const m = re.exec(text);
+		if (!m) break;
+		const at = m.index + m[1].length;
+		starts.push(at);
+		from = at + String(n).length + 2;
+	}
+	if (starts.length < 3) return null;
+	const items = starts.map((at, k) =>
+		text
+			.slice(at, starts[k + 1] ?? text.length)
+			.replace(/^\d+\)\s*/, "")
+			.trim(),
+	);
+	// The last item ends at its first sentence; what follows is closing prose.
+	const [lastItem, ...after] = splitSentences(items[items.length - 1]);
+	items[items.length - 1] = lastItem;
+	return {
+		lead: text.slice(0, starts[0]).trim(),
+		items,
+		rest: after.join(" "),
+	};
+}
+
+/** Prose split into paragraphs of about 40 to 90 words at sentence ends. */
+function chunkProse(text: string): BodyBlock[] {
+	if (words(text) <= 90) return text ? [{ kind: "p", text }] : [];
+	const out: BodyBlock[] = [];
+	let buf: string[] = [];
+	const sentences = splitSentences(text);
+	sentences.forEach((s, k) => {
+		buf.push(s);
+		const left = sentences.slice(k + 1).join(" ");
+		if (words(buf.join(" ")) >= 55 && words(left) >= 30) {
+			out.push({ kind: "p", text: buf.join(" ") });
+			buf = [];
+		}
+	});
+	if (buf.length) out.push({ kind: "p", text: buf.join(" ") });
+	return out;
+}
+
+function proseBlocks(text: string, numbered = true): BodyBlock[] {
+	const t = text.trim();
+	if (!t) return [];
+	const num = numbered ? inlineNumbered(t) : null;
+	if (num) {
+		return [
+			...proseBlocks(num.lead, false),
+			{ kind: "ol", items: num.items },
+			...proseBlocks(num.rest, false),
+		];
+	}
+	const out: BodyBlock[] = [];
+	let buf: string[] = [];
+	for (const s of splitSentences(t)) {
+		const list = colonList(s);
+		if (!list) {
+			buf.push(s);
+			continue;
+		}
+		buf.push(list.lead);
+		out.push(...chunkProse(buf.join(" ")));
+		out.push({ kind: "ul", items: list.items });
+		buf = [];
+	}
+	out.push(...chunkProse(buf.join(" ")));
+	return out;
+}
+
+/**
+ * Guide body text to blocks: blank lines are paragraph breaks, "- " and
+ * "1. " lines are lists, inline lists and long paragraphs are split up.
+ */
+function bodyBlocks(text: string): BodyBlock[] {
+	const out: BodyBlock[] = [];
+	for (const line of text.split("\n")) {
+		const bullet = /^\s*[-*\u2022]\s+(.*)$/.exec(line);
+		const num = /^\s*\d+[.)]\s+(.*)$/.exec(line);
+		const kind = bullet ? "ul" : num ? "ol" : null;
+		const prev = out[out.length - 1];
+		if (kind) {
+			const item = (bullet ?? num)?.[1].trim() ?? "";
+			if (prev && prev.kind === kind) prev.items.push(item);
+			else out.push({ kind, items: [item] });
+		} else {
+			out.push(...proseBlocks(line));
+		}
+	}
+	return out;
+}
+
+const MEASURE = "max-w-[65ch] leading-[1.7]";
+
+function GuideBody({ text }: { text: string }) {
+	return bodyBlocks(text).map((b, i) => {
+		if (b.kind === "p") {
+			return (
+				// biome-ignore lint/suspicious/noArrayIndexKey: blocks are positional
+				<p key={i} className={MEASURE}>
+					{renderBody(b.text)}
+				</p>
+			);
+		}
+		const List = b.kind;
+		return (
+			// biome-ignore lint/suspicious/noArrayIndexKey: blocks are positional
+			<List key={i} className={MEASURE}>
+				{b.items.map((item, k) => (
+					// biome-ignore lint/suspicious/noArrayIndexKey: items are positional
+					<li key={k}>{renderBody(item)}</li>
+				))}
+			</List>
+		);
 	});
 }
 
@@ -398,23 +620,17 @@ export default async function GuidePage({
 							const n = s.regulationNote;
 							const cut = n ? s.body.indexOf(n.after) : -1;
 							if (!n || cut === -1) {
-								return (
-									<p className="whitespace-pre-line">{renderBody(s.body)}</p>
-								);
+								return <GuideBody text={s.body} />;
 							}
 							const end = cut + n.after.length;
 							const rest = s.body.slice(end).trimStart();
 							return (
 								<>
-									<p className="whitespace-pre-line">
-										{renderBody(s.body.slice(0, end))}
-									</p>
+									<GuideBody text={s.body.slice(0, end)} />
 									<RegulationNote lead={n.lead} source={n.source}>
 										{n.text}
 									</RegulationNote>
-									{rest && (
-										<p className="whitespace-pre-line">{renderBody(rest)}</p>
-									)}
+									{rest && <GuideBody text={rest} />}
 								</>
 							);
 						})()}

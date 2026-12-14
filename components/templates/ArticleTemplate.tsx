@@ -105,12 +105,12 @@ export function ArticleTemplate({
 							<p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-ink">
 								{tocLabel}
 							</p>
-							<ol className="list-inside list-decimal space-y-1.5 text-sm text-ink lg:list-none">
+							<ol className="list-inside list-decimal space-y-1 text-sm text-ink lg:list-none">
 								{toc.map((t) => (
 									<li key={t.id}>
 										<a
 											href={`#${t.id}`}
-											className="text-primary-hover underline underline-offset-2 hover:text-ink"
+											className="-mx-2 inline-flex min-h-11 items-center rounded-md px-2 py-1 text-primary-hover underline decoration-1 underline-offset-2 transition-colors hover:bg-white hover:text-ink hover:decoration-2 hover:shadow-[inset_3px_0_0_var(--color-primary)] focus-visible:bg-white focus-visible:decoration-2 lg:min-h-8"
 										>
 											{t.label}
 										</a>

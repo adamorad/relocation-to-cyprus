@@ -98,7 +98,7 @@ export default function ISPComparisonPage() {
 			href={website}
 			target="_blank"
 			rel="noopener noreferrer"
-			className="font-bold text-ink hover:text-primary"
+			className="inline-flex min-h-11 items-center font-bold text-ink underline-offset-4 hover:text-primary hover:underline hover:decoration-2 focus-visible:underline"
 		>
 			{name}
 		</a>
@@ -187,7 +187,7 @@ export default function ISPComparisonPage() {
 								href={isp.website}
 								target="_blank"
 								rel="noopener noreferrer"
-								className="text-primary-hover hover:underline"
+								className="inline-flex min-h-11 items-center text-primary-hover underline underline-offset-4 hover:decoration-2"
 							>
 								Check plans
 							</a>,
@@ -219,7 +219,7 @@ export default function ISPComparisonPage() {
 									href={isp.checkerUrl}
 									target="_blank"
 									rel="noopener noreferrer"
-									className="mt-2 inline-block text-sm text-primary-hover hover:underline"
+									className="mt-1 inline-flex min-h-11 items-center text-sm text-primary-hover underline underline-offset-4 hover:decoration-2"
 								>
 									Check your address with {isp.name}
 								</a>
@@ -246,7 +246,7 @@ export default function ISPComparisonPage() {
 								href={c.website}
 								target="_blank"
 								rel="noopener noreferrer"
-								className="text-primary-hover hover:underline"
+								className="inline-flex min-h-11 items-center text-primary-hover underline underline-offset-4 hover:decoration-2"
 							>
 								Check plans
 							</a>,

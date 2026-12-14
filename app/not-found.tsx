@@ -52,8 +52,17 @@ export default function NotFound() {
 				intro="The link may be out of date. Try the home page, search the site, or pick a section below."
 				actions={
 					<>
-						<ButtonLink href="/">Home page</ButtonLink>
-						<ButtonLink href="/explore/" variant="secondary">
+						<ButtonLink
+							href="/"
+							className="hover:underline hover:decoration-2 hover:underline-offset-4 hover:shadow-[inset_0_-3px_0_var(--color-ink)] focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-4"
+						>
+							Home page
+						</ButtonLink>
+						<ButtonLink
+							href="/explore/"
+							variant="secondary"
+							className="hover:underline hover:decoration-2 hover:underline-offset-4 hover:shadow-[inset_0_0_0_2px_var(--color-primary)] focus-visible:bg-sky focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-4"
+						>
 							Search the site
 						</ButtonLink>
 					</>

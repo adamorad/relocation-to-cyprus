@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { AnswerList } from "@/components/home/AnswerList";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
-import { REGIONS } from "@/lib/regions";
+import { REGIONS_ANSWERS } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
+import { REGIONS } from "@/lib/regions";
 
 const title = "Cities";
 const description =
@@ -41,12 +43,22 @@ export default function RegionsIndexPage() {
 					fetchPriority="high"
 				/>
 			) : null}
+			<AnswerList
+				id={REGIONS_ANSWERS.id}
+				heading={REGIONS_ANSWERS.heading}
+				subtitle={REGIONS_ANSWERS.subtitle}
+				rows={REGIONS_ANSWERS.items}
+				className="mb-12 md:mb-14"
+			/>
+			<h2 className="mb-5 text-[clamp(24px,2.4vw,32px)] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink">
+				Browse by city
+			</h2>
 			<CardGrid cols={2}>
 				{REGIONS.map((region, i) => (
 					<CardGridItem key={region.slug}>
 						<Card
 							variant="photo"
-							headingLevel="h2"
+							headingLevel="h3"
 							icon="pin"
 							image={
 								region.image

@@ -153,12 +153,6 @@ export default function ExploreClient() {
 	const [attempt, setAttempt] = useState(0);
 	const focusGroup = useRef<TypeId | null>(null);
 
-	// The desktop header search is an icon link, so open ready to type.
-	// biome-ignore lint/correctness/useExhaustiveDependencies: runs once on mount
-	useEffect(() => {
-		if (!initial) inputRef.current?.focus();
-	}, []);
-
 	// "See all" removes itself; move focus to the group's heading instead of
 	// dropping it on the page.
 	useEffect(() => {
@@ -462,9 +456,9 @@ export default function ExploreClient() {
 												<li key={r.url}>
 													<Link
 														href={r.url}
-														className="group block rounded-card border border-line bg-white p-4 shadow-rc transition-colors hover:border-primary"
+														className="group block rounded-card border border-line bg-white p-4 shadow-rc transition-colors hover:border-primary hover:bg-sky hover:shadow-[inset_4px_0_0_var(--color-primary)] focus-visible:bg-sky focus-visible:shadow-[inset_4px_0_0_var(--color-primary)]"
 													>
-														<span className="block text-base font-bold leading-snug text-ink group-hover:text-primary">
+														<span className="block text-base font-bold leading-snug text-ink underline-offset-4 group-hover:text-primary group-hover:underline group-hover:decoration-2 group-focus-visible:underline">
 															{r.title}
 														</span>
 														<span

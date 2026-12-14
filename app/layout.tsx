@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Manrope } from "next/font/google";
 import Link from "next/link";
 import { CookieConsentManager } from "@/components/CookieConsentManager";
+import { PageTransition } from "@/components/PageTransition";
 import { SiteHeader } from "@/components/SiteHeader";
 import { GUIDES } from "@/lib/guides";
 import { REGIONS } from "@/lib/regions";
@@ -124,7 +125,7 @@ const FOOTER_SITE_LINKS: ReadonlyArray<{ label: string; href: string }> = [
 const FOOTER_HEADING =
 	"text-xs uppercase tracking-[0.2em] text-slate-400 font-semibold";
 const FOOTER_LINK =
-	"inline-flex min-h-8 items-center rounded hover:text-white transition-colors";
+	"inline-flex min-h-11 items-center rounded md:min-h-8 hover:text-white transition-colors";
 
 function FooterLinkList({
 	links,
@@ -240,6 +241,7 @@ export default function RootLayout({
 				<a href="#main" className="skip-to-content">
 					Skip to content
 				</a>
+				<PageTransition />
 				<SiteHeader />
 				{children}
 				<SiteFooter />

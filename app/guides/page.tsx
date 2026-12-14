@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { StepStrip } from "@/components/home/StepStrip";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { TopicIndexClient } from "@/components/templates/TopicIndexClient";
 import { GUIDES } from "@/lib/guides";
-import { primaryTopic } from "@/lib/topic-map";
+import { GUIDES_START } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
+import { primaryTopic } from "@/lib/topic-map";
 
 const SITE_URL = "https://realcy.app";
 const title = "Guides for living in Cyprus";
@@ -33,6 +35,13 @@ export default function GuidesPage() {
 				intro: description,
 			}}
 		>
+			<StepStrip
+				id={GUIDES_START.id}
+				heading={GUIDES_START.heading}
+				subtitle={GUIDES_START.subtitle}
+				steps={GUIDES_START.items}
+				className="mb-12 md:mb-14"
+			/>
 			<TopicIndexClient
 				path="/guides/"
 				noun="guides"
