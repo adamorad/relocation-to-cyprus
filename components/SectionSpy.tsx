@@ -6,15 +6,24 @@ import { useEffect } from "react";
  * Marks the link to the section being read with aria-current="location" in
  * the nav labelled `navLabel` (its links are #id anchors). The current
  * section is the last one whose top has passed the upper 45% of the
- * screen. Styles: globals.css, "Current section".
+ * screen. With `unlinkCurrent` the marked link also loses its href while it
+ * is current (a plain label, no hover), unless it has focus. Styles:
+ * globals.css, "Current section".
  */
-export function SectionSpy({ navLabel }: { navLabel: string }) {
+export function SectionSpy({
+	navLabel,
+	unlinkCurrent = false,
+}: {
+	navLabel: string;
+	unlinkCurrent?: boolean;
+}) {
 	useEffect(() => {
 		const nav = document.querySelector<HTMLElement>(
 			`nav[aria-label="${navLabel}"]`,
 		);
 		if (!nav) return;
 		const links = [...nav.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')];
+		const hrefs = links.map((a) => a.getAttribute("href") ?? "");
 		const targets = links
 			.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))))
 			.filter((el): el is HTMLElement => !!el);
@@ -36,8 +45,13 @@ export function SectionSpy({ navLabel }: { navLabel: string }) {
 			}
 			if (id === current) return;
 			current = id;
-			for (const a of links) {
-				if (id && a.hash === `#${id}`) {
+			links.forEach((a, i) => {
+				const here = !!id && decodeURIComponent(hrefs[i]) === `#${id}`;
+				if (unlinkCurrent) {
+					if (here && document.activeElement !== a) a.removeAttribute("href");
+					else a.setAttribute("href", hrefs[i]);
+				}
+				if (here) {
 					a.setAttribute("aria-current", "location");
 					// Keep the marked link in view in a scrolling rail.
 					const rail = a.closest("ul, ol")?.parentElement;
@@ -52,7 +66,7 @@ export function SectionSpy({ navLabel }: { navLabel: string }) {
 						});
 					}
 				} else a.removeAttribute("aria-current");
-			}
+			});
 		};
 		// Sections cross the line only as they pass it, so a handful of
 		// observer thresholds trigger the cheap check instead of every scroll.
@@ -72,7 +86,10 @@ export function SectionSpy({ navLabel }: { navLabel: string }) {
 		return () => {
 			io.disconnect();
 			window.removeEventListener("scroll", onEnd);
+			links.forEach((a, i) => {
+				a.setAttribute("href", hrefs[i]);
+			});
 		};
-	}, [navLabel]);
+	}, [navLabel, unlinkCurrent]);
 	return null;
 }

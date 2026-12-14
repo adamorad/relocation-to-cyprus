@@ -59,7 +59,7 @@ export function GuideIndex({ rows }: { rows: ReadonlyArray<GuideRow> }) {
 						</li>
 					))}
 				</ul>
-				<SectionSpy navLabel="Guide topics" />
+				<SectionSpy navLabel="Guide topics" unlinkCurrent />
 			</nav>
 			<div>
 				{groups.map((g) => (

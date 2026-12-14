@@ -1,8 +1,13 @@
 import Link from "next/link";
-import { Icon } from "@/components/icons/Icon";
+import { Arrow } from "@/components/home/Arrow";
 import { HOME_TOPICS, HOME_TOPICS_HEADING } from "@/lib/home-content";
-import { topicBySlug } from "@/lib/topics";
+import { topicFigure } from "@/lib/home-topic-figures";
+import type { TopicSlug } from "@/lib/topics";
 
+/**
+ * Home topic cards, figure first: the hub's guide count, one headline figure
+ * with its label, then the topic name as the link line.
+ */
 export function TopicGrid() {
 	return (
 		<section
@@ -17,36 +22,29 @@ export function TopicGrid() {
 			</h2>
 			<ul className="grid grid-cols-2 gap-3 max-[359px]:grid-cols-1 md:grid-cols-4">
 				{HOME_TOPICS.map((t) => {
-					const img = topicBySlug(t.id)?.image;
+					const f = topicFigure(t.id as TopicSlug);
 					return (
 						<li key={t.id} className="flex">
 							<Link
 								href={t.href}
-								className="rc-card flex w-full flex-col items-center rounded-card border border-line bg-white px-3 py-5 text-center text-ink shadow-rc"
+								className="rc-card group flex w-full flex-col rounded-card border border-line bg-white p-4 text-ink shadow-rc md:p-5"
 							>
-								{img ? (
-									<span className="rc-card-art rc-vignette flex max-w-full">
-										{/* biome-ignore lint/performance/noImgElement: static export, pre-sized WebP */}
-										<img
-											src={img.srcSmall}
-											alt=""
-											width={img.width / 2}
-											height={Math.round(img.height / 2)}
-											loading="eager"
-											decoding="async"
-											className="h-24 w-auto max-w-full object-contain md:h-28"
-										/>
-									</span>
-								) : (
-									<span className="flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-strong text-primary">
-										<Icon name={t.icon} size={30} />
-									</span>
-								)}
-								<span className="rc-card-title mt-3 text-base font-bold leading-snug">
-									{t.title}
+								<span className="text-[13px] font-semibold text-muted">
+									{f.guides} {f.guides === 1 ? "guide" : "guides"}
 								</span>
-								<span className="mt-1 text-base leading-snug text-muted">
-									{t.description}
+								<span className="mt-2 text-[clamp(24px,2.2vw,30px)] font-extrabold leading-none tracking-[-0.02em] text-ink">
+									{f.figure}
+								</span>
+								<span className="mb-4 mt-2 text-[15px] leading-snug text-muted">
+									{f.label}
+								</span>
+								<span className="mt-auto flex items-center justify-between gap-2 border-t border-line pt-3">
+									<span className="rc-card-title text-base font-bold leading-snug">
+										{t.title}
+									</span>
+									<span className="rc-answer-go grid h-8 w-8 shrink-0 place-items-center rounded-full bg-sky">
+										<Arrow />
+									</span>
 								</span>
 							</Link>
 						</li>

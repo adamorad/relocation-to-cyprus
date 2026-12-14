@@ -64,7 +64,7 @@ export function ArticleTemplate({
 				<div
 					className={
 						hasToc
-							? "lg:grid lg:grid-cols-[minmax(0,720px)_240px] lg:justify-center lg:gap-x-12 lg:[grid-template-areas:'header_toc'_'body_toc']"
+							? "lg:grid lg:grid-cols-[minmax(0,720px)_300px] lg:justify-between lg:gap-x-12 lg:[grid-template-areas:'header_toc'_'body_toc']"
 							: undefined
 					}
 				>

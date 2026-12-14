@@ -460,7 +460,9 @@ footer :focus-visible,
 		color 180ms ease-out;
 }
 .rc-answer:hover .rc-answer-go,
-.rc-answer:focus-visible .rc-answer-go {
+.rc-answer:focus-visible .rc-answer-go,
+.rc-card:hover .rc-answer-go,
+.rc-card:focus-visible .rc-answer-go {
 	background-color: var(--color-ink);
 	color: #fff;
 }
@@ -497,6 +499,8 @@ footer :focus-visible,
 @media (prefers-reduced-motion: no-preference) {
 	.rc-answer:hover .rc-answer-go,
 	.rc-answer:focus-visible .rc-answer-go,
+	.rc-card:hover .rc-answer-go,
+	.rc-card:focus-visible .rc-answer-go,
 	.rc-btn:hover .rc-arrow,
 	.rc-btn:focus-visible .rc-arrow {
 		transform: translateX(3px);
@@ -690,10 +694,14 @@ nav[data-settled] .rc-pill:not([aria-current]):hover {
 	text-decoration: none;
 	box-shadow: inset 3px 0 0 var(--color-primary);
 }
-.rc-topic-link[aria-current="location"] {
+.rc-topic-link[aria-current="location"],
+.rc-topic-link[aria-current="location"]:hover {
 	background-color: var(--color-ink);
 	border-color: var(--color-ink);
 	color: #fff;
+}
+.rc-topic-link:not([href]) {
+	cursor: default;
 }
 
 /* Guide body: key figures pulled out of a section's prose, and document
