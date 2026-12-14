@@ -43,7 +43,7 @@ const PROVIDERS: ReadonlyArray<InsuranceProvider> = [
 		preExistingCovered: true,
 		gesyCompatible: true,
 		directBillingCyprusHospitals: true,
-		keyNote: `Public health system funded by income-based contributions, with no separate premium. Co-payments apply: ${eur(GESY_AE_COPAY)} per A&E visit and ${eur(GESY_RX_ITEM_COPAY)} per prescription item, capped at ${eur(GESY_ANNUAL_CAP)} a year per person (${eur(GESY_ANNUAL_CAP_REDUCED)} for under-21s, minimum-income recipients and low-income pensioners). Ask the HIO (contact centre 17000) whether you are a beneficiary. Covers GP, specialists, most hospital care. No dental or vision. Wait times for non-emergency specialist appointments can be 4–8 weeks. Most relocators use GeSY + supplemental private insurance.`,
+		keyNote: `Public health system funded by income-based contributions, with no separate premium. Co-payments apply: ${eur(GESY_AE_COPAY)} per A&E visit and ${eur(GESY_RX_ITEM_COPAY)} per prescription item, capped at ${eur(GESY_ANNUAL_CAP)} a year per person (${eur(GESY_ANNUAL_CAP_REDUCED)} for under-21s, minimum-income recipients and low-income pensioners). Ask the HIO (contact centre 17000) whether you are a beneficiary. Covers GP, specialists, most hospital care. No dental or vision. Wait times for non-emergency specialist appointments can be 4 to 8 weeks. Most relocators use GeSY + supplemental private insurance.`,
 		website: "https://www.gesy.org.cy",
 	},
 	{

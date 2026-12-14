@@ -3,9 +3,9 @@ import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { SourcesNote } from "@/components/ui/SourcesNote";
 import { CHILDCARE_TIPS } from "@/lib/childcare";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { topicCrumb } from "@/lib/topic-map";
 import ChildcareNurseriesClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Childcare & Nurseries in Cyprus";

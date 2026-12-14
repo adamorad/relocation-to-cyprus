@@ -3,15 +3,15 @@ import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { ToolTemplate } from "@/components/templates/ToolTemplate";
 import { SourcesNote } from "@/components/ui/SourcesNote";
 import { RENT_SOURCES } from "@/lib/facts/rents";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { toolWebAppJsonLd } from "@/lib/tool-schema";
 import { getTopicForTool, topicCrumb } from "@/lib/topic-map";
 import BudgetBuilderClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
-const title = "Cyprus Monthly Cost of Living Calculator 2026: Budget by City";
+const title = "Cyprus Cost of Living Calculator 2026: Budget by City";
 const description =
-	"Build a realistic monthly budget for living in Cyprus: choose your city (Limassol, Paphos, Larnaca, Ayia Napa), household size, and lifestyle. Rent from October 2026 median asking rents; food, transport and health insurance are estimates from 2025.";
+	"Build a monthly budget for living in Cyprus by city, household size and lifestyle. Rent from October 2026 median asking rents; other costs are 2025 estimates.";
 
 export const metadata: Metadata = {
 	title,

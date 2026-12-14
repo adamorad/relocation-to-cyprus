@@ -17,6 +17,7 @@ import { TemplateMain, type TemplateMainProps } from "./TemplateMain";
 export function HubTemplate({
 	header,
 	headerImage,
+	figures,
 	sponsor,
 	filters,
 	after,
@@ -26,6 +27,8 @@ export function HubTemplate({
 	header: PageHeaderProps;
 	/** Decorative illustration for the band (alt=""; the H1 names the page). */
 	headerImage?: SiteImage;
+	/** Data panel beside the title (HeaderFigures), in place of `headerImage`. */
+	figures?: ReactNode;
 	/** Paid "Sponsored by" unit (SponsorSlot), first thing under the header. */
 	sponsor?: ReactNode;
 	/** Filter row (ChipGroup) shown above the grid. */
@@ -36,8 +39,16 @@ export function HubTemplate({
 }) {
 	return (
 		<TemplateMain {...main}>
-			{headerImage ? (
-				<div className="relative">
+			{figures ? (
+				<PageHeader
+					variant="band"
+					{...header}
+					width="wide"
+					aside={figures}
+					asideWidth="lg:w-[440px] xl:w-[520px]"
+				/>
+			) : headerImage ? (
+				<div className="relative xl:[&>header]:min-h-[400px] xl:[&_header_.max-w-3xl]:max-w-2xl">
 					<PageHeader
 						variant="band"
 						{...header}
@@ -80,7 +91,7 @@ function HeaderArt({ image }: { image: SiteImage }) {
 			height={Math.round(image.height / 2)}
 			loading="lazy"
 			decoding="async"
-			className="pointer-events-none h-auto w-48 object-contain sm:w-56 xl:absolute xl:bottom-8 xl:right-[max(2rem,calc((100%_-_1280px)/2_+_2rem))] xl:max-h-[calc(100%_-_3rem)] xl:w-[280px]"
+			className="pointer-events-none h-auto w-48 object-contain sm:w-56 xl:absolute xl:bottom-8 xl:right-[max(2rem,calc((100%_-_1280px)/2_+_2rem))] xl:max-h-[calc(100%_-_3rem)] xl:w-[520px]"
 		/>
 	);
 }

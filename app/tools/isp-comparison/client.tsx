@@ -98,7 +98,7 @@ export default function ISPComparisonPage() {
 			href={website}
 			target="_blank"
 			rel="noopener noreferrer"
-			className="font-bold text-ink hover:text-primary"
+			className="-mx-1 inline-flex min-h-11 items-center rounded px-1 font-bold text-ink underline-offset-4 transition-colors hover:bg-sky hover:underline hover:decoration-2 focus-visible:bg-sky focus-visible:underline focus-visible:decoration-2"
 		>
 			{name}
 		</a>
@@ -169,10 +169,43 @@ export default function ISPComparisonPage() {
 						and promotions, so this page does not quote them. Use the links
 						below to see current plans on each provider site.
 					</p>
+					{/* Phones: one stacked block per provider; the 4-column table wraps badly below 640px. */}
+					<ul
+						aria-label="Home broadband providers in Cyprus"
+						className="space-y-3 sm:hidden"
+					>
+						{BROADBAND.map((isp) => (
+							<li
+								key={isp.name}
+								className="rounded-card border border-line bg-white px-4 py-2"
+							>
+								{providerLink(isp.name, isp.website)}
+								<dl className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-3 text-sm">
+									<dt className="text-muted">Type</dt>
+									<dd>
+										<Badge>{TYPE_LABEL[isp.type]}</Badge>
+									</dd>
+									<dt className="text-muted">English website</dt>
+									<dd className="text-ink">
+										{isp.englishSupport ? "Yes" : "No"}
+									</dd>
+								</dl>
+								<a
+									href={isp.website}
+									target="_blank"
+									rel="noopener noreferrer"
+									className="inline-flex min-h-11 items-center text-sm text-primary-hover underline underline-offset-4 hover:decoration-2"
+								>
+									Check current plans and prices
+								</a>
+							</li>
+						))}
+					</ul>
 					<DataTable
 						caption="Home broadband providers in Cyprus"
 						hideCaption
 						zebra
+						className="hidden sm:block"
 						columns={[
 							{ header: "Provider" },
 							{ header: "Type" },
@@ -187,7 +220,7 @@ export default function ISPComparisonPage() {
 								href={isp.website}
 								target="_blank"
 								rel="noopener noreferrer"
-								className="text-primary hover:underline"
+								className="inline-flex min-h-11 items-center text-primary-hover underline underline-offset-4 hover:decoration-2"
 							>
 								Check plans
 							</a>,
@@ -219,7 +252,7 @@ export default function ISPComparisonPage() {
 									href={isp.checkerUrl}
 									target="_blank"
 									rel="noopener noreferrer"
-									className="mt-2 inline-block text-sm text-primary hover:underline"
+									className="mt-1 inline-flex min-h-11 items-center text-sm text-primary-hover underline underline-offset-4 hover:decoration-2"
 								>
 									Check your address with {isp.name}
 								</a>
@@ -246,7 +279,7 @@ export default function ISPComparisonPage() {
 								href={c.website}
 								target="_blank"
 								rel="noopener noreferrer"
-								className="text-primary hover:underline"
+								className="inline-flex min-h-11 items-center text-primary-hover underline underline-offset-4 hover:decoration-2"
 							>
 								Check plans
 							</a>,

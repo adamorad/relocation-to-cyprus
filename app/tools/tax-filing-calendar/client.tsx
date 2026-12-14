@@ -34,7 +34,7 @@ const DEADLINES: Deadline[] = [
 		month: 4,
 		day: 30,
 		title: "Audited Accounts Submission",
-		formRef: "–",
+		formRef: "",
 		description:
 			"Companies with turnover over €70,000 must submit audited financial accounts for the previous year to the Tax Department.",
 		taxpayer: "company",
@@ -54,7 +54,7 @@ const DEADLINES: Deadline[] = [
 		month: 7,
 		day: 31,
 		title: "Provisional Tax: 1st Instalment",
-		formRef: "–",
+		formRef: "",
 		description:
 			"First of two equal instalments of provisional tax for the current year, based on your estimated taxable income. Applies to companies and to self-employed people. Check the dates with the Tax Department.",
 		taxpayer: "both",
@@ -64,7 +64,8 @@ const DEADLINES: Deadline[] = [
 		year: Number(TD1_DEADLINE_TAX_YEAR_2025.slice(0, 4)),
 		month: Number(TD1_DEADLINE_TAX_YEAR_2025.slice(5, 7)),
 		day: Number(TD1_DEADLINE_TAX_YEAR_2025.slice(8, 10)),
-		title: "Individual Income Tax Return for tax year 2025: extended deadline (passed)",
+		title:
+			"Individual Income Tax Return for tax year 2025: extended deadline (passed)",
 		formRef: "TD1",
 		description:
 			"The 2025 individual return (TD1) deadline was extended to 30 November 2026 (reported by the Tax Commissioner). That date has passed. If you have not filed, file now; late-filing penalties and interest may apply. Check tax.gov.cy for any further announcement.",
@@ -75,7 +76,7 @@ const DEADLINES: Deadline[] = [
 		month: 12,
 		day: 31,
 		title: "Provisional Tax: 2nd Instalment",
-		formRef: "–",
+		formRef: "",
 		description:
 			"Second and final instalment of provisional tax for the current year. Check the dates with the Tax Department.",
 		taxpayer: "both",
@@ -247,7 +248,7 @@ export default function TaxFilingCalendarPage() {
 															{deadline.day} {MONTH_NAMES[month - 1]}
 															{deadline.year ? ` ${deadline.year}` : ""}
 														</span>
-														{deadline.formRef !== "–" && (
+														{deadline.formRef && (
 															<Badge>{deadline.formRef}</Badge>
 														)}
 														<Badge>{taxpayerLabel(deadline.taxpayer)}</Badge>

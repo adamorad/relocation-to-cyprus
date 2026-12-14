@@ -20,7 +20,7 @@ export function Chip({
 			type="button"
 			onClick={onClick}
 			aria-pressed={selected}
-			className={`inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap rounded-full border px-4 text-sm font-semibold transition-colors ${
+			className={`rc-chip inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap rounded-full border px-4 text-sm font-semibold transition-colors ${
 				selected
 					? "border-primary bg-primary text-white hover:bg-primary-hover"
 					: "border-line bg-white text-ink hover:bg-sky"

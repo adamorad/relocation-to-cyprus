@@ -5,10 +5,10 @@ import { ButtonLink } from "@/components/ui/Button";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
 import { Section } from "@/components/ui/Section";
 import { GUIDES } from "@/lib/guides";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { REGIONS } from "@/lib/regions";
 import { SECTIONS_INDEX } from "@/lib/sections-index";
 import { TOOLS } from "@/lib/tools-index";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "About RealCy.app";

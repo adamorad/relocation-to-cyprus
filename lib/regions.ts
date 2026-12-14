@@ -102,10 +102,10 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 		healthcare: [
 			"Paphos General Hospital is the main public facility and part of GeSY, the national healthcare system that most legal residents can register with after immigration formalities (ask the Health Insurance Organisation on 17000 about your own eligibility). Contributions are deducted at source for employees and pensioners; private health insurance is still common but no longer essential.",
 			"Iasis Hospital and Evangelistria Medical Center cover most specialties privately, with shorter waits than GeSY for non-urgent referrals. For anything genuinely complex (major cardiac, oncology, neurosurgery) most expats still drive to Limassol or Nicosia. Pharmacies are abundant, English-speaking, and dispense most common UK and EU prescriptions without trouble.",
-			"Dental and optical care are private only and reasonably priced (a standard cleaning runs €40–€60). Call 112 in an emergency, as anywhere in the EU. Response can be slower in inland villages.",
+			"Dental and optical care are private only and reasonably priced (a standard cleaning runs €40 to €60). Call 112 in an emergency, as anywhere in the EU. Response can be slower in inland villages.",
 		],
 		schools: [
-			`The International School of Paphos is the largest: British curriculum from age 3 to 18, fees from ${eur(FEES_ISP.from)} (pre-reception and reception) to ${eur(FEES_ISP.to)} (sixth form) in 2026-27, and a waiting list at the upper end. Aspire Private British School (ages 4–18, ~14 per class, €5,500–€8,500) has a strong reputation among the British and Israeli communities.`,
+			`The International School of Paphos is the largest: British curriculum from age 3 to 18, fees from ${eur(FEES_ISP.from)} (pre-reception and reception) to ${eur(FEES_ISP.to)} (sixth form) in 2026-27, and a waiting list at the upper end. Aspire Private British School (ages 4 to 18, ~14 per class, €5,500 to €8,500) has a strong reputation among the British and Israeli communities.`,
 			"Public Greek-medium schools are free, and the education ministry runs a Greek-as-a-second-language programme for newly-arrived expat children. For university, most Paphos teens commute to the University of Cyprus campus in Nicosia or Cyprus University of Technology in Limassol; Neapolis University in Paphos offers psychology, law and business (undergraduate and postgraduate).",
 		],
 		leisure: [
@@ -118,19 +118,19 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 			rows: [
 				{
 					item: "Utilities (electricity, water, internet, mobile)",
-					amount: "€180–€250",
+					amount: "€180 to €250",
 				},
 				{
 					item: "Common charges (development with a pool)",
-					amount: "€120–€200",
+					amount: "€120 to €200",
 				},
-				{ item: "Municipal taxes and refuse", amount: "€25–€40" },
-				{ item: "Groceries for two", amount: "€450–€600" },
-				{ item: "Eating out 3 times a week", amount: "€250–€400" },
-				{ item: "One car, all-in", amount: "€180–€280" },
-				{ item: "Private health top-up", amount: "€80–€140 per person" },
+				{ item: "Municipal taxes and refuse", amount: "€25 to €40" },
+				{ item: "Groceries for two", amount: "€450 to €600" },
+				{ item: "Eating out 3 times a week", amount: "€250 to €400" },
+				{ item: "One car, all-in", amount: "€180 to €280" },
+				{ item: "Private health top-up", amount: "€80 to €140 per person" },
 			],
-			total: "roughly €1,500–€2,200",
+			total: "roughly €1,500 to €2,200",
 			notes: [
 				`Before travel, schooling and larger discretionary spending; utilities vary with aircon use. Lidl is the cheapest chain; Sklavenitis and Alphamega are the main full-range supermarkets. The median asking rent for a two-bedroom apartment in Paphos district was about ${rentMedian("Paphos", 2)} a month in ${RENT_MONTH_LABEL} (half of listings between ${eur(RENTS.Paphos[2].p25)} and ${eur(RENTS.Paphos[2].p75)}; ${RENT_SOURCE_NAME}). ${RENT_AGREED_NOTE}`,
 			],
@@ -149,7 +149,7 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 		property: [
 			{
 				heading: "Who buys in Paphos",
-				body: "The Paphos buyer profile skews older and quieter than the rest of the island. A typical new resident is 50–65, often retired or semi-retired, sometimes a family with school-age children who picked Paphos for the international schools and the predictable climate. Russian-speaking families used to be the dominant non-EU buyer group; since 2022 that has cooled significantly and been replaced by Israeli families, Ukrainian relocators and a steady trickle from the UK who never quite finished their post-Brexit move. Paphos is the part of Cyprus that has leaned hardest into the relocation market over the past decade. Sunshine and winter warmth are the single most-cited reason buyers give for choosing it over the rest of the island, and many new developments now ship with dedicated home-office floor plans.",
+				body: "The Paphos buyer profile skews older and quieter than the rest of the island. A typical new resident is 50 to 65, often retired or semi-retired, sometimes a family with school-age children who picked Paphos for the international schools and the predictable climate. Russian-speaking families used to be the dominant non-EU buyer group; since 2022 that has cooled significantly and been replaced by Israeli families, Ukrainian relocators and a steady trickle from the UK who never quite finished their post-Brexit move. Paphos is the part of Cyprus that has leaned hardest into the relocation market over the past decade. Sunshine and winter warmth are the single most-cited reason buyers give for choosing it over the rest of the island, and many new developments now ship with dedicated home-office floor plans.",
 			},
 			{
 				heading: "What new developments here look like",
@@ -157,11 +157,11 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 			},
 			{
 				heading: "Common buyer mistakes",
-				body: "Paphos buyers most often regret three things. First, picking the development on summer visits only: Paphos is dramatically quieter in winter, and a marina-front block that feels lively in August can feel deserted in February. Visit at least once in the November–February window before committing. Second, underestimating title-deed timelines: Cypriot developers historically delivered title deeds slowly, sometimes years after handover; ask your lawyer for the specific developer's recent track record and insist on a contract that protects you in the interim. Third, buying inland-village stone houses that look idyllic in photos but lack the road, water, internet and emergency-services infrastructure that coastal areas take for granted. If you want a stone village house, do an overnight stay first and check mobile signal, fibre availability and supermarket distance.",
+				body: "Paphos buyers most often regret three things. First, picking the development on summer visits only: Paphos is dramatically quieter in winter, and a marina-front block that feels lively in August can feel deserted in February. Visit at least once in the November to February window before committing. Second, underestimating title-deed timelines: Cypriot developers historically delivered title deeds slowly, sometimes years after handover; ask your lawyer for the specific developer's recent track record and insist on a contract that protects you in the interim. Third, buying inland-village stone houses that look idyllic in photos but lack the road, water, internet and emergency-services infrastructure that coastal areas take for granted. If you want a stone village house, do an overnight stay first and check mobile signal, fibre availability and supermarket distance.",
 			},
 			{
 				heading: "Buyer and residency questions",
-				body: "Can non-EU buyers get a mortgage? Yes, Cyprus banks lend to non-residents at 30–50% deposit and rates 0.5–1.5 points above the EU average; expect 4 to 8 weeks from offer to drawdown. Is the €300,000 residency threshold per couple or per applicant? Per family unit: one purchase qualifies the buyer, spouse and dependent children. How long do you need to be in Cyprus to keep the permit alive? Permanent Residency by Investment requires only one visit every two years; tax residency under the 60-day rule requires 60 days in country plus various other conditions. Are there capital-gains taxes if I sell later? Yes, 20% on Cypriot real-estate gains, with reliefs for primary residence and long-term ownership. Confirm specifics with a local tax adviser, as Cypriot rules update frequently.",
+				body: "Can non-EU buyers get a mortgage? Yes, Cyprus banks lend to non-residents at 30 to 50% deposit and rates 0.5 to 1.5 points above the EU average; expect 4 to 8 weeks from offer to drawdown. Is the €300,000 residency threshold per couple or per applicant? Per family unit: one purchase qualifies the buyer, spouse and dependent children. How long do you need to be in Cyprus to keep the permit alive? Permanent Residency by Investment requires only one visit every two years; tax residency under the 60-day rule requires 60 days in country plus various other conditions. Are there capital-gains taxes if I sell later? Yes, 20% on Cypriot real-estate gains, with reliefs for primary residence and long-term ownership. Confirm specifics with a local tax adviser, as Cypriot rules update frequently.",
 			},
 		],
 	},
@@ -179,11 +179,11 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 		oneLiner:
 			"The business capital and biggest new-build market: high-rise coastal living and a young international workforce.",
 		summary:
-			"Daily life in Limassol: areas, traffic and transport, hospitals, international schools, beaches and a sample monthly budget for Cyprus's most dynamic and most expensive city.",
+			"Daily life in Limassol: areas, traffic, hospitals, international schools, beaches and a sample monthly budget for Cyprus's most expensive city.",
 		intro:
 			"Limassol is the second largest city in Cyprus and, by a wide margin, the most dynamic. Strung along about fifteen kilometres of southern seafront, it is home to the shipping industry, most of the tech and fintech employers, and the island's largest concentration of international families.",
 		areas: [
-			"The skyline has changed more in five years than in the previous fifty: half a dozen 30-plus-storey towers (mostly on a 1.5 km strip in Neapolis and Agios Tychon), a marina, a casino resort and constant mid-rise building behind the seafront. Neapolis, Germasogeia and central Limassol are the desirable central areas; Ypsonas, Polemidia and Erimi are 30–50% cheaper for equivalent space, 15–25 minutes from the centre.",
+			"The skyline has changed more in five years than in the previous fifty: half a dozen 30-plus-storey towers (mostly on a 1.5 km strip in Neapolis and Agios Tychon), a marina, a casino resort and constant mid-rise building behind the seafront. Neapolis, Germasogeia and central Limassol are the desirable central areas; Ypsonas, Polemidia and Erimi are 30 to 50% cheaper for equivalent space, 15 to 25 minutes from the centre.",
 			"If you move to Cyprus to work for a company, you almost certainly land here. Newcomers average 30 to 45 and are almost always working: Wargaming, Revolut, eToro, Exness, NEXTEN, JetBrains, the shipping firms and many forex brokers and crypto outfits have substantial Limassol headcount. The city is heavily Russian-speaking (a legacy of two decades of Russian investment), but the workforce is international: Greek, French, Israeli, Indian, South African. The social pace is genuinely European, with late dinners and busy bars on weekday evenings.",
 		],
 		gettingAround: [
@@ -192,7 +192,7 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 		],
 		healthcare: [
 			"Limassol has the best private hospital infrastructure on the island. Mediterranean Hospital of Cyprus is the largest and most internationally certified; the German Oncology Center handles cancer treatment that previously sent patients abroad; Ygia Polyclinic, Limassol General (public, GeSY) and Apollonion-Limassol cover most specialties.",
-			"GeSY registration is straightforward for legal residents and gives you a personal doctor and specialist referrals, mostly without out-of-pocket cost. Non-urgent specialist waits can run weeks, so many expats keep private cover: typically €80–€180 a month for an adult under 50. Dental care is private only: €40–€80 for a cleaning, €600–€1,200 for a single implant. English-fluent specialists are easy to find in almost any field; many physicians trained in the UK.",
+			"GeSY registration is straightforward for legal residents and gives you a personal doctor and specialist referrals, mostly without out-of-pocket cost. Non-urgent specialist waits can run weeks, so many expats keep private cover: typically €80 to €180 a month for an adult under 50. Dental care is private only: €40 to €80 for a cleaning, €600 to €1,200 for a single implant. English-fluent specialists are easy to find in almost any field; many physicians trained in the UK.",
 		],
 		schools: [
 			`Limassol has the strongest international schools in Cyprus, plus several Greek private schools and public schools that increasingly accommodate international children. The Heritage Private School (Palodia) is the most prestigious: British curriculum from 3 to 18, IB Diploma at sixth form, ${feeRange(FEES_HERITAGE)} a year (2026-27), and up to a 12-month wait for senior years. Foley's (${feeRange(FEES_FOLEYS)}) and The Grammar School Limassol (secondary only, ${feeRange(FEES_GRAMMAR_LIMASSOL)} for non-Cypriot pupils) have strong A-level results. The American Academy Limassol teaches an American curriculum to AP level. Several private Russian schools remain, though enrolment has dropped sharply since 2022.`,
@@ -206,18 +206,18 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 			summary:
 				"The most expensive city in Cyprus. Sample costs for a couple owning a two-bedroom apartment outright in Neapolis, Germasogeia or central Limassol.",
 			rows: [
-				{ item: "Utilities", amount: "€220–€320" },
+				{ item: "Utilities", amount: "€220 to €320" },
 				{
 					item: "Tower common charges (lifts, gym, pool, security)",
-					amount: "€250–€500",
+					amount: "€250 to €500",
 				},
-				{ item: "Municipal", amount: "€30–€50" },
-				{ item: "Groceries", amount: "€500–€700" },
-				{ item: "Restaurants 3–4 times a week", amount: "€400–€700" },
-				{ item: "One car, all-in", amount: "€200–€300" },
-				{ item: "Private health top-up", amount: "€100–€180 per person" },
+				{ item: "Municipal", amount: "€30 to €50" },
+				{ item: "Groceries", amount: "€500 to €700" },
+				{ item: "Restaurants 3 to 4 times a week", amount: "€400 to €700" },
+				{ item: "One car, all-in", amount: "€200 to €300" },
+				{ item: "Private health top-up", amount: "€100 to €180 per person" },
 			],
-			total: "roughly €1,900–€2,950",
+			total: "roughly €1,900 to €2,950",
 			notes: [
 				`Rent is extra: the median asking rent for a two-bedroom apartment in Limassol district was about ${rentMedian("Limassol", 2)} a month in ${RENT_MONTH_LABEL}, and half of listings asked between ${eur(RENTS.Limassol[2].p25)} and ${eur(RENTS.Limassol[2].p75)} (${RENT_SOURCE_NAME}, n=${RENTS.Limassol[2].n.toLocaleString("en-GB")}). That median is about ${rentPremiumPct("Limassol", "Paphos")}% above Paphos and ${rentPremiumPct("Limassol", "Larnaca")}% above Larnaca, and the most expensive seafront towers ask several times the median. ${RENT_AGREED_NOTE} Limassol has consistently topped Cyprus's cost-of-living index, and newcomers consistently underestimate the gap.`,
 			],
@@ -273,7 +273,7 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 		oneLiner:
 			"The country's main airport hub: relaxed coastal living at noticeably lower prices than Limassol.",
 		summary:
-			"Daily life in Larnaca: areas, the airport and getting around, hospitals, schools, Finikoudes and the salt lake, and a sample monthly budget for Cyprus's cheapest major city.",
+			"Daily life in Larnaca: areas, the airport, hospitals, schools, Finikoudes and the salt lake, and a monthly budget for Cyprus's cheapest major city.",
 		intro:
 			"Larnaca hosts the country's primary international airport and has its own long sandy beach, Finikoudes, right against the city centre. It is more low-key than Limassol or Paphos: fewer towers, less polish, more weekday lunch traffic from people who actually live and work in the city.",
 		areas: [
@@ -286,10 +286,10 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 		],
 		healthcare: [
 			"Larnaca General Hospital is the main public facility, fully integrated with GeSY. It is less specialised than the larger Nicosia or Limassol public hospitals: for major surgeries and oncology, referrals often go to Nicosia. Private healthcare has expanded fast: ECO Medical Center, Iasis-Larnaca and Apollonion Larnaca cover most outpatient specialties with English-speaking staff and shorter waits than GeSY.",
-			"Cardiac and orthopaedic specialists are well-represented locally; complex paediatrics, oncology and neurosurgery still tend to flow toward Mediterranean Hospital in Limassol or the New Nicosia General. Pharmacies are everywhere and reliable. Dental care is private only (€40–€60 cleaning, €700–€1,400 implant). Emergency response is good in the city; from inland villages the nearest A&E may be 20–30 minutes away. 112 works throughout the district.",
+			"Cardiac and orthopaedic specialists are well-represented locally; complex paediatrics, oncology and neurosurgery still tend to flow toward Mediterranean Hospital in Limassol or the New Nicosia General. Pharmacies are everywhere and reliable. Dental care is private only (€40 to €60 cleaning, €700 to €1,400 implant). Emergency response is good in the city; from inland villages the nearest A&E may be 20 to 30 minutes away. 112 works throughout the district.",
 		],
 		schools: [
-			`The international school market is smaller than in Limassol or Paphos but growing. The American Academy Larnaca (ages 4 to 18, American-style curriculum, SAT preparation, ${feeRange(FEES_AMERICAN_ACADEMY_LARNACA)} in 2026-27) is the best known. Pascal Private School's Larnaca campus (British curriculum, same ages) is the standard pick for UK-bound students, and The Med High School (12–18) has a tighter academic focus. Several smaller British-curriculum primary schools serve under-12s.`,
+			`The international school market is smaller than in Limassol or Paphos but growing. The American Academy Larnaca (ages 4 to 18, American-style curriculum, SAT preparation, ${feeRange(FEES_AMERICAN_ACADEMY_LARNACA)} in 2026-27) is the best known. Pascal Private School's Larnaca campus (British curriculum, same ages) is the standard pick for UK-bound students, and The Med High School (12 to 18) has a tighter academic focus. Several smaller British-curriculum primary schools serve under-12s.`,
 			"Public Greek-medium schools are free, and the district education authority has been particularly responsive to international families: schools in Pervolia, Kiti and Aradippou increasingly have meaningful expat representation.",
 		],
 		leisure: [
@@ -300,18 +300,21 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 			summary:
 				"The cheapest of the major Cypriot cities. Sample costs for a couple owning a two-bedroom apartment outright in or near the centre.",
 			rows: [
-				{ item: "Utilities", amount: "€170–€240" },
-				{ item: "Common charges (building with a pool)", amount: "€100–€180" },
-				{ item: "Municipal taxes", amount: "€25–€40" },
+				{ item: "Utilities", amount: "€170 to €240" },
+				{
+					item: "Common charges (building with a pool)",
+					amount: "€100 to €180",
+				},
+				{ item: "Municipal taxes", amount: "€25 to €40" },
 				{
 					item: "Groceries (Lidl, Sklavenitis, Alphamega)",
-					amount: "€420–€580",
+					amount: "€420 to €580",
 				},
-				{ item: "Restaurants 3 times a week", amount: "€230–€370" },
-				{ item: "One car, all-in", amount: "€170–€260" },
-				{ item: "Private health top-up", amount: "€70–€140 per person" },
+				{ item: "Restaurants 3 times a week", amount: "€230 to €370" },
+				{ item: "One car, all-in", amount: "€170 to €260" },
+				{ item: "Private health top-up", amount: "€70 to €140 per person" },
 			],
-			total: "roughly €1,400–€2,050",
+			total: "roughly €1,400 to €2,050",
 			notes: [
 				`Before discretionary spending. The median asking rent for a two-bedroom apartment in Larnaca district was about ${rentMedian("Larnaca", 2)} a month in ${RENT_MONTH_LABEL} (half of listings between ${eur(RENTS.Larnaca[2].p25)} and ${eur(RENTS.Larnaca[2].p75)}; ${RENT_SOURCE_NAME}, n=${RENTS.Larnaca[2].n}), well below Limassol. ${RENT_AGREED_NOTE}`,
 			],
@@ -341,7 +344,7 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 			},
 			{
 				heading: "What new developments here look like",
-				body: "The Larnaca new-build pipeline has tripled in the past four years and is now the second largest after Limassol. The dominant product is the mid-rise apartment block, six to nine storeys, often on or near Mackenzie Beach, the city centre, or the strip running between the salt lake and the airport. A two-bedroom apartment in a 2024–2026 delivery comes in between €180,000 and €380,000; three-bedroom roof gardens and sky-villas in the better-located blocks now sit around €500,000–€700,000. Villas in the inland villages (Kiti, Pyla, Aradippou) start around €450,000 for a new three-bed with a small pool and reach €900,000–€1.2 million for larger plots with sea views from the foothills. Larnaca pricing is, on average, 30% below Limassol for equivalent specification.",
+				body: "The Larnaca new-build pipeline has tripled in the past four years and is now the second largest after Limassol. The dominant product is the mid-rise apartment block, six to nine storeys, often on or near Mackenzie Beach, the city centre, or the strip running between the salt lake and the airport. A two-bedroom apartment in a 2024 to 2026 delivery comes in between €180,000 and €380,000; three-bedroom roof gardens and sky-villas in the better-located blocks now sit around €500,000 to €700,000. Villas in the inland villages (Kiti, Pyla, Aradippou) start around €450,000 for a new three-bed with a small pool and reach €900,000 to €1.2 million for larger plots with sea views from the foothills. Larnaca pricing is, on average, 30% below Limassol for equivalent specification.",
 			},
 			{
 				heading: "Common buyer mistakes",
@@ -371,11 +374,11 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 		intro:
 			"The Famagusta free area (colloquially Ayia Napa, though it also includes Protaras, Paralimni and Kapparis) is the south-eastern tip of the Republic of Cyprus. Europe's club capital in the early 2000s, Ayia Napa is reinventing itself as a family-oriented Mediterranean resort, with a quieter year-round expat community behind the summer reputation.",
 		areas: [
-			"Year-round expats live particularly in Paralimni and Protaras. The community is the smallest of the four cities covered here, but committed: British families who came in the 1990s and 2000s and never left after a holiday, with a tight social network around the Protaras seafront and the inland villages; Lebanese families who became a year-round presence after the 2019–2024 instability in Beirut; and Israeli families, the fastest-growing group since 2023, who generally choose Protaras for its more residential feel. Cypriots mostly live in the inland villages (Sotira, Liopetri, Frenaros) rather than the resort towns.",
-			"The resort towns slow down dramatically from November to March. In return you get the warmest sea on the island (typically 27–28 °C in summer, well into October) and the country's highest concentration of Blue Flag beaches.",
+			"Year-round expats live particularly in Paralimni and Protaras. The community is the smallest of the four cities covered here, but committed: British families who came in the 1990s and 2000s and never left after a holiday, with a tight social network around the Protaras seafront and the inland villages; Lebanese families who became a year-round presence after the 2019 to 2024 instability in Beirut; and Israeli families, the fastest-growing group since 2023, who generally choose Protaras for its more residential feel. Cypriots mostly live in the inland villages (Sotira, Liopetri, Frenaros) rather than the resort towns.",
+			"The resort towns slow down dramatically from November to March. In return you get the warmest sea on the island (typically 27 to 28 °C in summer, well into October) and the country's highest concentration of Blue Flag beaches.",
 		],
 		gettingAround: [
-			"This is the part of the Republic furthest from both major airports. Larnaca Airport is 35–45 minutes from Protaras and 40–50 minutes from Ayia Napa, depending on traffic; there is no airport closer, and Paphos is 2 hours away.",
+			"This is the part of the Republic furthest from both major airports. Larnaca Airport is 35 to 45 minutes from Protaras and 40 to 50 minutes from Ayia Napa, depending on traffic; there is no airport closer, and Paphos is 2 hours away.",
 		],
 		healthcare: [
 			"Paralimni General Hospital is the public (GeSY) hospital for the whole area. It handles common emergencies and routine care, but its specialty depth is the thinnest of any major hospital on the island: anything complex (cardiac surgery, oncology, neurosurgery) is referred to Larnaca, Nicosia or Limassol. Private clinics are limited but growing: ECO Larnaca has a Paralimni satellite, and a handful of private GPs and dentists serve the resort towns year-round.",
@@ -383,7 +386,7 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 		],
 		schools: [
 			"The area has the thinnest international-school market of the four cities: the only registered English-language private school is Xenion in Paralimni, plus a handful of preschools and kindergartens. Public Greek-medium schools in Paralimni and Sotira are good and have absorbed a meaningful number of expat children, particularly in primary.",
-			"Secondary school is the genuine challenge: most families commute to The American Academy Larnaca (35–45 minutes each way) or one of the Larnaca British schools, or board. For families with several school-age children it is the most-cited reason for choosing Larnaca instead. The area lacks any local university campus; students typically attend Nicosia or Limassol institutions or go abroad.",
+			"Secondary school is the genuine challenge: most families commute to The American Academy Larnaca (35 to 45 minutes each way) or one of the Larnaca British schools, or board. For families with several school-age children it is the most-cited reason for choosing Larnaca instead. The area lacks any local university campus; students typically attend Nicosia or Limassol institutions or go abroad.",
 		],
 		leisure: [
 			"This region has the strongest beach inventory on the island. Nissi Beach (Ayia Napa) is the classic: pure white sand, shallow turquoise water, beach bars, lifeguarded. Konnos Beach, between Ayia Napa and Protaras, is a small protected cove with pine trees down to the sand, frequently voted Cyprus's prettiest beach. Fig Tree Bay (Protaras) is the family default: long, sandy and gently shelving, with a small island swimmable from shore.",
@@ -393,21 +396,21 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 			summary:
 				"Similar to Larnaca year-round, with seasonal quirks. Off-season sample costs for a couple owning a two-bedroom apartment outright in Protaras or Paralimni.",
 			rows: [
-				{ item: "Utilities", amount: "€170–€260" },
-				{ item: "Resort-complex common charges", amount: "€150–€280" },
-				{ item: "Municipal", amount: "€25–€40" },
-				{ item: "Groceries", amount: "€430–€590" },
+				{ item: "Utilities", amount: "€170 to €260" },
+				{ item: "Resort-complex common charges", amount: "€150 to €280" },
+				{ item: "Municipal", amount: "€25 to €40" },
+				{ item: "Groceries", amount: "€430 to €590" },
 				{
 					item: "Restaurants 3 times a week (summer doubles)",
-					amount: "€220–€370",
+					amount: "€220 to €370",
 				},
-				{ item: "One car", amount: "€170–€260" },
-				{ item: "Private health top-up", amount: "€70–€140 per person" },
+				{ item: "One car", amount: "€170 to €260" },
+				{ item: "Private health top-up", amount: "€70 to €140 per person" },
 			],
-			total: "roughly €1,470–€2,170 off-season",
+			total: "roughly €1,470 to €2,170 off-season",
 			notes: [
-				"Resort amenities push common charges above equivalent Larnaca buildings. From June to September restaurants charge resort prices (30–50% higher than off-season) and supermarket lines are long; owners often hold off big spending until October.",
-				`Long-term rentals are scarce because most units are aimed at holiday letting: expect €750–€1,400 for a year-round two-bedroom, and significantly more if the lease includes the high season. ${RENT_SOURCE_NAME} listed only ${RENTS["Ayia Napa"][2].n} two-bedroom apartments for long-term rent across the whole Famagusta free area on ${RENT_SAMPLED_LABEL}, with a median asking rent of about ${rentMedian("Ayia Napa", 2)} and half between ${eur(RENTS["Ayia Napa"][2].p25)} and ${eur(RENTS["Ayia Napa"][2].p75)}.`,
+				"Resort amenities push common charges above equivalent Larnaca buildings. From June to September restaurants charge resort prices (30 to 50% higher than off-season) and supermarket lines are long; owners often hold off big spending until October.",
+				`Long-term rentals are scarce because most units are aimed at holiday letting: expect €750 to €1,400 for a year-round two-bedroom, and significantly more if the lease includes the high season. ${RENT_SOURCE_NAME} listed only ${RENTS["Ayia Napa"][2].n} two-bedroom apartments for long-term rent across the whole Famagusta free area on ${RENT_SAMPLED_LABEL}, with a median asking rent of about ${rentMedian("Ayia Napa", 2)} and half between ${eur(RENTS["Ayia Napa"][2].p25)} and ${eur(RENTS["Ayia Napa"][2].p75)}.`,
 			],
 		},
 		faqs: [
@@ -431,7 +434,7 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 		property: [
 			{
 				heading: "Who buys in the south-east",
-				body: "The Famagusta free area has the smallest year-round expat community of any region on this map, but a disproportionately committed one. The dominant group is British: a generation of buyers who came in the 1990s and 2000s and built up a tight social network around the Protaras seafront and the inland villages. Lebanese families with summer homes have become a year-round presence since the 2019–2024 instability in Beirut, and Israeli families are now the fastest-growing inbound segment, generally choosing Protaras over Ayia Napa proper for the slightly more residential feel.",
+				body: "The Famagusta free area has the smallest year-round expat community of any region on this map, but a disproportionately committed one. The dominant group is British: a generation of buyers who came in the 1990s and 2000s and built up a tight social network around the Protaras seafront and the inland villages. Lebanese families with summer homes have become a year-round presence since the 2019 to 2024 instability in Beirut, and Israeli families are now the fastest-growing inbound segment, generally choosing Protaras over Ayia Napa proper for the slightly more residential feel.",
 			},
 			{
 				heading: "What new developments here look like",
@@ -439,7 +442,7 @@ export const REGIONS: ReadonlyArray<RegionInfo> = [
 			},
 			{
 				heading: "Common buyer mistakes",
-				body: "The single most-regretted SE purchase is the 'summer-romance' buy: visiting once in August, falling for the beaches, and committing to a year-round residence that proves dramatically quieter in winter. A meaningful share of Ayia Napa expat families end up buying a second base in Larnaca or Limassol within two years, specifically for the November–March months. Second mistake: buying purely for holiday-let yield without modelling realistic occupancy. Holiday-let returns in Protaras and Ayia Napa can be strong (6–9% gross) but assume 90+ nights/year of high-season demand and competitive pricing against an ever-growing supply. Use the local Booking.com data to triangulate before signing. Third, school logistics: if you have secondary-age children, the commute to Larnaca will dominate your daily life. Fourth, certain coastal developments are vulnerable to construction noise from the broader Famagusta-area rebuilding; the post-1974 displaced communities are still in slow process of returning to certain areas, and local construction activity can be heavier than the existing skyline suggests.",
+				body: "The single most-regretted SE purchase is the 'summer-romance' buy: visiting once in August, falling for the beaches, and committing to a year-round residence that proves dramatically quieter in winter. A meaningful share of Ayia Napa expat families end up buying a second base in Larnaca or Limassol within two years, specifically for the November to March months. Second mistake: buying purely for holiday-let yield without modelling realistic occupancy. Holiday-let returns in Protaras and Ayia Napa can be strong (6 to 9% gross) but assume 90+ nights/year of high-season demand and competitive pricing against an ever-growing supply. Use the local Booking.com data to triangulate before signing. Third, school logistics: if you have secondary-age children, the commute to Larnaca will dominate your daily life. Fourth, certain coastal developments are vulnerable to construction noise from the broader Famagusta-area rebuilding; the post-1974 displaced communities are still in slow process of returning to certain areas, and local construction activity can be heavier than the existing skyline suggests.",
 			},
 			{
 				heading: "Buyer questions",

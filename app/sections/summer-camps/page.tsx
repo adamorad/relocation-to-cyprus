@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { SUMMER_CAMP_TIPS, SUMMER_CAMPS } from "@/lib/summer-camps";
 import { topicCrumb } from "@/lib/topic-map";
 import SummerCampsClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = `Kids Camps in Cyprus: ${SUMMER_CAMPS.length} Day and Residential Camps`;

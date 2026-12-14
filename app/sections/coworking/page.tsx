@@ -3,9 +3,9 @@ import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { COWORK_SPACES, COWORK_TIPS } from "@/lib/coworking";
 import { itemListJsonLd } from "@/lib/item-list-jsonld";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { topicCrumb } from "@/lib/topic-map";
 import CoworkingClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Coworking Spaces in Cyprus";

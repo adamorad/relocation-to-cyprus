@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { SPORTS_CLUBS, SPORTS_TIPS } from "@/lib/sports-clubs";
 import { topicCrumb } from "@/lib/topic-map";
 import SportsClubsClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const CLUB_COUNT = SPORTS_CLUBS.length;

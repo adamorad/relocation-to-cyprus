@@ -335,7 +335,7 @@ export default function RentalYieldCalculatorClient() {
 
 			<Callout title="Cyprus IPT and rental tax notes">
 				Cyprus IPT (Immovable Property Tax) is assessed by local municipalities
-				and is typically 0.1–0.2% of the government-assessed value, which is
+				and is typically 0.1 to 0.2% of the government-assessed value, which is
 				usually below market price. Non-resident landlords pay income tax on
 				rental income at progressive rates. Verify current rates with a Cyprus
 				accountant.

@@ -57,7 +57,7 @@ const EU_PATHWAYS: Record<NonNullable<EuPurpose>, Pathway> = {
 			"EU citizens working in Cyprus do not need a visa. After 90 days, you must register your residence with the Migration Department. As an employed person you present your employment contract.",
 		keyRequirement:
 			"Employment contract with a Cyprus-registered employer, proof of accommodation, valid EU passport or ID.",
-		processingTime: "2–4 weeks after appointment",
+		processingTime: "2 to 4 weeks after appointment",
 		guideSlug: "residency-and-visas",
 		guideLabel: "Residency & Visas guide",
 		officialLink: MEU1_URL,
@@ -66,10 +66,10 @@ const EU_PATHWAYS: Record<NonNullable<EuPurpose>, Pathway> = {
 	"self-employed": {
 		name: "EU Registration Certificate (MEU1): Self-Employed",
 		description:
-			"EU citizens running their own business in Cyprus register via the MEU1 process. You need to demonstrate genuine economic activity — typically via a company registration, tax registration (TIC), or freelance income evidence.",
+			"EU citizens running their own business in Cyprus register via the MEU1 process. You need to demonstrate genuine economic activity, typically via a company registration, tax registration (TIC), or freelance income evidence.",
 		keyRequirement:
 			"Proof of self-employment (company registration or freelance contracts), accommodation, health insurance or GeSY registration, sufficient funds.",
-		processingTime: "2–4 weeks after appointment",
+		processingTime: "2 to 4 weeks after appointment",
 		guideSlug: "residency-and-visas",
 		guideLabel: "Residency & Visas guide",
 		officialLink: MEU1_URL,
@@ -81,7 +81,7 @@ const EU_PATHWAYS: Record<NonNullable<EuPurpose>, Pathway> = {
 			"EU citizens who are financially independent (not working in Cyprus) can register by proving sufficient funds to support themselves without recourse to Cyprus's social welfare system.",
 		keyRequirement:
 			"Evidence of enough regular income or savings to support yourself without social assistance (no fixed amount is published), comprehensive health insurance, proof of accommodation.",
-		processingTime: "2–4 weeks after appointment",
+		processingTime: "2 to 4 weeks after appointment",
 		guideSlug: "residency-and-visas",
 		guideLabel: "Residency & Visas guide",
 		officialLink: MEU1_URL,
@@ -93,7 +93,7 @@ const EU_PATHWAYS: Record<NonNullable<EuPurpose>, Pathway> = {
 			"EU retired citizens follow the self-sufficient MEU1 route. Pension income qualifies as proof of sufficient funds. No fixed amount is published: you show enough regular income to support yourself without social assistance.",
 		keyRequirement:
 			"Proof of pension income, comprehensive private health insurance (recommended in addition to GeSY), proof of accommodation.",
-		processingTime: "2–4 weeks after appointment",
+		processingTime: "2 to 4 weeks after appointment",
 		guideSlug: "residency-and-visas",
 		guideLabel: "Residency & Visas guide",
 		officialLink: MEU1_URL,
@@ -119,7 +119,7 @@ const NON_EU_PATHWAYS: Record<NonNullable<NonEuPurpose>, Pathway> = {
 			"Non-EU nationals who have a job offer from a Cyprus-registered employer need a work permit. The employer usually initiates the application with the Department of Labour. The process involves demonstrating no suitable EU candidate was available for the role.",
 		keyRequirement:
 			"Job offer from a Cyprus employer, employer demonstrates labour market test (proof no EU candidate was available), clean criminal record, medical certificate.",
-		processingTime: "2–4 months (employer-led application)",
+		processingTime: "2 to 4 months (employer-led application)",
 		officialLink:
 			"https://www.mlsi.gov.cy/mlsi/dl/dl.nsf/index_en/index_en?OpenDocument",
 		officialLabel: "Labour Department (mlsi.gov.cy)",
@@ -154,7 +154,7 @@ const NON_EU_PATHWAYS: Record<NonNullable<NonEuPurpose>, Pathway> = {
 			"Non-EU students enrolled at a recognised Cyprus university or educational institution can obtain a Temporary Residence Permit for the duration of their studies. Most applications are coordinated through the institution.",
 		keyRequirement:
 			"Acceptance letter from a recognised Cyprus institution, proof of sufficient funds to cover tuition and living costs, comprehensive health insurance.",
-		processingTime: "4–8 weeks",
+		processingTime: "4 to 8 weeks",
 		officialLink: MIGRATION_DEPT_URL,
 		officialLabel: "Migration Department (gov.cy)",
 	},

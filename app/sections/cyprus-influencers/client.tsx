@@ -25,7 +25,8 @@ export default function CyprusInfluencersClient() {
 	const [platformFilter, setPlatformFilter] = useState<Platform | "All">("All");
 
 	const filtered = INFLUENCERS.filter((i) => {
-		const categoryOk = categoryFilter === "All" || i.category === categoryFilter;
+		const categoryOk =
+			categoryFilter === "All" || i.category === categoryFilter;
 		const platformOk =
 			platformFilter === "All" ||
 			(platformFilter === "Instagram" ? !!i.instagram : !!i.tiktok);

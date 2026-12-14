@@ -111,7 +111,7 @@ export default function LongTermRentalsClient() {
 												? "Studio / 1-bed"
 												: listing.bedroomsFrom === listing.bedroomsTo
 													? `${listing.bedroomsFrom} bed`
-													: `${listing.bedroomsFrom}–${listing.bedroomsTo} bed`}
+													: `${listing.bedroomsFrom} to ${listing.bedroomsTo} bed`}
 										</Badge>
 										<Badge>{FURNISHED_LABEL[listing.furnished]}</Badge>
 										{listing.petFriendly ? <Badge>Pet-friendly</Badge> : null}
@@ -132,7 +132,7 @@ export default function LongTermRentalsClient() {
 											<p className="font-bold text-ink">
 												€{listing.monthlyFrom.toLocaleString("en-GB")}
 												{listing.monthlyTo !== listing.monthlyFrom
-													? `–€${listing.monthlyTo.toLocaleString("en-GB")}`
+													? ` to €${listing.monthlyTo.toLocaleString("en-GB")}`
 													: ""}
 												<span className="text-sm font-normal text-muted">
 													{" "}

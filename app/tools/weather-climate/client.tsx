@@ -401,9 +401,9 @@ export default function WeatherClimateClient() {
 				className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4"
 			>
 				<StatCard highlight label="Annual sunshine" value="3,280 hrs" />
-				<StatCard label="Beach season" value="May – Oct" />
-				<StatCard label="Avg summer high" value="33–36°C" />
-				<StatCard label="Avg winter high" value="17–20°C" />
+				<StatCard label="Beach season" value="May to Oct" />
+				<StatCard label="Avg summer high" value="33 to 36°C" />
+				<StatCard label="Avg winter high" value="17 to 20°C" />
 			</section>
 
 			<section aria-labelledby="compare-cities" className="space-y-3">

@@ -65,7 +65,7 @@ export function Breadcrumbs({
 								{item.href && !last ? (
 									<Link
 										href={item.href}
-										className="rounded-sm underline-offset-2 hover:text-ink hover:underline"
+										className="rc-crumb inline-block rounded-sm py-1 underline-offset-2 hover:text-ink hover:underline"
 									>
 										{item.label}
 									</Link>

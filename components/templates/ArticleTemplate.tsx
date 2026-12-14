@@ -18,6 +18,7 @@ export type TocItem = { id: string; label: string };
 export function ArticleTemplate({
 	header,
 	sponsor,
+	steps,
 	hero,
 	share,
 	toc,
@@ -31,6 +32,8 @@ export function ArticleTemplate({
 	header: PageHeaderProps;
 	/** Paid "Sponsored by" unit (SponsorSlot), directly under the header. */
 	sponsor?: ReactNode;
+	/** Where this page sits in the ordered steps (StepBar), under the header. */
+	steps?: ReactNode;
 	/**
 	 * Hero image above the body (eager, it is the LCP). With `srcSmall`,
 	 * `width` and `height` it renders an 800w/1600w srcset at that ratio.
@@ -66,6 +69,7 @@ export function ArticleTemplate({
 				>
 					<div className="min-w-0 lg:[grid-area:header]">
 						<PageHeader {...header} contained={false} />
+						{steps ? <div className="mt-6">{steps}</div> : null}
 						{sponsor ? <div className="mt-6">{sponsor}</div> : null}
 						{hero ? (
 							// <picture> stops React emitting an image preload hint into the
@@ -105,12 +109,22 @@ export function ArticleTemplate({
 							<p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-ink">
 								{tocLabel}
 							</p>
-							<ol className="list-inside list-decimal space-y-1.5 text-sm text-ink lg:list-none">
-								{toc.map((t) => (
-									<li key={t.id}>
+							{/* Number column + link column so the number stays on the link's line on phones. */}
+							<ol className="list-none space-y-1 text-sm text-ink">
+								{toc.map((t, i) => (
+									<li
+										key={t.id}
+										className="grid grid-cols-[1.5rem_minmax(0,1fr)] items-center lg:block"
+									>
+										<span
+											aria-hidden="true"
+											className="tabular-nums text-muted lg:hidden"
+										>
+											{i + 1}.
+										</span>
 										<a
 											href={`#${t.id}`}
-											className="text-primary-hover underline underline-offset-2 hover:text-ink"
+											className="-mr-2 inline-flex justify-self-start lg:-ml-2 min-h-11 items-center rounded-md px-2 py-1 text-primary-hover underline decoration-1 underline-offset-2 transition-colors hover:bg-white hover:text-ink hover:decoration-2 hover:shadow-[inset_3px_0_0_var(--color-primary)] focus-visible:bg-white focus-visible:decoration-2 lg:min-h-8"
 										>
 											{t.label}
 										</a>

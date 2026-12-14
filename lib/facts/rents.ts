@@ -84,10 +84,10 @@ export function rentMedian(city: RentCity, beds: Bedrooms): string {
 	return eur(Math.round(RENTS[city][beds].median / 50) * 50);
 }
 
-/** Middle half as "€1,800–€3,000". Source: Bazaraki, checked 2026-10-01. */
+/** Middle half as "€1,800 to €3,000". Source: Bazaraki, checked 2026-10-01. */
 export function rentRange(city: RentCity, beds: Bedrooms): string {
 	const c = RENTS[city][beds];
-	return `${eur(c.p25)}–${eur(c.p75)}`;
+	return `${eur(c.p25)} to ${eur(c.p75)}`;
 }
 
 /** How much higher one city's 2-bed median is than another's, in whole per cent. */
@@ -105,12 +105,12 @@ export const RENT_CITATION_GENERAL = `Median asking rent, Bazaraki long-term apa
 
 /**
  * Cross-check: the Real Estate Registration Council president, quoted by
- * Cyprus Mail on 23 July 2026, gave two-bedroom rents of about €1,400–€1,500
- * in Limassol and €700–€800 in Larnaca and Paphos (likely agreed rents).
+ * Cyprus Mail on 23 July 2026, gave two-bedroom rents of about €1,400 to €1,500
+ * in Limassol and €700 to €800 in Larnaca and Paphos (likely agreed rents).
  * Source: Cyprus Mail, checked 2026-10-01.
  */
 export const RENT_AGREED_NOTE =
-	"Agreed rents are often lower than asking rents: in July 2026 the Real Estate Registration Council put typical two-bedroom rents at about €1,400–€1,500 in Limassol and €700–€800 in Larnaca and Paphos (Cyprus Mail).";
+	"Agreed rents are often lower than asking rents: in July 2026 the Real Estate Registration Council put typical two-bedroom rents at about €1,400 to €1,500 in Limassol and €700 to €800 in Larnaca and Paphos (Cyprus Mail).";
 
 /** Cyprus Mail article with the RERC figures. Checked 2026-10-01. */
 export const RENT_AGREED_SOURCE_URL =

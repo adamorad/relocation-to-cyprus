@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
+import { StepStrip } from "@/components/home/StepStrip";
+import {
+	GuideIndex,
+	type GuideRow,
+	guideGroups,
+} from "@/components/templates/GuideIndex";
+import { HeaderFigures } from "@/components/templates/HeaderFigures";
 import { HubTemplate } from "@/components/templates/HubTemplate";
-import { TopicIndexClient } from "@/components/templates/TopicIndexClient";
 import { GUIDES } from "@/lib/guides";
-import { primaryTopic } from "@/lib/topic-map";
+import { GUIDES_START, stepTag } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
+import { primaryTopic } from "@/lib/topic-map";
 
 const SITE_URL = "https://realcy.app";
 const title = "Guides for living in Cyprus";
@@ -23,9 +30,30 @@ export const metadata: Metadata = {
 	},
 };
 
+const ROWS: GuideRow[] = GUIDES.map((g) => ({
+	href: `/guides/${g.slug}/`,
+	title: g.title,
+	topic: primaryTopic("guide", g.slug),
+	tag: stepTag(`/guides/${g.slug}/`),
+}));
+const GROUPS = guideGroups(ROWS);
+const MOST = Math.max(...GROUPS.map((g) => g.rows.length));
+
 export default function GuidesPage() {
 	return (
 		<HubTemplate
+			figures={
+				<HeaderFigures
+					title="Guides by topic"
+					layout="bars"
+					figures={GROUPS.map((g) => ({
+						value: String(g.rows.length),
+						label: g.short,
+						href: `#topic-${g.slug}`,
+						share: g.rows.length / MOST,
+					}))}
+				/>
+			}
 			header={{
 				breadcrumbs: [{ label: "Home", href: "/" }, { label: "Guides" }],
 				eyebrow: `${GUIDES.length} guides`,
@@ -33,17 +61,14 @@ export default function GuidesPage() {
 				intro: description,
 			}}
 		>
-			<TopicIndexClient
-				path="/guides/"
-				noun="guides"
-				variant="text"
-				items={GUIDES.map((g) => ({
-					href: `/guides/${g.slug}/`,
-					title: g.title,
-					description: g.description,
-					topic: primaryTopic("guide", g.slug),
-				}))}
+			<StepStrip
+				id={GUIDES_START.id}
+				heading={GUIDES_START.heading}
+				subtitle={GUIDES_START.subtitle}
+				steps={GUIDES_START.items}
+				className="mb-12 md:mb-14"
 			/>
+			<GuideIndex rows={ROWS} />
 		</HubTemplate>
 	);
 }

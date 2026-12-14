@@ -1,6 +1,6 @@
 "use client";
 
-import { Badge } from "@/components/ui/Badge";
+import type { IconName } from "@/components/icons/Icon";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
 import { ChipGroup, type ChipOption } from "@/components/ui/Chip";
 import {
@@ -19,7 +19,21 @@ export type IndexCard = {
 	description: string;
 	/** Primary topic, or "property" for the Property area. */
 	topic: ItemTopicSlug;
+	/** `icon` variant: a headline figure with a short label, shown instead of the icon. */
+	figure?: { value: string; label: string };
+	/** `icon` variant: the card's own icon (falls back to the topic icon). */
+	icon?: IconName;
+	/** Step tag, e.g. "Before you move · Step 02" (lib/index-blocks stepTag). */
+	tag?: string;
 };
+
+function Tag({ text }: { text?: string }) {
+	return text ? (
+		<span className="inline-flex rounded-full bg-sky px-2.5 py-1 text-[12px] font-bold leading-none text-primary-hover">
+			{text}
+		</span>
+	) : undefined;
+}
 
 /** "none" = an unknown `?topic=` value: shows the empty note, not every item. */
 type Filter = ItemTopicSlug | "all" | "none";
@@ -30,6 +44,16 @@ const HOME_SLUGS: ReadonlyArray<ItemTopicSlug> = [
 	...TOPIC_SLUGS,
 	PROPERTY_AREA.slug,
 ];
+
+/**
+ * The Property area has no spot illustration of its own; it uses the
+ * painted home-page neighbourhood scene (same watercolour style).
+ */
+const PROPERTY_IMAGE = {
+	srcSmall: "/images/home/hero-neighborhood-780.webp",
+	width: 780,
+	height: 390,
+};
 
 const parseTopic = (q: string): Filter => (isItemTopicSlug(q) ? q : "none");
 
@@ -124,33 +148,102 @@ export function TopicIndexClient({
 					Show all {noun}
 				</a>
 			</div>
-			<CardGrid className="mt-6">
-				{visible.map((i) => {
-					const topic = itemTopicBySlug(i.topic);
-					return (
-						<CardGridItem key={i.href} filter={i.topic}>
-							{variant === "text" ? (
-								<Card
-									variant="text"
-									href={i.href}
-									eyebrow={topic ? <Badge>{topic.name}</Badge> : undefined}
-									title={i.title}
-									text={<span className="line-clamp-3">{i.description}</span>}
+			{HOMES.map((t) => {
+				const group = visible.filter((i) => i.topic === t.slug);
+				if (group.length === 0) return null;
+				const img =
+					"image" in t && t.image
+						? t.image
+						: t.slug === PROPERTY_AREA.slug
+							? PROPERTY_IMAGE
+							: undefined;
+				const isPhoto = img === PROPERTY_IMAGE;
+				return (
+					<section
+						key={t.slug}
+						data-filter-item={t.slug}
+						aria-labelledby={`group-${t.slug}`}
+						className="rc-defer mt-10 first-of-type:mt-6"
+					>
+						<div className="mb-4 flex items-end gap-4 border-b border-line pb-3">
+							{img ? (
+								// biome-ignore lint/performance/noImgElement: static export, pre-sized WebP
+								<img
+									src={img.srcSmall}
+									alt=""
+									width={120}
+									height={Math.round((img.height / img.width) * 120)}
+									loading="lazy"
+									decoding="async"
+									className={`h-14 w-auto shrink-0 md:h-[72px] ${isPhoto ? "rounded-xl object-cover" : ""}`}
 								/>
-							) : (
-								<Card
-									variant="icon"
-									icon={topic?.icon ?? "pin"}
-									href={i.href}
-									title={i.title}
-									text={<span className="line-clamp-3">{i.description}</span>}
-									meta={topic ? <Badge>{topic.name}</Badge> : undefined}
-								/>
+							) : null}
+							<h3
+								id={`group-${t.slug}`}
+								className="text-[22px] font-extrabold leading-tight tracking-[-0.02em] text-ink md:text-[26px]"
+							>
+								{t.name}
+							</h3>
+							<span className="mb-1 ml-auto shrink-0 rounded-full bg-sky px-3 py-1 text-[13px] font-bold text-primary-hover">
+								{group.length}{" "}
+								{group.length === 1 ? noun.replace(/s$/, "") : noun}
+							</span>
+						</div>
+						<CardGrid>
+							{group.map((i) =>
+								variant === "text" ? (
+									<CardGridItem key={i.href} filter={i.topic}>
+										<Card
+											variant="text"
+											href={i.href}
+											title={i.title}
+											text={
+												<span className="line-clamp-3">{i.description}</span>
+											}
+											meta={<Tag text={i.tag} />}
+										/>
+									</CardGridItem>
+								) : i.figure ? (
+									<CardGridItem key={i.href} filter={i.topic}>
+										<Card
+											variant="text"
+											href={i.href}
+											eyebrow={
+												<span className="flex min-h-16 flex-col justify-start">
+													<span className="block text-[30px] font-extrabold leading-none tracking-[-0.03em] text-primary-hover">
+														{i.figure.value}
+													</span>
+													<span className="mt-1.5 block text-[13px] font-semibold leading-snug text-muted">
+														{i.figure.label}
+													</span>
+												</span>
+											}
+											title={i.title}
+											text={
+												<span className="line-clamp-3">{i.description}</span>
+											}
+											meta={<Tag text={i.tag} />}
+										/>
+									</CardGridItem>
+								) : (
+									<CardGridItem key={i.href} filter={i.topic}>
+										<Card
+											variant="icon"
+											icon={i.icon ?? t.icon ?? "pin"}
+											href={i.href}
+											title={i.title}
+											text={
+												<span className="line-clamp-3">{i.description}</span>
+											}
+											meta={<Tag text={i.tag} />}
+										/>
+									</CardGridItem>
+								),
 							)}
-						</CardGridItem>
-					);
-				})}
-			</CardGrid>
+						</CardGrid>
+					</section>
+				);
+			})}
 		</div>
 	);
 }

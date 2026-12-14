@@ -141,7 +141,7 @@ function computeRecommendation(inputs: Inputs): Recommendation {
 			label: "Sole Trader / Self-Employed",
 			advantages: [
 				"Simplest setup, register with Tax Department only",
-				"No company formation costs (~€500–1,500 to incorporate a Ltd)",
+				"No company formation costs (~€500 to 1,500 to incorporate a Ltd)",
 				"No annual audit requirement below certain thresholds",
 				"Lower ongoing compliance costs (no annual returns filing)",
 				annualIncome < 40000
@@ -181,12 +181,12 @@ function computeRecommendation(inputs: Inputs): Recommendation {
 				"Annual audit required (audited financial statements mandatory)",
 				"Company secretarial obligations: annual returns, registered office",
 				"Payroll setup required if paying yourself a salary",
-				"Minimum 2 weeks to incorporate; legal/accounting fees €500–2,000/year",
+				"Minimum 2 weeks to incorporate; legal/accounting fees €500 to 2,000/year",
 				"Director and beneficial ownership obligations under CRS/BEPS",
 			],
 			nextSteps: [
-				"Engage a Cyprus lawyer to incorporate the company (€800–1,500 typical)",
-				"Open a corporate bank account (allow 3–5 weeks)",
+				"Engage a Cyprus lawyer to incorporate the company (€800 to 1,500 typical)",
+				"Open a corporate bank account (allow 3 to 5 weeks)",
 				"Register for corporate tax and VAT with the Tax Department",
 				"Appoint a local registered agent and company secretary",
 				"Set up payroll if you take a director's salary",
@@ -206,7 +206,7 @@ function computeRecommendation(inputs: Inputs): Recommendation {
 					: "Consider as income grows",
 			],
 			risks: [
-				"Significantly higher setup and annual costs: €3,000–8,000+/year in professional fees",
+				"Significantly higher setup and annual costs: €3,000 to 8,000+/year in professional fees",
 				"Substance requirements: must demonstrate genuine economic activity in Cyprus",
 				"BEPS/OECD Pillar Two rules may affect structures above €750M turnover",
 				"More complex compliance: group accounts, inter-company agreements needed",
@@ -260,7 +260,7 @@ function computeRecommendation(inputs: Inputs): Recommendation {
 		nextSteps: chosen.nextSteps,
 		summary:
 			primary === "sole-trader"
-				? `At €${annualIncome.toLocaleString()}/year with your profile, sole trader is the most practical starting point. Set up fast, keep compliance simple, and re-evaluate when income grows past €50–60K.`
+				? `At €${annualIncome.toLocaleString()}/year with your profile, sole trader is the most practical starting point. Set up fast, keep compliance simple, and re-evaluate when income grows past €50 to 60K.`
 				: primary === "ltd"
 					? `A Cyprus Ltd makes strong sense at €${annualIncome.toLocaleString()}/year. The 15% corporate rate${nonDomiciled ? " plus 0% on dividends as a non-dom" : ""} gives you an estimated effective rate of ~${ltdEffectiveRate}%, materially lower than the sole trader rate of ~${soleTraderEffectiveRate}%.`
 					: `At €${annualIncome.toLocaleString()}/year with passive income and your profile, a holding structure may reduce your effective rate further, but by how much depends on the structure: ask a Cyprus tax adviser for figures. It also requires real substance in Cyprus.`,

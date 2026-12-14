@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { allListings } from "@/lib/listings";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { citySlugFor, formatListingPrice, titleCaseName } from "./format";
 import ListingsClient, { type ListingCardData } from "./ListingsClient";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "New developments in Cyprus";

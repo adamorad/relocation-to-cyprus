@@ -8,9 +8,9 @@ import {
 	HOME_SERVICES_NOTE,
 	HOME_SERVICES_TITLE,
 } from "@/lib/home-services";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { topicCrumb } from "@/lib/topic-map";
 import HomeServicesClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = HOME_SERVICES_TITLE;
@@ -62,8 +62,8 @@ export default function HomeServicesPage() {
 				</Link>
 			</p>
 			<p className="mb-4 text-sm text-ink">
-				Not endorsements. Each business's own website was checked on 4 and 5 October
-				2026. Ask for licences and a written quote before work starts.
+				Not endorsements. Each business's own website was checked on 4 and 5
+				October 2026. Ask for licences and a written quote before work starts.
 			</p>
 			<HomeServicesClient />
 		</DirectoryTemplate>

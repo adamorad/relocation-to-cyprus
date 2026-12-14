@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Manrope } from "next/font/google";
 import Link from "next/link";
 import { CookieConsentManager } from "@/components/CookieConsentManager";
+import { CookieSettingsButton } from "@/components/CookieSettingsButton";
+import { PageTransition } from "@/components/PageTransition";
 import { SiteHeader } from "@/components/SiteHeader";
 import { GUIDES } from "@/lib/guides";
 import { REGIONS } from "@/lib/regions";
@@ -21,12 +23,12 @@ const manrope = Manrope({
 	weight: ["500", "600", "700", "800"],
 });
 
-// Google Analytics 4 — measurement ID. Set via NEXT_PUBLIC_GA_ID at build
+// Google Analytics 4, measurement ID. Set via NEXT_PUBLIC_GA_ID at build
 // time so we can swap it without code changes; falls back to "" which
 // silently no-ops the tag.
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? "";
 
-// Meta Pixel — set via NEXT_PUBLIC_META_PIXEL_ID at build time.
+// Meta Pixel, set via NEXT_PUBLIC_META_PIXEL_ID at build time.
 const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID ?? "";
 
 export const viewport: Viewport = {
@@ -124,7 +126,7 @@ const FOOTER_SITE_LINKS: ReadonlyArray<{ label: string; href: string }> = [
 const FOOTER_HEADING =
 	"text-xs uppercase tracking-[0.2em] text-slate-400 font-semibold";
 const FOOTER_LINK =
-	"inline-flex min-h-8 items-center rounded hover:text-white transition-colors";
+	"-mx-2 inline-flex min-h-11 items-center rounded px-2 md:min-h-8 transition-colors hover:bg-white/10 hover:text-white hover:underline focus-visible:bg-white/10";
 
 function FooterLinkList({
 	links,
@@ -221,6 +223,9 @@ function SiteFooter() {
 									)}
 								</li>
 							))}
+							<li>
+								<CookieSettingsButton className={FOOTER_LINK} />
+							</li>
 						</ul>
 					</nav>
 				</div>
@@ -240,6 +245,7 @@ export default function RootLayout({
 				<a href="#main" className="skip-to-content">
 					Skip to content
 				</a>
+				<PageTransition />
 				<SiteHeader />
 				{children}
 				<SiteFooter />

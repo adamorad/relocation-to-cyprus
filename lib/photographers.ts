@@ -11,21 +11,21 @@ import type { City } from "@/lib/food";
 export type { City } from "@/lib/food";
 
 export type Photographer = {
-  name: string;
-  city?: City;
-  address?: string;
-  phone?: string;
-  email?: string;
-  website?: string;
+	name: string;
+	city?: City;
+	address?: string;
+	phone?: string;
+	email?: string;
+	website?: string;
 };
 
 export const PHOTOGRAPHERS: ReadonlyArray<Photographer> = [
-  {
-    name: "AC PhotoGraphics",
-    city: "Larnaca",
-    address: "Adamantiou Korai 4, Larnaca",
-    phone: "+35799753990",
-    email: "acphotodesigners@gmail.com",
-    website: "https://www.acphotographics.com",
-  },
+	{
+		name: "AC PhotoGraphics",
+		city: "Larnaca",
+		address: "Adamantiou Korai 4, Larnaca",
+		phone: "+35799753990",
+		email: "acphotodesigners@gmail.com",
+		website: "https://www.acphotographics.com",
+	},
 ];

@@ -106,14 +106,14 @@ export const SECTIONS_INDEX: ReadonlyArray<SectionEntry> = [
 		slug: "after-school-activities",
 		category: "Family & Education",
 		description:
-			"Sports clubs, music academies, language classes, and arts programs for children aged 4–18.",
+			"Sports clubs, music academies, language classes, and arts programs for children aged 4 to 18.",
 	},
 	{
 		name: "Summer Camps",
 		slug: "summer-camps",
 		category: "Family & Education",
 		description:
-			"Residential and day camps for children — language immersion, sports, STEM, and arts.",
+			"Residential and day camps for children, language immersion, sports, STEM, and arts.",
 	},
 
 	// Healthcare
@@ -152,7 +152,7 @@ export const SECTIONS_INDEX: ReadonlyArray<SectionEntry> = [
 		slug: "sports-clubs",
 		category: "Active Living",
 		description:
-			"Tennis, golf, sailing, padel, hiking groups, and more — with membership fees.",
+			"Tennis, golf, sailing, padel, hiking groups, and more, with membership fees.",
 	},
 	{
 		name: "Laser Tag",
