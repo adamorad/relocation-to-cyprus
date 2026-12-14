@@ -3,10 +3,10 @@ import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { ToolTemplate } from "@/components/templates/ToolTemplate";
 import { SourcesNote } from "@/components/ui/SourcesNote";
 import { TAX_SRC } from "@/lib/facts/tax";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { toolWebAppJsonLd } from "@/lib/tool-schema";
 import { getTopicForTool, topicCrumb } from "@/lib/topic-map";
 import TaxResidencyPlannerClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Cyprus 60-Day Tax Residency Planner";

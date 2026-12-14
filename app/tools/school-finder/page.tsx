@@ -3,10 +3,10 @@ import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { ToolTemplate } from "@/components/templates/ToolTemplate";
 import { SourcesNote } from "@/components/ui/SourcesNote";
 import { HEALTH_TRANSPORT_CHECKED, SRC } from "@/lib/facts/health-transport";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { toolWebAppJsonLd } from "@/lib/tool-schema";
 import { getTopicForTool, topicCrumb } from "@/lib/topic-map";
 import SchoolFinderClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "International School Finder: Cyprus";

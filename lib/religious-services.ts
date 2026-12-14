@@ -4,7 +4,7 @@
  * English-language and multi-lingual worship services across Cyprus.
  * Curated for relocators seeking familiar faith communities on the island.
  *
- * Note: service times and frequencies change seasonally — always verify
+ * Note: service times and frequencies change seasonally, always verify
  * directly with the congregation before attending. Cyprus follows the
  * Orthodox calendar for public holidays.
  */
@@ -15,51 +15,51 @@ export type { City } from "@/lib/food";
 export { ALL_CITIES } from "@/lib/food";
 
 export type Faith =
-  | "Anglican"
-  | "Catholic"
-  | "Orthodox"
-  | "Protestant"
-  | "Jewish"
-  | "Muslim"
-  | "Hindu"
-  | "Buddhist"
-  | "Non-denominational";
+	| "Anglican"
+	| "Catholic"
+	| "Orthodox"
+	| "Protestant"
+	| "Jewish"
+	| "Muslim"
+	| "Hindu"
+	| "Buddhist"
+	| "Non-denominational";
 
 export type ReligiousService = {
-  name: string;
-  city: City;
-  faith: Faith;
-  languagesOffered?: string[];
-  serviceFrequency?: string;
-  why?: string;
-  address?: string;
-  website?: string;
-  phone?: string;
-  email?: string;
+	name: string;
+	city: City;
+	faith: Faith;
+	languagesOffered?: string[];
+	serviceFrequency?: string;
+	why?: string;
+	address?: string;
+	website?: string;
+	phone?: string;
+	email?: string;
 };
 
 export const ALL_FAITHS: ReadonlyArray<Faith> = [
-  "Anglican",
-  "Catholic",
-  "Orthodox",
-  "Protestant",
-  "Jewish",
-  "Muslim",
-  "Hindu",
-  "Buddhist",
-  "Non-denominational",
+	"Anglican",
+	"Catholic",
+	"Orthodox",
+	"Protestant",
+	"Jewish",
+	"Muslim",
+	"Hindu",
+	"Buddhist",
+	"Non-denominational",
 ];
 
 export const FAITH_LABEL: Record<Faith, string> = {
-  Anglican: "Anglican",
-  Catholic: "Catholic",
-  Orthodox: "Orthodox",
-  Protestant: "Protestant",
-  Jewish: "Jewish",
-  Muslim: "Muslim",
-  Hindu: "Hindu",
-  Buddhist: "Buddhist",
-  "Non-denominational": "Non-denominational",
+	Anglican: "Anglican",
+	Catholic: "Catholic",
+	Orthodox: "Orthodox",
+	Protestant: "Protestant",
+	Jewish: "Jewish",
+	Muslim: "Muslim",
+	Hindu: "Hindu",
+	Buddhist: "Buddhist",
+	"Non-denominational": "Non-denominational",
 };
 
 // ---------------------------------------------------------------------------
@@ -67,23 +67,23 @@ export const FAITH_LABEL: Record<Faith, string> = {
 // ---------------------------------------------------------------------------
 
 export type ReligiousTip = {
-  heading: string;
-  body: string;
+	heading: string;
+	body: string;
 };
 
 export const RELIGIOUS_TIPS: ReadonlyArray<ReligiousTip> = [
-  {
-    heading: "Orthodox calendar differs from Western",
-    body: "Cyprus is overwhelmingly Greek Orthodox and most public holidays follow the Orthodox calendar. This means Orthodox Easter (and Holy Week) is the island's most significant holiday, often falling on different dates from the Catholic or Protestant Easter. Good Friday is a near-complete shutdown; Christmas and Epiphany (6 January) are both public holidays. Expat communities largely observe these in parallel with their own calendars.",
-  },
-  {
-    heading: "Many services are bilingual Greek and English",
-    body: "Several Catholic, Anglican, and even some Orthodox parishes in Cyprus offer bilingual services or dedicated English services alongside Greek ones. In Limassol and Paphos especially, congregations are large enough to support separate English-language services. Always check the parish website or Facebook page for current English service times — these can shift seasonally.",
-  },
-  {
-    heading: "Jewish community concentrated in Limassol",
-    body: "Cyprus has a growing and active Jewish community, concentrated primarily in Limassol which hosts the island's main Chabad House. Limassol has kosher food options, a Jewish school, and regular Shabbat services. The community is a mix of Israeli expats, European Jewish families, and international professionals. Paphos has a smaller community.",
-  },
+	{
+		heading: "Orthodox calendar differs from Western",
+		body: "Cyprus is overwhelmingly Greek Orthodox and most public holidays follow the Orthodox calendar. This means Orthodox Easter (and Holy Week) is the island's most significant holiday, often falling on different dates from the Catholic or Protestant Easter. Good Friday is a near-complete shutdown; Christmas and Epiphany (6 January) are both public holidays. Expat communities largely observe these in parallel with their own calendars.",
+	},
+	{
+		heading: "Many services are bilingual Greek and English",
+		body: "Several Catholic, Anglican, and even some Orthodox parishes in Cyprus offer bilingual services or dedicated English services alongside Greek ones. In Limassol and Paphos especially, congregations are large enough to support separate English-language services. Always check the parish website or Facebook page for current English service times, these can shift seasonally.",
+	},
+	{
+		heading: "Jewish community concentrated in Limassol",
+		body: "Cyprus has a growing and active Jewish community, concentrated primarily in Limassol which hosts the island's main Chabad House. Limassol has kosher food options, a Jewish school, and regular Shabbat services. The community is a mix of Israeli expats, European Jewish families, and international professionals. Paphos has a smaller community.",
+	},
 ];
 
 // ---------------------------------------------------------------------------
@@ -91,152 +91,152 @@ export const RELIGIOUS_TIPS: ReadonlyArray<ReligiousTip> = [
 // ---------------------------------------------------------------------------
 
 export const RELIGIOUS_SERVICES: ReadonlyArray<ReligiousService> = [
-  // ── Anglican ─────────────────────────────────────────────────────────────
-  {
-    name: "St Barnabas Anglican Church",
-    city: "Limassol",
-    faith: "Anglican",
-    languagesOffered: ["English"],
-    serviceFrequency: "Sunday services, weekly",
-    why: "The main Anglican church in Limassol and one of the most established English-language congregations in Cyprus. Part of the Diocese of Cyprus and the Gulf. Regular Sunday Eucharist, pastoral support, and a strong community of British and international expats.",
-    address: "Ayios Ioannis Lambadistis Street, Limassol",
-    website: "https://www.cypgulf.org/",
-  },
-  {
-    name: "St Helena's Anglican Church",
-    city: "Larnaca",
-    faith: "Anglican",
-    languagesOffered: ["English"],
-    serviceFrequency: "Sunday services, weekly",
-    why: "English-language Anglican church in the centre of Larnaca, part of the Diocese of Cyprus and the Gulf. Members come from many countries. Besides Sunday services it runs Bible studies, prayer times, pastoral care and social events, and holds many weddings.",
-    address: "Larnaca town centre",
-    website: "https://sainthelenaschurch.com/",
-  },
-  {
-    name: "All Saints Anglican Church",
-    city: "Paphos",
-    faith: "Anglican",
-    languagesOffered: ["English"],
-    serviceFrequency: "Sunday services, weekly",
-    why: "Paphos's Anglican church serving one of the largest British expat communities in Cyprus. Friendly congregation with a broad range of services — Eucharist, baptisms, weddings, and memorial services. Well-organised pastoral support network for new arrivals.",
-    address: "Emba village, near Paphos",
-    website: "https://www.cypgulf.org/paphos",
-  },
+	// ── Anglican ─────────────────────────────────────────────────────────────
+	{
+		name: "St Barnabas Anglican Church",
+		city: "Limassol",
+		faith: "Anglican",
+		languagesOffered: ["English"],
+		serviceFrequency: "Sunday services, weekly",
+		why: "The main Anglican church in Limassol and one of the most established English-language congregations in Cyprus. Part of the Diocese of Cyprus and the Gulf. Regular Sunday Eucharist, pastoral support, and a strong community of British and international expats.",
+		address: "Ayios Ioannis Lambadistis Street, Limassol",
+		website: "https://www.cypgulf.org/",
+	},
+	{
+		name: "St Helena's Anglican Church",
+		city: "Larnaca",
+		faith: "Anglican",
+		languagesOffered: ["English"],
+		serviceFrequency: "Sunday services, weekly",
+		why: "English-language Anglican church in the centre of Larnaca, part of the Diocese of Cyprus and the Gulf. Members come from many countries. Besides Sunday services it runs Bible studies, prayer times, pastoral care and social events, and holds many weddings.",
+		address: "Larnaca town centre",
+		website: "https://sainthelenaschurch.com/",
+	},
+	{
+		name: "All Saints Anglican Church",
+		city: "Paphos",
+		faith: "Anglican",
+		languagesOffered: ["English"],
+		serviceFrequency: "Sunday services, weekly",
+		why: "Paphos's Anglican church serving one of the largest British expat communities in Cyprus. Friendly congregation with a broad range of services, Eucharist, baptisms, weddings, and memorial services. Well-organised pastoral support network for new arrivals.",
+		address: "Emba village, near Paphos",
+		website: "https://www.cypgulf.org/paphos",
+	},
 
-  // ── Catholic ─────────────────────────────────────────────────────────────
-  {
-    name: "St Catherine's Catholic Church",
-    city: "Limassol",
-    faith: "Catholic",
-    languagesOffered: ["English", "French", "Polish"],
-    serviceFrequency: "Sunday Mass and weekday Masses",
-    why: "Limassol's main Catholic church, serving an international congregation. Sunday services in multiple languages with strong English-language Mass. Popular with European expats, the growing French and Polish communities, and long-stay expat families.",
-    address: "Limassol city centre",
-  },
-  {
-    name: "Maronite Church of Limassol",
-    city: "Limassol",
-    faith: "Catholic",
-    languagesOffered: ["Arabic", "Greek", "English"],
-    serviceFrequency: "Sunday services",
-    why: "Cyprus has a historic Maronite Christian community — one of the island's recognised religious minorities. The Limassol Maronite church offers services in the Maronite rite. An important community for Arabic-speaking Catholic expats and the Lebanese diaspora.",
-    address: "Limassol",
-  },
+	// ── Catholic ─────────────────────────────────────────────────────────────
+	{
+		name: "St Catherine's Catholic Church",
+		city: "Limassol",
+		faith: "Catholic",
+		languagesOffered: ["English", "French", "Polish"],
+		serviceFrequency: "Sunday Mass and weekday Masses",
+		why: "Limassol's main Catholic church, serving an international congregation. Sunday services in multiple languages with strong English-language Mass. Popular with European expats, the growing French and Polish communities, and long-stay expat families.",
+		address: "Limassol city centre",
+	},
+	{
+		name: "Maronite Church of Limassol",
+		city: "Limassol",
+		faith: "Catholic",
+		languagesOffered: ["Arabic", "Greek", "English"],
+		serviceFrequency: "Sunday services",
+		why: "Cyprus has a historic Maronite Christian community, one of the island's recognised religious minorities. The Limassol Maronite church offers services in the Maronite rite. An important community for Arabic-speaking Catholic expats and the Lebanese diaspora.",
+		address: "Limassol",
+	},
 
-  // ── Orthodox ─────────────────────────────────────────────────────────────
-  {
-    name: "Church of Saint Lazarus",
-    city: "Larnaca",
-    faith: "Orthodox",
-    languagesOffered: ["Greek", "English"],
-    serviceFrequency: "Daily liturgy",
-    why: "One of the most important Orthodox churches in Cyprus — built over the tomb of Saint Lazarus of Bethany, who according to tradition became the first Bishop of Kition (Larnaca). Regular liturgies, significant feast days. English-speaking visitors welcome. A spiritual and cultural landmark for all Orthodox expats.",
-    address: "Larnaca old town",
-    website: "https://www.saint-lazarus.org",
-  },
+	// ── Orthodox ─────────────────────────────────────────────────────────────
+	{
+		name: "Church of Saint Lazarus",
+		city: "Larnaca",
+		faith: "Orthodox",
+		languagesOffered: ["Greek", "English"],
+		serviceFrequency: "Daily liturgy",
+		why: "One of the most important Orthodox churches in Cyprus, built over the tomb of Saint Lazarus of Bethany, who according to tradition became the first Bishop of Kition (Larnaca). Regular liturgies, significant feast days. English-speaking visitors welcome. A spiritual and cultural landmark for all Orthodox expats.",
+		address: "Larnaca old town",
+		website: "https://www.saint-lazarus.org",
+	},
 
-  // ── Protestant ───────────────────────────────────────────────────────────
-  {
-    name: "Limassol International Christian Fellowship",
-    city: "Limassol",
-    faith: "Protestant",
-    languagesOffered: ["English"],
-    serviceFrequency: "Sunday services, weekly",
-    why: "Non-denominational evangelical congregation with a large international membership. Sunday services entirely in English. Active small group programme, prayer meetings, and family ministry. Very welcoming to newcomers and specifically oriented toward expat integration.",
-    website: "https://www.licf.org",
-  },
-  {
-    name: "Paphos International Community Church",
-    city: "Paphos",
-    faith: "Protestant",
-    languagesOffered: ["English"],
-    serviceFrequency: "Sunday services, weekly",
-    why: "English-language Protestant church serving Paphos's international community. Evangelical orientation with a warm community ethos. Sunday morning services, occasional midweek events. Good entry point for expats seeking English-language Christian worship in Paphos.",
-  },
+	// ── Protestant ───────────────────────────────────────────────────────────
+	{
+		name: "Limassol International Christian Fellowship",
+		city: "Limassol",
+		faith: "Protestant",
+		languagesOffered: ["English"],
+		serviceFrequency: "Sunday services, weekly",
+		why: "Non-denominational evangelical congregation with a large international membership. Sunday services entirely in English. Active small group programme, prayer meetings, and family ministry. Very welcoming to newcomers and specifically oriented toward expat integration.",
+		website: "https://www.licf.org",
+	},
+	{
+		name: "Paphos International Community Church",
+		city: "Paphos",
+		faith: "Protestant",
+		languagesOffered: ["English"],
+		serviceFrequency: "Sunday services, weekly",
+		why: "English-language Protestant church serving Paphos's international community. Evangelical orientation with a warm community ethos. Sunday morning services, occasional midweek events. Good entry point for expats seeking English-language Christian worship in Paphos.",
+	},
 
-  // ── Jewish ───────────────────────────────────────────────────────────────
-  {
-    name: "Chabad of Cyprus",
-    city: "Limassol",
-    faith: "Jewish",
-    languagesOffered: ["Hebrew", "English", "Russian"],
-    serviceFrequency: "Shabbat services weekly, major Jewish holidays",
-    why: "The main Jewish congregation in Cyprus, based in Limassol. Chabad House runs weekly Shabbat dinners, holiday celebrations, and daily prayer services. Serves the large Israeli expat community as well as Jewish expats from Europe, the UK, and North America. Also maintains a kosher food programme.",
-    website: "https://www.chabadcyprus.com",
-  },
-  {
-    name: "Jewish Community of Paphos",
-    city: "Paphos",
-    faith: "Jewish",
-    languagesOffered: ["English", "Hebrew"],
-    serviceFrequency: "Shabbat services and high holidays",
-    why: "Smaller Jewish community serving the growing number of Jewish expats and Israeli families who have settled in Paphos. Services on Shabbat and major holidays. Closely connected to the Limassol Chabad for larger events and educational programmes.",
-  },
+	// ── Jewish ───────────────────────────────────────────────────────────────
+	{
+		name: "Chabad of Cyprus",
+		city: "Limassol",
+		faith: "Jewish",
+		languagesOffered: ["Hebrew", "English", "Russian"],
+		serviceFrequency: "Shabbat services weekly, major Jewish holidays",
+		why: "The main Jewish congregation in Cyprus, based in Limassol. Chabad House runs weekly Shabbat dinners, holiday celebrations, and daily prayer services. Serves the large Israeli expat community as well as Jewish expats from Europe, the UK, and North America. Also maintains a kosher food programme.",
+		website: "https://www.chabadcyprus.com",
+	},
+	{
+		name: "Jewish Community of Paphos",
+		city: "Paphos",
+		faith: "Jewish",
+		languagesOffered: ["English", "Hebrew"],
+		serviceFrequency: "Shabbat services and high holidays",
+		why: "Smaller Jewish community serving the growing number of Jewish expats and Israeli families who have settled in Paphos. Services on Shabbat and major holidays. Closely connected to the Limassol Chabad for larger events and educational programmes.",
+	},
 
-  // ── Muslim ───────────────────────────────────────────────────────────────
-  {
-    name: "Hala Sultan Tekke Mosque",
-    city: "Larnaca",
-    faith: "Muslim",
-    languagesOffered: ["Arabic", "Turkish", "English"],
-    serviceFrequency: "Daily prayers (Jumu'ah on Friday)",
-    why: "One of the most important Islamic sites in the Middle East — contains the tomb of Umm Haram bint Milhan, a companion of the Prophet. Active mosque with daily prayers. Significant for Arab Muslim expats and pilgrims from across the Islamic world.",
-    address: "Larnaca Salt Lake, Larnaca",
-  },
-  {
-    name: "Larnaca Grand Mosque (Djami Kebir)",
-    city: "Larnaca",
-    faith: "Muslim",
-    languagesOffered: ["Arabic", "Turkish"],
-    serviceFrequency: "Daily prayers (Jumu'ah on Friday)",
-    why: "The main mosque in Larnaca's old town, originally a converted Venetian church. Serves the Arab Muslim community in Larnaca, including expats from Lebanon, Egypt, and Gulf countries. Active Friday prayer community.",
-    address: "Larnaca old town",
-  },
-  {
-    name: "Limassol Islamic Cultural Centre",
-    city: "Limassol",
-    faith: "Muslim",
-    languagesOffered: ["Arabic", "English", "Urdu"],
-    serviceFrequency: "Daily prayers (Jumu'ah on Friday)",
-    why: "The main Islamic centre in Limassol, serving a diverse Muslim community including Arabs, South Asians, and converts. Friday prayers, Ramadan iftar events, and educational programmes. Welcoming to new Muslim residents.",
-    address: "Limassol",
-  },
+	// ── Muslim ───────────────────────────────────────────────────────────────
+	{
+		name: "Hala Sultan Tekke Mosque",
+		city: "Larnaca",
+		faith: "Muslim",
+		languagesOffered: ["Arabic", "Turkish", "English"],
+		serviceFrequency: "Daily prayers (Jumu'ah on Friday)",
+		why: "One of the most important Islamic sites in the Middle East, contains the tomb of Umm Haram bint Milhan, a companion of the Prophet. Active mosque with daily prayers. Significant for Arab Muslim expats and pilgrims from across the Islamic world.",
+		address: "Larnaca Salt Lake, Larnaca",
+	},
+	{
+		name: "Larnaca Grand Mosque (Djami Kebir)",
+		city: "Larnaca",
+		faith: "Muslim",
+		languagesOffered: ["Arabic", "Turkish"],
+		serviceFrequency: "Daily prayers (Jumu'ah on Friday)",
+		why: "The main mosque in Larnaca's old town, originally a converted Venetian church. Serves the Arab Muslim community in Larnaca, including expats from Lebanon, Egypt, and Gulf countries. Active Friday prayer community.",
+		address: "Larnaca old town",
+	},
+	{
+		name: "Limassol Islamic Cultural Centre",
+		city: "Limassol",
+		faith: "Muslim",
+		languagesOffered: ["Arabic", "English", "Urdu"],
+		serviceFrequency: "Daily prayers (Jumu'ah on Friday)",
+		why: "The main Islamic centre in Limassol, serving a diverse Muslim community including Arabs, South Asians, and converts. Friday prayers, Ramadan iftar events, and educational programmes. Welcoming to new Muslim residents.",
+		address: "Limassol",
+	},
 
-  {
-    name: "St Paul's Anglican Church",
-    city: "Nicosia",
-    faith: "Anglican",
-    why: "Check the church website for service times.",
-    address: "Leoforos Vyronos, Nicosia",
-    phone: "+357 22 677 897",
-    website: "https://www.st-pauls-nicosia.com",
-  },
-  {
-    name: "Cathedral of Agios Ioannis",
-    city: "Nicosia",
-    faith: "Orthodox",
-    why: "Next to the Archbishopric. Open Tue-Fri 09:00-15:00, Sat 09:00-12:00 and during mass; closed Mondays, Sundays and public holidays. Free.",
-    address: "Plateia Archiepiskopou Kyprianou, Nicosia",
-  },
-  // ── Non-denominational / Other ───────────────────────────────────────────
+	{
+		name: "St Paul's Anglican Church",
+		city: "Nicosia",
+		faith: "Anglican",
+		why: "Check the church website for service times.",
+		address: "Leoforos Vyronos, Nicosia",
+		phone: "+357 22 677 897",
+		website: "https://www.st-pauls-nicosia.com",
+	},
+	{
+		name: "Cathedral of Agios Ioannis",
+		city: "Nicosia",
+		faith: "Orthodox",
+		why: "Next to the Archbishopric. Open Tue-Fri 09:00-15:00, Sat 09:00-12:00 and during mass; closed Mondays, Sundays and public holidays. Free.",
+		address: "Plateia Archiepiskopou Kyprianou, Nicosia",
+	},
+	// ── Non-denominational / Other ───────────────────────────────────────────
 ];

@@ -1,12 +1,12 @@
 /**
  * Summer Camps section content.
  *
- * Curation: camps selected for relevance to expat families — English or
+ * Curation: camps selected for relevance to expat families, English or
  * bilingual provision, organised activities, and reliable year-on-year
  * operation. Prices and dates change annually; always verify directly
  * with the camp before booking.
  *
- * Note: Cyprus summer camps run mainly June–August. Residential camps
+ * Note: Cyprus summer camps run mainly June to August. Residential camps
  * are almost all located in the Troodos mountain area for cooler temperatures.
  */
 
@@ -16,25 +16,25 @@ export type { City } from "@/lib/food";
 export { ALL_CITIES } from "@/lib/food";
 
 export type SummerCamp = {
-  name: string;
-  city: City;
-  neighbourhood?: string;
-  type: "day" | "residential";
-  focusAreas: string[];
-  /** Minimum age, in years. */
-  ageFrom: number;
-  /** Maximum age, in years. */
-  ageTo: number;
-  /** Approximate weekly fee in EUR; undefined = on request. */
-  weeklyFeeApprox?: number;
-  languages: string[];
-  why: string;
-  website?: string;
+	name: string;
+	city: City;
+	neighbourhood?: string;
+	type: "day" | "residential";
+	focusAreas: string[];
+	/** Minimum age, in years. */
+	ageFrom: number;
+	/** Maximum age, in years. */
+	ageTo: number;
+	/** Approximate weekly fee in EUR; undefined = on request. */
+	weeklyFeeApprox?: number;
+	languages: string[];
+	why: string;
+	website?: string;
 };
 
 export type SummerCampTip = {
-  heading: string;
-  body: string;
+	heading: string;
+	body: string;
 };
 
 // ---------------------------------------------------------------------------
@@ -42,22 +42,22 @@ export type SummerCampTip = {
 // ---------------------------------------------------------------------------
 
 export const SUMMER_CAMP_TIPS: ReadonlyArray<SummerCampTip> = [
-  {
-    heading: "Book by March for July–August",
-    body: "The most popular day camps — particularly those run by international schools — open registration in January and fill by late March. If you are planning a summer that includes July or August camp weeks, register your interest before Christmas and confirm your booking as soon as the registration window opens. Waiting lists are the norm at the best camps.",
-  },
-  {
-    heading: "Residential camps book out fastest",
-    body: "There are only a handful of residential camps in Cyprus, most of them in the Troodos mountains. These fill much faster than day camps because demand from across the island converges on a small number of beds. Residential slots for July open in November of the prior year at several providers. If a residential experience matters to your family, treat the booking like a popular hotel — first-come, first-served.",
-  },
-  {
-    heading: "Weekly flexibility varies widely",
-    body: "Some day camps require a full summer commitment or minimum of four consecutive weeks. Others allow you to book single weeks or split weeks, which is useful for families travelling during the summer. Always confirm the minimum booking unit before paying a deposit. International school holiday clubs tend to be most flexible; specialist sports camps tend to require longer blocks.",
-  },
-  {
-    heading: "Check the sunscreen and water policy",
-    body: "Cyprus summer temperatures routinely exceed 38°C, and outdoor activities for children require careful heat management. Before enrolling, confirm: the camp's sun protection policy (hats and SPF mandatory, shade available, outdoor activity times), the water break frequency, and whether the camp moves entirely indoors during the hottest hours (noon to 15:00). Reputable camps follow clear protocols; improvised programmes may not.",
-  },
+	{
+		heading: "Book by March for July to August",
+		body: "The most popular day camps, particularly those run by international schools, open registration in January and fill by late March. If you are planning a summer that includes July or August camp weeks, register your interest before Christmas and confirm your booking as soon as the registration window opens. Waiting lists are the norm at the best camps.",
+	},
+	{
+		heading: "Residential camps book out fastest",
+		body: "There are only a handful of residential camps in Cyprus, most of them in the Troodos mountains. These fill much faster than day camps because demand from across the island converges on a small number of beds. Residential slots for July open in November of the prior year at several providers. If a residential experience matters to your family, treat the booking like a popular hotel, first-come, first-served.",
+	},
+	{
+		heading: "Weekly flexibility varies widely",
+		body: "Some day camps require a full summer commitment or minimum of four consecutive weeks. Others allow you to book single weeks or split weeks, which is useful for families travelling during the summer. Always confirm the minimum booking unit before paying a deposit. International school holiday clubs tend to be most flexible; specialist sports camps tend to require longer blocks.",
+	},
+	{
+		heading: "Check the sunscreen and water policy",
+		body: "Cyprus summer temperatures routinely exceed 38°C, and outdoor activities for children require careful heat management. Before enrolling, confirm: the camp's sun protection policy (hats and SPF mandatory, shade available, outdoor activity times), the water break frequency, and whether the camp moves entirely indoors during the hottest hours (noon to 15:00). Reputable camps follow clear protocols; improvised programmes may not.",
+	},
 ];
 
 // ---------------------------------------------------------------------------
@@ -65,113 +65,113 @@ export const SUMMER_CAMP_TIPS: ReadonlyArray<SummerCampTip> = [
 // ---------------------------------------------------------------------------
 
 export const SUMMER_CAMPS: ReadonlyArray<SummerCamp> = [
-  // ── Limassol ──────────────────────────────────────────────────────────────
-  {
-    name: "Limassol Football Summer Academy",
-    city: "Limassol",
-    neighbourhood: "Agios Athanasios",
-    type: "day",
-    focusAreas: ["football", "multi-sport"],
-    ageFrom: 5,
-    ageTo: 14,
-    weeklyFeeApprox: 180,
-    languages: ["English", "Greek"],
-    why: "Intensive football training academy running July and August. UEFA-licensed coaches; daily technical sessions in the morning and tactical games in the afternoon. English-speaking coaching staff. Popular with families wanting structured sport rather than a general activity camp.",
-  },
-  {
-    name: "Camp Cyprus — Limassol",
-    city: "Limassol",
-    neighbourhood: "Germasogeia",
-    type: "day",
-    focusAreas: [
-      "swimming",
-      "arts & crafts",
-      "drama",
-      "coding",
-      "outdoor games",
-    ],
-    ageFrom: 3,
-    ageTo: 12,
-    weeklyFeeApprox: 260,
-    languages: ["English", "Greek", "Russian"],
-    why: "Trilingual general activity day camp running the full summer. Unusually broad age range (from 3 years). Popular with the Russian-speaking expat community as well as British and Israeli families. Air-conditioned indoor programme during peak heat hours.",
-  },
-  {
-    name: "Troodos Adventure Residential Camp",
-    city: "Limassol",
-    neighbourhood: "Platres, Troodos Mountains",
-    type: "residential",
-    focusAreas: ["hiking", "rock climbing", "team building", "nature"],
-    ageFrom: 9,
-    ageTo: 16,
-    weeklyFeeApprox: 650,
-    languages: ["English", "Greek"],
-    why: "Residential camp at altitude in the Troodos mountains — much cooler than the coast in July and August. Week-long sessions covering hiking, low-ropes team challenges, and nature study. Dormitory accommodation; campers cook one meal per day as part of the programme. Books out by February.",
-  },
+	// ── Limassol ──────────────────────────────────────────────────────────────
+	{
+		name: "Limassol Football Summer Academy",
+		city: "Limassol",
+		neighbourhood: "Agios Athanasios",
+		type: "day",
+		focusAreas: ["football", "multi-sport"],
+		ageFrom: 5,
+		ageTo: 14,
+		weeklyFeeApprox: 180,
+		languages: ["English", "Greek"],
+		why: "Intensive football training academy running July and August. UEFA-licensed coaches; daily technical sessions in the morning and tactical games in the afternoon. English-speaking coaching staff. Popular with families wanting structured sport rather than a general activity camp.",
+	},
+	{
+		name: "Camp Cyprus, Limassol",
+		city: "Limassol",
+		neighbourhood: "Germasogeia",
+		type: "day",
+		focusAreas: [
+			"swimming",
+			"arts & crafts",
+			"drama",
+			"coding",
+			"outdoor games",
+		],
+		ageFrom: 3,
+		ageTo: 12,
+		weeklyFeeApprox: 260,
+		languages: ["English", "Greek", "Russian"],
+		why: "Trilingual general activity day camp running the full summer. Unusually broad age range (from 3 years). Popular with the Russian-speaking expat community as well as British and Israeli families. Air-conditioned indoor programme during peak heat hours.",
+	},
+	{
+		name: "Troodos Adventure Residential Camp",
+		city: "Limassol",
+		neighbourhood: "Platres, Troodos Mountains",
+		type: "residential",
+		focusAreas: ["hiking", "rock climbing", "team building", "nature"],
+		ageFrom: 9,
+		ageTo: 16,
+		weeklyFeeApprox: 650,
+		languages: ["English", "Greek"],
+		why: "Residential camp at altitude in the Troodos mountains, much cooler than the coast in July and August. Week-long sessions covering hiking, low-ropes team challenges, and nature study. Dormitory accommodation; campers cook one meal per day as part of the programme. Books out by February.",
+	},
 
-  // ── Paphos ────────────────────────────────────────────────────────────────
-  {
-    name: "Paphos Watersports Summer Camp",
-    city: "Paphos",
-    neighbourhood: "Coral Bay",
-    type: "day",
-    focusAreas: ["windsurfing", "kayaking", "snorkelling", "swimming"],
-    ageFrom: 7,
-    ageTo: 16,
-    weeklyFeeApprox: 220,
-    languages: ["English", "Greek"],
-    why: "Marine-focused day camp based at Coral Bay. Mornings on the water (kayaking, snorkelling, supervised windsurfing for older groups), afternoons in the shade with beach games. One of the most popular summer options in Paphos given the beach setting.",
-  },
-  {
-    name: "Olympic Lagoon Kids' Summer Club",
-    city: "Paphos",
-    neighbourhood: "Chlorakas",
-    type: "day",
-    focusAreas: ["swimming", "sports", "arts & crafts", "water park"],
-    ageFrom: 3,
-    ageTo: 12,
-    weeklyFeeApprox: 300,
-    languages: ["English", "Greek"],
-    why: "Run on the grounds of the Olympic Lagoon Resort, this day camp gives children access to the resort's water park and supervised pools. Premium option in Paphos — higher price reflects the facilities. Popular with non-guests who purchase a summer club pass.",
-    website: "https://www.olympicholidays.com",
-  },
-  {
-    name: "Paphos Tennis & Sports Camp",
-    city: "Paphos",
-    neighbourhood: "Coral Bay Tennis Club",
-    type: "day",
-    focusAreas: ["tennis", "football", "swimming", "multi-sport"],
-    ageFrom: 6,
-    ageTo: 15,
-    weeklyFeeApprox: 190,
-    languages: ["English"],
-    why: "Multi-sport camp anchored by tennis coaching at the Coral Bay Tennis Club. Morning technical sessions followed by recreational sport and swimming in the afternoon. English-medium throughout. Single-week bookings accepted.",
-  },
+	// ── Paphos ────────────────────────────────────────────────────────────────
+	{
+		name: "Paphos Watersports Summer Camp",
+		city: "Paphos",
+		neighbourhood: "Coral Bay",
+		type: "day",
+		focusAreas: ["windsurfing", "kayaking", "snorkelling", "swimming"],
+		ageFrom: 7,
+		ageTo: 16,
+		weeklyFeeApprox: 220,
+		languages: ["English", "Greek"],
+		why: "Marine-focused day camp based at Coral Bay. Mornings on the water (kayaking, snorkelling, supervised windsurfing for older groups), afternoons in the shade with beach games. One of the most popular summer options in Paphos given the beach setting.",
+	},
+	{
+		name: "Olympic Lagoon Kids' Summer Club",
+		city: "Paphos",
+		neighbourhood: "Chlorakas",
+		type: "day",
+		focusAreas: ["swimming", "sports", "arts & crafts", "water park"],
+		ageFrom: 3,
+		ageTo: 12,
+		weeklyFeeApprox: 300,
+		languages: ["English", "Greek"],
+		why: "Run on the grounds of the Olympic Lagoon Resort, this day camp gives children access to the resort's water park and supervised pools. Premium option in Paphos, higher price reflects the facilities. Popular with non-guests who purchase a summer club pass.",
+		website: "https://www.olympicholidays.com",
+	},
+	{
+		name: "Paphos Tennis & Sports Camp",
+		city: "Paphos",
+		neighbourhood: "Coral Bay Tennis Club",
+		type: "day",
+		focusAreas: ["tennis", "football", "swimming", "multi-sport"],
+		ageFrom: 6,
+		ageTo: 15,
+		weeklyFeeApprox: 190,
+		languages: ["English"],
+		why: "Multi-sport camp anchored by tennis coaching at the Coral Bay Tennis Club. Morning technical sessions followed by recreational sport and swimming in the afternoon. English-medium throughout. Single-week bookings accepted.",
+	},
 
-  // ── Larnaca ───────────────────────────────────────────────────────────────
-  {
-    name: "Sea & Sun Day Camp Larnaca",
-    city: "Larnaca",
-    neighbourhood: "Mackenzie Beach",
-    type: "day",
-    focusAreas: ["beach activities", "sports", "arts & crafts"],
-    ageFrom: 5,
-    ageTo: 13,
-    weeklyFeeApprox: 170,
-    languages: ["Greek", "English"],
-    why: "Affordable bilingual day camp near Mackenzie Beach. Morning structured activities, afternoon beach time with lifeguard-supervised swimming. Good value option in Larnaca; flexible weekly bookings. Popular with local and expat families alike.",
-  },
+	// ── Larnaca ───────────────────────────────────────────────────────────────
+	{
+		name: "Sea & Sun Day Camp Larnaca",
+		city: "Larnaca",
+		neighbourhood: "Mackenzie Beach",
+		type: "day",
+		focusAreas: ["beach activities", "sports", "arts & crafts"],
+		ageFrom: 5,
+		ageTo: 13,
+		weeklyFeeApprox: 170,
+		languages: ["Greek", "English"],
+		why: "Affordable bilingual day camp near Mackenzie Beach. Morning structured activities, afternoon beach time with lifeguard-supervised swimming. Good value option in Larnaca; flexible weekly bookings. Popular with local and expat families alike.",
+	},
 
-  {
-    name: "Ayia Napa Junior Surf & Swim Camp",
-    city: "Ayia Napa",
-    neighbourhood: "Nissi Bay",
-    type: "day",
-    focusAreas: ["surfing", "swimming", "snorkelling", "beach sports"],
-    ageFrom: 8,
-    ageTo: 16,
-    weeklyFeeApprox: 210,
-    languages: ["English", "Greek"],
-    why: "Based at Nissi Bay, Cyprus's most famous beach. Daily surf and SUP lessons, supervised snorkelling, beach volleyball. Smaller and more informal than the Limassol camps. Good for families staying in the Ayia Napa area for the summer who want structured daily activity for their children.",
-  },
+	{
+		name: "Ayia Napa Junior Surf & Swim Camp",
+		city: "Ayia Napa",
+		neighbourhood: "Nissi Bay",
+		type: "day",
+		focusAreas: ["surfing", "swimming", "snorkelling", "beach sports"],
+		ageFrom: 8,
+		ageTo: 16,
+		weeklyFeeApprox: 210,
+		languages: ["English", "Greek"],
+		why: "Based at Nissi Bay, Cyprus's most famous beach. Daily surf and SUP lessons, supervised snorkelling, beach volleyball. Smaller and more informal than the Limassol camps. Good for families staying in the Ayia Napa area for the summer who want structured daily activity for their children.",
+	},
 ];

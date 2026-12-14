@@ -6,10 +6,13 @@ import { InfoCards, type InfoItem } from "@/components/ui/InfoCards";
 import { PageHeader, type PageHeaderProps } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
 import { SponsorSlot } from "@/components/ui/SponsorSlot";
+import { SECTIONS_ORDER } from "@/lib/index-blocks";
 import { directorySponsor } from "@/lib/sponsors";
 import type { DirectorySlug } from "@/lib/topic-map";
 import { DirectoryFeaturedProvider } from "./DirectoryFeatured";
+import { type QuickAnswer, QuickAnswers } from "./QuickAnswers";
 import { GuidesForSection } from "./SectionGuideLinks";
+import { StepBar } from "./StepBar";
 import { TemplateMain, type TemplateMainProps } from "./TemplateMain";
 
 export { InfoCards, type InfoItem };
@@ -26,6 +29,7 @@ export { InfoCards, type InfoItem };
 export function DirectoryTemplate({
 	slug,
 	header,
+	answers,
 	info,
 	infoTitle = "What to know",
 	notice,
@@ -35,6 +39,8 @@ export function DirectoryTemplate({
 }: TemplateMainProps & {
 	slug: DirectorySlug | null;
 	header: PageHeaderProps;
+	/** "Straight answers" beside the title (facts stated on the page). */
+	answers?: ReadonlyArray<QuickAnswer>;
 	info?: InfoItem[];
 	infoTitle?: string;
 	notice?: { tone?: CalloutTone; title?: string; content: ReactNode };
@@ -42,10 +48,42 @@ export function DirectoryTemplate({
 	children: ReactNode;
 }) {
 	const sponsor = slug ? directorySponsor(slug) : undefined;
+	const stepBar = slug
+		? (className: string) => (
+				<StepBar
+					steps={SECTIONS_ORDER.items}
+					current={`/sections/${slug}/`}
+					label="the directories most people need"
+					fallbackLabel="Who most people need first, in order"
+					className={className}
+				/>
+			)
+		: null;
 	return (
 		<TemplateMain {...main}>
-			<PageHeader {...header} width="wide" />
+			<PageHeader
+				{...header}
+				width="wide"
+				actions={
+					answers && answers.length > 0 && stepBar ? (
+						<>
+							{header.actions}
+							{stepBar("w-full")}
+						</>
+					) : (
+						header.actions
+					)
+				}
+				aside={
+					answers && answers.length > 0 ? (
+						<QuickAnswers rows={answers} />
+					) : (
+						header.aside
+					)
+				}
+			/>
 			<Container width="wide" className="pt-6 md:pt-8">
+				{stepBar && !(answers && answers.length > 0) ? stepBar("mb-8") : null}
 				{slug ? <GuidesForSection section={slug} /> : null}
 				<DirectoryFeaturedProvider
 					unit={

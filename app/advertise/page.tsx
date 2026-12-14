@@ -9,15 +9,15 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
 import { SponsorSlot } from "@/components/ui/SponsorSlot";
 import { GUIDES } from "@/lib/guides";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { SECTIONS_INDEX } from "@/lib/sections-index";
 import { TOOLS } from "@/lib/tools-index";
 import { TOPICS } from "@/lib/topics";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Advertise on RealCy.app: Sponsored Top Spots";
 const description =
-	"Put your business at the top of the page people read when they need your service in Cyprus: featured directory spots, guide sponsorship and topic hub sponsorship, always clearly labelled.";
+	"Put your business at the top of the page people read when they need your service in Cyprus: featured directory spots and guide sponsorship, clearly labelled.";
 
 export const metadata: Metadata = {
 	title: { absolute: title },

@@ -26,7 +26,12 @@ import {
 	VAT_REDUCED_RATE,
 	VAT_STANDARD_RATE,
 } from "./facts/tax";
-import { HOME_STAGES, type HomeAnswer, type HomeStep } from "./home-steps";
+import {
+	HOME_STAGES,
+	type HomeAnswer,
+	type HomeStage,
+	type HomeStep,
+} from "./home-steps";
 
 export type IndexBlock<T> = {
 	id: string;
@@ -271,3 +276,20 @@ export const SECTIONS_ORDER: IndexBlock<HomeStep> = {
 		},
 	],
 };
+
+const STAGE_PHRASE: Record<HomeStage["id"], string> = {
+	planning: "before you move",
+	arrived: "your first 30 days",
+	settled: "living here",
+};
+
+/** The ordered steps a guide belongs to (a home page stage), or the five to start with. */
+export function guideSteps(href: string): {
+	steps: ReadonlyArray<HomeStep>;
+	label: string;
+} {
+	const stage = HOME_STAGES.find((s) => s.steps.some((x) => x.href === href));
+	return stage
+		? { steps: stage.steps, label: STAGE_PHRASE[stage.id] }
+		: { steps: GUIDES_START.items, label: "the first five guides" };
+}

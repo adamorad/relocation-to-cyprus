@@ -778,9 +778,7 @@ export function moreOnTopic(
 	const rotated =
 		at >= 0 ? [...inTopic.slice(at + 1), ...inTopic.slice(0, at)] : inTopic;
 	const pool = rotated.filter(
-		(i) =>
-			!(i.type === type && i.slug === slug) &&
-			!skip.has(i.href),
+		(i) => !(i.type === type && i.slug === slug) && !skip.has(i.href),
 	);
 	const cities = self?.cities ?? [];
 	const sameCity = (i: TopicItem) =>

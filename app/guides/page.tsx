@@ -6,7 +6,6 @@ import { GUIDES } from "@/lib/guides";
 import { GUIDES_START } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { primaryTopic } from "@/lib/topic-map";
-import { topicImage } from "@/lib/topics";
 
 const SITE_URL = "https://realcy.app";
 const title = "Guides for living in Cyprus";
@@ -29,7 +28,12 @@ export const metadata: Metadata = {
 export default function GuidesPage() {
 	return (
 		<HubTemplate
-			headerImage={topicImage("moving-here", 1067)}
+			headerImage={{
+				src: "/images/hubs/guides-1600.webp",
+				srcSmall: "/images/hubs/guides-800.webp",
+				width: 1600,
+				height: 1067,
+			}}
 			header={{
 				breadcrumbs: [{ label: "Home", href: "/" }, { label: "Guides" }],
 				eyebrow: `${GUIDES.length} guides`,

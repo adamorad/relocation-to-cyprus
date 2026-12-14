@@ -3,8 +3,8 @@ import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
 import { ListingContact } from "@/components/ui/ListingContact";
-import { listingId } from "@/lib/food";
 import { ADVENTURE_ACTIVITIES } from "@/lib/adventure-activities";
+import { listingId } from "@/lib/food";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { topicCrumb } from "@/lib/topic-map";
 

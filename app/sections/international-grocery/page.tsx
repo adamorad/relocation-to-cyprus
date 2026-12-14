@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { GROCERY_TIPS } from "@/lib/international-grocery";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { topicCrumb } from "@/lib/topic-map";
 import InternationalGroceryClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "International & Specialty Food Stores in Cyprus";

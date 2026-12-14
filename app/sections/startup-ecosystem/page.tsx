@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { STARTUP_TIPS } from "@/lib/startup-ecosystem";
 import { topicCrumb } from "@/lib/topic-map";
 import StartupEcosystemClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Cyprus Startup Ecosystem: Coworking, Incubators & Tech Hubs";

@@ -18,7 +18,10 @@ export const SECTION_GUIDES: Record<string, ReadonlyArray<string>> = {
 	"childcare-nurseries": ["nurseries-pre-school-cyprus"],
 	"co-living": [],
 	"community-gardens": [],
-	"corporate-services": ["cyprus-company-formation", "company-types-comparison"],
+	"corporate-services": [
+		"cyprus-company-formation",
+		"company-types-comparison",
+	],
 	coworking: [],
 	"cyprus-influencers": [],
 	"ev-charging": [],

@@ -26,7 +26,7 @@ function extractMinPrice(raw: string | null | undefined): number | null {
 		.replace(/,/g, "")
 		.replace(/\+VAT/gi, "")
 		.replace(/from/gi, "");
-	// For a range like "390000 – 405000", take the first number
+	// For a range like "390000 to 405000", take the first number
 	const match = cleaned.match(/(\d+(?:\.\d+)?)/);
 	if (!match) return null;
 	const value = Number.parseFloat(match[1]);

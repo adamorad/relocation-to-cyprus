@@ -100,7 +100,9 @@ function FeaturedUnit({
 	) => {
 		const body = (
 			<>
-				{trailing ? null : <Icon aria-hidden="true" className="h-4 w-4 shrink-0" />}
+				{trailing ? null : (
+					<Icon aria-hidden="true" className="h-4 w-4 shrink-0" />
+				)}
 				{label}
 				{trailing ? <Icon aria-hidden="true" className="h-5 w-5" /> : null}
 			</>
@@ -130,60 +132,59 @@ function FeaturedUnit({
 				<span className="text-xs text-muted">Sponsored</span>
 			</p>
 			<div className="lg:mt-4 lg:flex lg:items-center lg:gap-8">
-			{sponsor.logo ? (
-				<div className={`relative mx-auto mt-4 ${sponsor.logo.stacked ? "h-40" : "h-24"} w-full max-w-72 lg:mx-0 lg:mt-0 lg:w-60 lg:shrink-0`}>
-					<Image
-						src={sponsor.logo.src}
-						alt={sponsor.logo.alt}
-						fill
-						sizes="288px"
-						className="object-contain object-center"
-					/>
-				</div>
-			) : null}
-			<div className="mt-3 text-center lg:mt-0 lg:flex-1 lg:text-left">
-			<p className="text-lg font-bold leading-snug">{sponsor.name}</p>
-			{sponsor.text ? (
-				<p className="mt-1 text-base leading-snug text-muted">{sponsor.text}</p>
-			) : null}
-			</div>
-			<div className="mx-auto mt-4 flex flex-col gap-2 sm:max-w-md lg:mx-0 lg:mt-0 lg:w-80 lg:shrink-0">
-				{action(
-					sponsor.href,
-					"Visit website",
-					MAIN_BUTTON,
-					ArrowUpRight,
-					true,
-				)}
-				{sponsor.phone || sponsor.whatsapp || sponsor.email ? (
-					<div className="grid auto-cols-fr grid-flow-col divide-x divide-line overflow-hidden rounded-xl border border-line">
-						{sponsor.phone
-							? action(
-									`tel:${digits(sponsor.phone)}`,
-									"Call",
-									SIDE_BUTTON,
-									Phone,
-								)
-							: null}
-						{sponsor.whatsapp
-							? action(
-									`https://wa.me/${digits(sponsor.whatsapp).replace("+", "")}`,
-									"WhatsApp",
-									SIDE_BUTTON,
-									MessageCircle,
-								)
-							: null}
-						{sponsor.email
-							? action(
-									`mailto:${sponsor.email}`,
-									"Email",
-									SIDE_BUTTON,
-									Mail,
-								)
-							: null}
+				{sponsor.logo ? (
+					<div
+						className={`relative mx-auto mt-4 ${sponsor.logo.stacked ? "h-40" : "h-24"} w-full max-w-72 lg:mx-0 lg:mt-0 lg:w-60 lg:shrink-0`}
+					>
+						<Image
+							src={sponsor.logo.src}
+							alt={sponsor.logo.alt}
+							fill
+							sizes="288px"
+							className="object-contain object-center"
+						/>
 					</div>
 				) : null}
-			</div>
+				<div className="mt-3 text-center lg:mt-0 lg:flex-1 lg:text-left">
+					<p className="text-lg font-bold leading-snug">{sponsor.name}</p>
+					{sponsor.text ? (
+						<p className="mt-1 text-base leading-snug text-muted">
+							{sponsor.text}
+						</p>
+					) : null}
+				</div>
+				<div className="mx-auto mt-4 flex flex-col gap-2 sm:max-w-md lg:mx-0 lg:mt-0 lg:w-80 lg:shrink-0">
+					{action(
+						sponsor.href,
+						"Visit website",
+						MAIN_BUTTON,
+						ArrowUpRight,
+						true,
+					)}
+					{sponsor.phone || sponsor.whatsapp || sponsor.email ? (
+						<div className="grid auto-cols-fr grid-flow-col divide-x divide-line overflow-hidden rounded-xl border border-line">
+							{sponsor.phone
+								? action(
+										`tel:${digits(sponsor.phone)}`,
+										"Call",
+										SIDE_BUTTON,
+										Phone,
+									)
+								: null}
+							{sponsor.whatsapp
+								? action(
+										`https://wa.me/${digits(sponsor.whatsapp).replace("+", "")}`,
+										"WhatsApp",
+										SIDE_BUTTON,
+										MessageCircle,
+									)
+								: null}
+							{sponsor.email
+								? action(`mailto:${sponsor.email}`, "Email", SIDE_BUTTON, Mail)
+								: null}
+						</div>
+					) : null}
+				</div>
 			</div>
 		</div>
 	);

@@ -9,7 +9,7 @@ import { primaryTopic } from "@/lib/topic-map";
 
 const DIR_COUNT = SECTIONS_INDEX.length;
 const title = "Local directories";
-const DIR_DESC = `${DIR_COUNT} curated directories for everyday life in Cyprus: property lawyers, immigration specialists, accountants, coworking spaces, specialist doctors, expat communities, and more.`;
+const DIR_DESC = `${DIR_COUNT} directories for everyday life in Cyprus: property lawyers, immigration specialists, accountants, coworking, specialist doctors and more.`;
 
 export const metadata: Metadata = {
 	title,

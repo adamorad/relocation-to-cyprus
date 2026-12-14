@@ -74,7 +74,7 @@ export default function CoLivingClient() {
 											<p className="font-bold text-ink">
 												€{space.monthlyFrom.toLocaleString()}
 												{space.monthlyTo !== space.monthlyFrom
-													? `–€${space.monthlyTo.toLocaleString()}`
+													? ` to €${space.monthlyTo.toLocaleString()}`
 													: ""}
 												<span className="text-sm font-normal text-muted">
 													{" "}

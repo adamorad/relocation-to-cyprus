@@ -3,9 +3,9 @@ import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { SourcesNote } from "@/components/ui/SourcesNote";
 import { IMMIGRATION_LAWYER_TIPS } from "@/lib/immigration-lawyers";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { topicCrumb } from "@/lib/topic-map";
 import ImmigrationLawyersClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Immigration Lawyers in Cyprus";

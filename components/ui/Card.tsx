@@ -156,7 +156,9 @@ export function Card({
 					<div className="rc-card-art relative aspect-video w-full shrink-0 bg-sky-strong">
 						{image ? (
 							<picture>
-								{image.avif ? <source type="image/avif" srcSet={image.avif} /> : null}
+								{image.avif ? (
+									<source type="image/avif" srcSet={image.avif} />
+								) : null}
 								<Image
 									src={image.src}
 									alt={image.alt}

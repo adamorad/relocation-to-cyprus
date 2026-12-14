@@ -6,7 +6,6 @@ import { Badge } from "@/components/ui/Badge";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
 import { ChipGroup } from "@/components/ui/Chip";
 import { ListingContact } from "@/components/ui/ListingContact";
-import { listingId } from "@/lib/food";
 import {
 	ACTIVITY_TYPE_LABEL,
 	type ActivityType,
@@ -15,6 +14,7 @@ import {
 	ALL_CITIES,
 	type City,
 } from "@/lib/after-school";
+import { listingId } from "@/lib/food";
 
 /** Filters first, then the activity cards. Header and info live in page.tsx. */
 export default function AfterSchoolActivitiesClient() {

@@ -18,13 +18,22 @@ export function CookieConsentManager({
 	const [consent, setConsent] = useState<Consent>(null);
 	const [visible, setVisible] = useState(false);
 	// After scrolling without a choice (~120px on phones, ~400px on desktop)
-	// the bar folds into a small "Cookies" pill that reopens it.
+	// the bar hides; "Cookie settings" in the footer reopens it.
 	const [collapsed, setCollapsed] = useState(false);
 
 	useEffect(() => {
 		const stored = localStorage.getItem(STORAGE_KEY) as Consent;
 		setConsent(stored);
 		setVisible(!stored);
+	}, []);
+
+	useEffect(() => {
+		const reopen = () => {
+			setVisible(true);
+			setCollapsed(false);
+		};
+		window.addEventListener("realcy:cookies", reopen);
+		return () => window.removeEventListener("realcy:cookies", reopen);
 	}, []);
 
 	useEffect(() => {
@@ -82,17 +91,6 @@ t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','${pixelId}');fbq('track','PageView');`}
 				</Script>
-			)}
-			{visible && collapsed && (
-				<button
-					type="button"
-					data-pagefind-ignore
-					onClick={() => setCollapsed(false)}
-					aria-label="Cookie settings"
-					className="fixed bottom-4 right-4 z-50 inline-flex min-h-11 items-center rounded-full border border-white/20 bg-ink px-4 text-xs font-semibold text-white shadow-[0_6px_16px_rgb(11_33_69/24%)] transition-colors hover:bg-primary-hover focus-visible:bg-primary-hover"
-				>
-					Cookies
-				</button>
 			)}
 			{visible && (
 				<section

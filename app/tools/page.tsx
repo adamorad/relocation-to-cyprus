@@ -10,7 +10,7 @@ import { primaryTopic, toolSlug } from "@/lib/topic-map";
 import { topicImage } from "@/lib/topics";
 
 const title = "Practical tools";
-const description = `${TOOLS.length} free interactive tools for life in Cyprus: rent vs buy calculator, visa pathway finder, tax residency planner, social insurance calculator, banking fee comparison, and more.`;
+const description = `${TOOLS.length} free tools for life in Cyprus: rent vs buy, visa pathway finder, tax residency planner, social insurance and bank fee comparisons.`;
 
 export const metadata: Metadata = {
 	title,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 export default function ToolsIndexPage() {
 	return (
 		<HubTemplate
-			headerImage={topicImage("money-and-paperwork", 1067)}
+			headerImage={topicImage("home-and-bills", 1067)}
 			header={{
 				breadcrumbs: [{ label: "Home", href: "/" }, { label: "Tools" }],
 				eyebrow: `${TOOLS.length} tools`,

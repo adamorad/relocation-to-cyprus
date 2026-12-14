@@ -1,19 +1,19 @@
 import {
-	eur,
-	SI_MAX_INSURABLE_ANNUAL,
-	SI_MAX_INSURABLE_MONTHLY,
-} from "./facts/tax";
-import {
 	FEES_GRAMMAR_LIMASSOL,
 	FEES_GRAMMAR_LIMASSOL_CYPRIOT,
 	FEES_HERITAGE,
 	feeRange,
 	SRC as HT_SRC,
 } from "./facts/health-transport";
+import {
+	eur,
+	SI_MAX_INSURABLE_ANNUAL,
+	SI_MAX_INSURABLE_MONTHLY,
+} from "./facts/tax";
 import type { GuideInfo } from "./guides";
 
 /**
- * SEO content batch 5 (July 2026) — research-backed guides.
+ * SEO content batch 5 (July 2026), research-backed guides.
  * Employment, marriage and school-fees guides for relocating families.
  */
 export const GUIDES_BATCH5: GuideInfo[] = [
@@ -35,15 +35,15 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		sections: [
 			{
 				heading: "Your Employment Contract and Minimum Terms",
-				body: "Under the Transparent and Predictable Working Conditions Law of 2023, every employer in Cyprus must provide a written statement of employment terms within seven days of your start date. For EU nationals this is a straightforward administrative step; if you are arriving from outside the EU, it sits alongside your immigration documentation — see the yellow-slip-meu1-guide for details on the registration certificate you will need.\n\nYour written contract must specify at minimum: the names of both parties, your start date, place of work, job title or description, pay and pay frequency, working hours, and applicable notice periods. It should also identify any relevant collective agreement, because certain sectors — banking, retail, the semi-government sector — operate under collective agreements that grant benefits beyond the statutory floor.\n\nCyprus law draws a clear line between what parties can and cannot negotiate away. Any contractual term that gives you fewer rights than the statutory minimum is void; the statutory minimum applies automatically in its place. This covers annual leave, notice periods, and minimum pay — all addressed in the sections below.\n\nIf anything in your contract is unclear or appears to conflict with what you were told verbally, the Department of Labour Relations (part of the Ministry of Labour and Social Insurance) offers free guidance and handles formal complaints. Keep signed copies of every version of your contract and any written variation. Before you sign, ask whether a collective agreement applies in your sector — it may improve significantly on the statutory floor for pay, hours, or leave.",
+				body: "Under the Transparent and Predictable Working Conditions Law of 2023, every employer in Cyprus must provide a written statement of employment terms within seven days of your start date. For EU nationals this is a straightforward administrative step; if you are arriving from outside the EU, it sits alongside your immigration documentation, see the yellow-slip-meu1-guide for details on the registration certificate you will need.\n\nYour written contract must specify at minimum: the names of both parties, your start date, place of work, job title or description, pay and pay frequency, working hours, and applicable notice periods. It should also identify any relevant collective agreement, because certain sectors, banking, retail, the semi-government sector, operate under collective agreements that grant benefits beyond the statutory floor.\n\nCyprus law draws a clear line between what parties can and cannot negotiate away. Any contractual term that gives you fewer rights than the statutory minimum is void; the statutory minimum applies automatically in its place. This covers annual leave, notice periods, and minimum pay, all addressed in the sections below.\n\nIf anything in your contract is unclear or appears to conflict with what you were told verbally, the Department of Labour Relations (part of the Ministry of Labour and Social Insurance) offers free guidance and handles formal complaints. Keep signed copies of every version of your contract and any written variation. Before you sign, ask whether a collective agreement applies in your sector, it may improve significantly on the statutory floor for pay, hours, or leave.",
 			},
 			{
 				heading: "Pay, Minimum Wage and the 13th Salary",
-				body: "From 1 January 2026, Cyprus operates a two-tier national minimum wage. Employees in their first six months with an employer are entitled to at least €979 gross per month for full-time work. After completing six months of continuous service with the same employer, the minimum rises to €1,088 gross per month. These rates were set by a Council of Ministers decree in December 2025.\n\nImportant exclusions apply: workers in hotels and catering, domestic employment, agriculture, and maritime work fall outside this regime and are governed instead by sector-specific legislation or collective agreements. If your role falls into one of these categories, verify the applicable minimum with the Department of Labour Relations or your sector union.\n\nThe 13th salary is not mandated by statute for the private sector as a whole — but in practice a large majority of full-time employees in Cyprus receive one. It becomes legally obligatory in three situations: your employment contract explicitly provides for it; your sector collective agreement requires it; or your employer has paid it consistently enough to create an implied contractual right under the Protection of Wages Law. Cyprus labour courts have repeatedly upheld this implied-right principle.\n\nWhen paid, the 13th salary typically amounts to one month of base pay, split in two halves — roughly half before the summer holidays (often June) and half before Christmas (typically mid-to-late December). A small minority of employers, chiefly in banking and the unionised semi-government sector, also pay a 14th salary. Clarify the position in writing before you accept any job offer.",
+				body: "From 1 January 2026, Cyprus operates a two-tier national minimum wage. Employees in their first six months with an employer are entitled to at least €979 gross per month for full-time work. After completing six months of continuous service with the same employer, the minimum rises to €1,088 gross per month. These rates were set by a Council of Ministers decree in December 2025.\n\nImportant exclusions apply: workers in hotels and catering, domestic employment, agriculture, and maritime work fall outside this regime and are governed instead by sector-specific legislation or collective agreements. If your role falls into one of these categories, verify the applicable minimum with the Department of Labour Relations or your sector union.\n\nThe 13th salary is not mandated by statute for the private sector as a whole, but in practice a large majority of full-time employees in Cyprus receive one. It becomes legally obligatory in three situations: your employment contract explicitly provides for it; your sector collective agreement requires it; or your employer has paid it consistently enough to create an implied contractual right under the Protection of Wages Law. Cyprus labour courts have repeatedly upheld this implied-right principle.\n\nWhen paid, the 13th salary typically amounts to one month of base pay, split in two halves, roughly half before the summer holidays (often June) and half before Christmas (typically mid-to-late December). A small minority of employers, chiefly in banking and the unionised semi-government sector, also pay a 14th salary. Clarify the position in writing before you accept any job offer.",
 			},
 			{
 				heading: "Working Hours, Overtime and Annual Leave",
-				body: "The Organisation of Working Time Law implements the EU Working Time Directive in Cyprus and sets a hard ceiling of 48 hours per week — including overtime — averaged over a four-month reference period. This means that while busier weeks are permissible, your average over any four-month window must not exceed 48 hours. Most full-time contracts specify 38 to 40 hours; 40 hours per week is the de facto standard across private-sector employment.\n\nOvertime — work beyond your contracted hours — is generally compensated at a premium on your normal hourly rate, and work on Sundays and public holidays typically attracts a higher rate again; exact terms depend on your contract or the applicable collective agreement. You are also entitled to a minimum of 11 consecutive hours of rest in every 24-hour period and at least one uninterrupted 24-hour rest period each week.\n\nOn annual leave, the Annual Holidays with Pay Law entitles every employee to at least 20 working days of paid leave per year on a five-day-week pattern, or 24 working days on a six-day-week pattern. Leave begins to accrue after a qualifying period of continuous employment with the same employer. By mutual agreement, unused leave may be carried over — it cannot simply be forfeited or paid out in lieu while employment continues. Cyprus also observes roughly 14 public holidays per year (the precise count can vary slightly with government proclamations); these are paid days off that sit outside your annual leave entitlement.\n\nFor a net-pay breakdown on your salary, use the social-insurance-calculator at /tools/social-insurance-calculator alongside the taxes-for-expats guide.",
+				body: "The Organisation of Working Time Law implements the EU Working Time Directive in Cyprus and sets a hard ceiling of 48 hours per week, including overtime, averaged over a four-month reference period. This means that while busier weeks are permissible, your average over any four-month window must not exceed 48 hours. Most full-time contracts specify 38 to 40 hours; 40 hours per week is the de facto standard across private-sector employment.\n\nOvertime, work beyond your contracted hours, is generally compensated at a premium on your normal hourly rate, and work on Sundays and public holidays typically attracts a higher rate again; exact terms depend on your contract or the applicable collective agreement. You are also entitled to a minimum of 11 consecutive hours of rest in every 24-hour period and at least one uninterrupted 24-hour rest period each week.\n\nOn annual leave, the Annual Holidays with Pay Law entitles every employee to at least 20 working days of paid leave per year on a five-day-week pattern, or 24 working days on a six-day-week pattern. Leave begins to accrue after a qualifying period of continuous employment with the same employer. By mutual agreement, unused leave may be carried over, it cannot simply be forfeited or paid out in lieu while employment continues. Cyprus also observes roughly 14 public holidays per year (the precise count can vary slightly with government proclamations); these are paid days off that sit outside your annual leave entitlement.\n\nFor a net-pay breakdown on your salary, use the social-insurance-calculator at /tools/social-insurance-calculator alongside the taxes-for-expats guide.",
 			},
 			{
 				heading: "Social Insurance and GHS Deductions",
@@ -51,7 +51,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 			{
 				heading: "Notice Periods, Probation and Termination",
-				body: "The Transparent and Predictable Working Conditions Law of 2023 introduced a general rule that probationary periods should not exceed six months. During a valid probationary period, an employer may dismiss you without giving a reason and without serving a notice period — but dismissal remains unlawful if it is discriminatory, retaliatory, or in breach of other mandatory protections such as those covering pregnancy.\n\nOnce you have completed 26 weeks of continuous employment, you gain statutory protection against unfair dismissal. After that threshold, minimum statutory notice scales with your length of service under the Termination of Employment Law:\n\n26–51 weeks of service: 1 week\n52–103 weeks (1–2 years): 2 weeks\n104–155 weeks (2–3 years): 4 weeks\n156–207 weeks (3–4 years): 5 weeks\n208–259 weeks (4–5 years): 6 weeks\n260–311 weeks (5–6 years): 7 weeks\n312 weeks or more (6+ years): 8 weeks\n\nYour contract may specify longer notice periods, which take precedence; no contract may reduce the statutory minimums. Employers may offer payment in lieu of notice rather than requiring you to work the full period. Unfair dismissal claims must be filed with the Industrial Disputes Tribunal within a limited window (commonly cited as 12 months) of the termination date.\n\nIf you are made redundant after at least 104 weeks (two years) of continuous employment, you may be entitled to a redundancy payment from the state Redundancy Fund rather than directly from your employer. Compensation scales with tenure and is subject to statutory weekly wage limits. Consult the Department of Labour Relations or a qualified employment lawyer to confirm your eligibility and the applicable amount.",
+				body: "The Transparent and Predictable Working Conditions Law of 2023 introduced a general rule that probationary periods should not exceed six months. During a valid probationary period, an employer may dismiss you without giving a reason and without serving a notice period, but dismissal remains unlawful if it is discriminatory, retaliatory, or in breach of other mandatory protections such as those covering pregnancy.\n\nOnce you have completed 26 weeks of continuous employment, you gain statutory protection against unfair dismissal. After that threshold, minimum statutory notice scales with your length of service under the Termination of Employment Law:\n\n26 to 51 weeks of service: 1 week\n52 to 103 weeks (1 to 2 years): 2 weeks\n104 to 155 weeks (2 to 3 years): 4 weeks\n156 to 207 weeks (3 to 4 years): 5 weeks\n208 to 259 weeks (4 to 5 years): 6 weeks\n260 to 311 weeks (5 to 6 years): 7 weeks\n312 weeks or more (6+ years): 8 weeks\n\nYour contract may specify longer notice periods, which take precedence; no contract may reduce the statutory minimums. Employers may offer payment in lieu of notice rather than requiring you to work the full period. Unfair dismissal claims must be filed with the Industrial Disputes Tribunal within a limited window (commonly cited as 12 months) of the termination date.\n\nIf you are made redundant after at least 104 weeks (two years) of continuous employment, you may be entitled to a redundancy payment from the state Redundancy Fund rather than directly from your employer. Compensation scales with tenure and is subject to statutory weekly wage limits. Consult the Department of Labour Relations or a qualified employment lawyer to confirm your eligibility and the applicable amount.",
 			},
 			{
 				heading: "Maternity, Paternity and Other Leave",
@@ -61,11 +61,11 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		faqs: [
 			{
 				q: "Is the 13th salary mandatory in Cyprus?",
-				a: "Not by statute for most private-sector workers. It becomes legally obligatory in three situations: your employment contract explicitly provides for it; your sector collective agreement requires it; or your employer has paid it consistently enough over the years to create an implied contractual right under the Protection of Wages Law. Cyprus labour courts have upheld this implied-right principle repeatedly. Before accepting a job offer, ask in writing whether a 13th salary is paid, on what basis, and when — and get the answer included in your contract.",
+				a: "Not by statute for most private-sector workers. It becomes legally obligatory in three situations: your employment contract explicitly provides for it; your sector collective agreement requires it; or your employer has paid it consistently enough over the years to create an implied contractual right under the Protection of Wages Law. Cyprus labour courts have upheld this implied-right principle repeatedly. Before accepting a job offer, ask in writing whether a 13th salary is paid, on what basis, and when, and get the answer included in your contract.",
 			},
 			{
 				q: "When do I gain unfair dismissal protection?",
-				a: "Statutory protection under the Termination of Employment Law begins after 26 weeks (approximately six months) of continuous employment with the same employer. The 2023 Transparent and Predictable Working Conditions Law also set a general six-month cap on probationary periods. During a valid probationary period, an employer may dismiss you without giving a reason or serving notice — but dismissal that is discriminatory or retaliatory is unlawful at any stage of employment. Claims are filed with the Industrial Disputes Tribunal within the statutory time limit from the termination date.",
+				a: "Statutory protection under the Termination of Employment Law begins after 26 weeks (approximately six months) of continuous employment with the same employer. The 2023 Transparent and Predictable Working Conditions Law also set a general six-month cap on probationary periods. During a valid probationary period, an employer may dismiss you without giving a reason or serving notice, but dismissal that is discriminatory or retaliatory is unlawful at any stage of employment. Claims are filed with the Industrial Disputes Tribunal within the statutory time limit from the termination date.",
 			},
 			{
 				q: "How much will be deducted from my salary for social insurance and health?",
@@ -97,7 +97,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			"How to get married in Cyprus in 2026: civil ceremony steps, required documents, ordinary vs special licence, fees and same-sex civil partnerships.",
 		sections: [
 			{
-				heading: "Why Couples Choose Cyprus — and Who Can Marry There",
+				heading: "Why Couples Choose Cyprus, and Who Can Marry There",
 				body: "Cyprus is one of Europe's most popular wedding destinations, and it is easy to understand the appeal. The island offers a warm Mediterranean climate, photogenic settings ranging from clifftop sea views to whitewashed village squares, and a legal framework that is open to couples from anywhere in the world. No prior residence in Cyprus is required for a civil marriage: neither party needs to have lived on the island beforehand. Both partners do need to be physically present in Cyprus when they attend the Marriage Officer at their chosen municipality, and you should book an appointment with the municipality in advance.\n\nUnder the Marriage Law of 2003 (104(I)/2003), the minimum age is 18. Persons under eighteen need parental consent, and the rules for 16 and 17 year olds should be verified against the Marriage Law text or with the municipality before you plan. Couples need not be Cypriot citizens, EU nationals, or long-term residents. Foreign nationals are free to choose any municipality on the island.\n\nFor those wishing to marry in a Greek Orthodox church, check the requirements with the parish or the Church of Cyprus well in advance, as the church has its own documentation requirements separate from the civil procedure. This guide focuses on the civil route, which is by far the most popular choice among international couples and expat residents alike.",
 			},
 			{
@@ -105,7 +105,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				body: "Once you and your partner have arrived in Cyprus and submitted your Notice of Marriage to the Marriage Officer at your chosen municipality, there are two procedural pathways: the ordinary (standard) route and the special procedure (special licence) route.\n\nUnder the ordinary procedure, the ceremony can be celebrated at least 15 days after the notice is given (confirm with the municipality). This public notice period is a safeguard giving any person who knows of a lawful impediment the opportunity to come forward. The notice is valid for a limited period (reportedly three months); ask the Marriage Officer how long you have to hold the ceremony. The fee for the ordinary procedure is €128 for a Notice of Marriage (Limassol Municipality, Oct 2026).\n\nUnder the special procedure (special licence), couples apply to the Marriage Officer for an abbreviated process that allows the ceremony to take place within a few days, subject to the Marriage Officer's approval and availability. The fee for the special procedure is €282 (Limassol Municipality, Oct 2026).\n\nFees can vary between municipalities. An additional charge of €130 (Limassol Municipality) applies to ceremonies held on Saturdays or outside normal working hours. Always confirm the exact current fee schedule directly with the municipal office you choose before finalising your plans.",
 			},
 			{
-				heading: "Documents You Need — Apostille and Translation",
+				heading: "Documents You Need, Apostille and Translation",
 				body: "Gathering the correct documentation well in advance is the most time-consuming part of the process, particularly for couples coming from outside Cyprus. Bring original documents and ask the municipality which copies it also needs. The core requirements are as follows.\n\nValid passports: both parties need a valid passport. Ensure your passport remains valid well beyond your ceremony date; check the specific requirement with your municipality.\n\nFull birth certificates: these must name both parents. Limassol Municipality states that documents must be drafted or translated into Greek or English and validated by the competent authority or embassy of the issuing country (apostille or embassy legalisation). Ask the municipality which applies to your country.\n\nCertificate of No Impediment (CNI) or single-status certificate: each party must provide an official document from their home country confirming they are free to marry. British nationals typically obtain a statutory declaration sworn before a UK solicitor, or a CNI issued through the General Register Office. CNIs are generally valid for a limited period from the date of issue, so time your application carefully and check the validity period with the municipality. These documents must also be validated and translated where required.\n\nDivorce decree or death certificate: if either party has previously been married, you must present the document legally ending that marriage, a decree absolute in the case of divorce or a death certificate in the case of widowhood, with the same validation and translation requirements.\n\nIt is advisable to engage a Cyprus-based wedding planner or legal professional to verify your document pack meets the requirements of your chosen municipality before you travel, as individual offices occasionally request additional supporting material.",
 			},
 			{
@@ -118,13 +118,13 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 			{
 				heading:
-					"After the Wedding — Certificate, Recognition Abroad and Name Change",
+					"After the Wedding, Certificate, Recognition Abroad and Name Change",
 				body: "The Marriage Officer will issue your official Cyprus marriage certificate at or shortly after the ceremony. If you need an English translation, for example to register the marriage in your home country, ask the municipality what it issues and commission a certified translation if needed before you leave the island.\n\nA Cyprus civil marriage is a legally valid marriage under the law of the Republic of Cyprus, an EU member state. It is generally recognised throughout the European Union and in most countries worldwide. However, recognition is not automatic everywhere. Many countries require you to register or notify a local civil registry, consulate, or government authority on your return. British nationals should consult the General Register Office and the Foreign, Commonwealth and Development Office for guidance on registering an overseas marriage; US nationals should contact the State Department or their nearest embassy. Obtaining an apostille on your Cyprus marriage certificate before leaving the island can simplify this process considerably.\n\nFor those relocating to Cyprus after the ceremony and needing to understand how married status affects residency documentation, the yellow-slip-meu1-guide covers registration for EU nationals, and the moving-to-cyprus-from-uk guide addresses documentation for British nationals specifically.\n\nFor name changes, the procedure varies by nationality. You will typically need certified copies of your marriage certificate, and in some cases an apostilled, translated version, to update your passport, driving licence, bank accounts, and employer records. If you hold a private health insurance policy on the island, the private-health-insurance-cyprus guide is a useful reference when notifying your insurer of a name or marital-status change.",
 			},
-				{
-					heading: "Sources",
-					body: "Limassol Municipality, Civil weddings: https://www.limassol.org.cy/en/civil-weddings (accessed 2026-10-12). Marriage Law 104(I)/2003 (cylaw): https://www.cylaw.org/nomoi/enop/non-ind/2003_1_104/full.html (accessed 2026-10-12). Civil Partnership Law 184(I)/2015 is cited but its text has not been checked for this guide; see the Civil Registry (moi.gov.cy).",
-				},
+			{
+				heading: "Sources",
+				body: "Limassol Municipality, Civil weddings: https://www.limassol.org.cy/en/civil-weddings (accessed 2026-10-12). Marriage Law 104(I)/2003 (cylaw): https://www.cylaw.org/nomoi/enop/non-ind/2003_1_104/full.html (accessed 2026-10-12). Civil Partnership Law 184(I)/2015 is cited but its text has not been checked for this guide; see the Civil Registry (moi.gov.cy).",
+			},
 		],
 		faqs: [
 			{
@@ -176,37 +176,37 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		sections: [
 			{
 				heading: "What International School Really Costs",
-				body: "The headline figure most parents ask about is annual tuition, and in Cyprus it varies enormously, from roughly €4,000 in nursery at a modestly priced English-medium school to well over €19,000 at a senior International Baccalaureate school. As a broad planning guide, indicative annual tuition bands are: early years (nursery and kindergarten) roughly €4,000–€7,500; primary (ages 6–11) approximately €5,500–€10,000, rising year by year; lower secondary approximately €7,500–€12,000; and upper secondary or sixth form approximately €9,000–€14,000, or significantly higher at full IB-continuum schools.\n\nThese bands have risen noticeably since 2022, driven in large part by a substantial wave of relocating families from Russia, Ukraine, Israel, and Western Europe, which has expanded demand sharply across the island. Limassol has felt this most acutely, but Paphos has also seen increased competition for places and upward pressure on fees.\n\nEvery school sets its own fee schedule, updates it each year, and charges different rates by year group. The figures above are deliberately broad indicative ranges, not quoted prices, and fees change annually. Before committing to any school, always request the current published fee schedule directly from the admissions office; do not rely on third-party listings, which may be out of date.\n\nPublic school is free and covers school-age children, but instruction is predominantly in Greek; the schools-in-cyprus guide explains when the state system is a realistic option for expat children. The school-finder tool at /tools/school-finder lets you filter by city and school stage to build a shortlist before you begin approaching schools.",
+				body: "The headline figure most parents ask about is annual tuition, and in Cyprus it varies enormously, from roughly €4,000 in nursery at a modestly priced English-medium school to well over €19,000 at a senior International Baccalaureate school. As a broad planning guide, indicative annual tuition bands are: early years (nursery and kindergarten) roughly €4,000 to €7,500; primary (ages 6 to 11) approximately €5,500 to €10,000, rising year by year; lower secondary approximately €7,500 to €12,000; and upper secondary or sixth form approximately €9,000 to €14,000, or significantly higher at full IB-continuum schools.\n\nThese bands have risen noticeably since 2022, driven in large part by a substantial wave of relocating families from Russia, Ukraine, Israel, and Western Europe, which has expanded demand sharply across the island. Limassol has felt this most acutely, but Paphos has also seen increased competition for places and upward pressure on fees.\n\nEvery school sets its own fee schedule, updates it each year, and charges different rates by year group. The figures above are deliberately broad indicative ranges, not quoted prices, and fees change annually. Before committing to any school, always request the current published fee schedule directly from the admissions office; do not rely on third-party listings, which may be out of date.\n\nPublic school is free and covers school-age children, but instruction is predominantly in Greek; the schools-in-cyprus guide explains when the state system is a realistic option for expat children. The school-finder tool at /tools/school-finder lets you filter by city and school stage to build a shortlist before you begin approaching schools.",
 			},
 			{
 				heading: "Fees by City: Limassol, Larnaca and Paphos",
-				body: `Limassol has the island's densest cluster of English-medium private schools. Heritage Private School (Palodia) is ${feeRange(FEES_HERITAGE)} in 2026-27, depending on stage. Foley's (Agios Athanasios) sits broadly in the €7,500–€12,600 range. The Grammar School Limassol is ${feeRange(FEES_GRAMMAR_LIMASSOL)} for non-Cypriot pupils (${feeRange(FEES_GRAMMAR_LIMASSOL_CYPRIOT)} for Cypriot citizens). Logos School of English Education is among the more affordable options, broadly €3,000–€7,500. The Island Private School, a leading full IB Continuum school, charges significantly more, with senior fees rising to around €16,000–€19,000.\n\nIn Paphos, the International School of Paphos is the most established option, known for competitive fees relative to quality. Lumio Private School, which opened recently and holds IB authorisation, is indicatively €8,500–€14,000. TLC Private School (Peyia) is broadly €4,000–€8,500. In Larnaca, the American Academy and PASCAL serve the expat community. Other figures above are approximate: contact each school directly for its current fee schedule.`,
+				body: `Limassol has the island's densest cluster of English-medium private schools. Heritage Private School (Palodia) is ${feeRange(FEES_HERITAGE)} in 2026-27, depending on stage. Foley's (Agios Athanasios) sits broadly in the €7,500 to €12,600 range. The Grammar School Limassol is ${feeRange(FEES_GRAMMAR_LIMASSOL)} for non-Cypriot pupils (${feeRange(FEES_GRAMMAR_LIMASSOL_CYPRIOT)} for Cypriot citizens). Logos School of English Education is among the more affordable options, broadly €3,000 to €7,500. The Island Private School, a leading full IB Continuum school, charges significantly more, with senior fees rising to around €16,000 to €19,000.\n\nIn Paphos, the International School of Paphos is the most established option, known for competitive fees relative to quality. Lumio Private School, which opened recently and holds IB authorisation, is indicatively €8,500 to €14,000. TLC Private School (Peyia) is broadly €4,000 to €8,500. In Larnaca, the American Academy and PASCAL serve the expat community. Other figures above are approximate: contact each school directly for its current fee schedule.`,
 			},
 			{
 				heading: "Beyond Tuition: The Hidden Extras",
-				body: "Tuition is the starting point, not the full bill. Families regularly discover several layers of additional cost once they receive a complete fee schedule, and the gap between headline tuition and actual annual spend can be substantial.\n\nRegistration and deposits: most schools charge a non-refundable application or assessment fee (typically in the low tens to low hundreds of euros depending on year group), followed by an enrolment deposit on acceptance (often several hundred euros). Deposits may be recoverable at the end of schooling but are commonly forfeited if you withdraw without adequate notice — always read the withdrawal and notice policy carefully before paying a deposit or signing any agreement.\n\nUniforms: most English-medium private schools require a full branded uniform including sports kit. First-year outlay can easily be €200–€500 or more, with items needing replacement as children grow. Some schools supply uniforms in-house; others use approved external suppliers.\n\nSchool transport: a school bus pass typically costs in the range of €800–€2,000 a year depending on route and provider, and is a significant fixed cost for families not within walking distance.\n\nLunches and canteen: some schools include canteen access in the fee structure; others charge separately at a few euros per day.\n\nExternal examination entries: at IGCSE, A-level, or IB level, families typically pay a per-subject entry fee. A student sitting eight to ten subjects can face several hundred to a couple of thousand euros in examination costs in an exam year.\n\nSchool trips, residential visits, and after-school clubs are charged on top. When these are added up, total annual spend routinely runs 15–30% above the headline tuition figure — a material difference that should be factored into any budget from the outset.",
+				body: "Tuition is the starting point, not the full bill. Families regularly discover several layers of additional cost once they receive a complete fee schedule, and the gap between headline tuition and actual annual spend can be substantial.\n\nRegistration and deposits: most schools charge a non-refundable application or assessment fee (typically in the low tens to low hundreds of euros depending on year group), followed by an enrolment deposit on acceptance (often several hundred euros). Deposits may be recoverable at the end of schooling but are commonly forfeited if you withdraw without adequate notice, always read the withdrawal and notice policy carefully before paying a deposit or signing any agreement.\n\nUniforms: most English-medium private schools require a full branded uniform including sports kit. First-year outlay can easily be €200 to €500 or more, with items needing replacement as children grow. Some schools supply uniforms in-house; others use approved external suppliers.\n\nSchool transport: a school bus pass typically costs in the range of €800 to €2,000 a year depending on route and provider, and is a significant fixed cost for families not within walking distance.\n\nLunches and canteen: some schools include canteen access in the fee structure; others charge separately at a few euros per day.\n\nExternal examination entries: at IGCSE, A-level, or IB level, families typically pay a per-subject entry fee. A student sitting eight to ten subjects can face several hundred to a couple of thousand euros in examination costs in an exam year.\n\nSchool trips, residential visits, and after-school clubs are charged on top. When these are added up, total annual spend routinely runs 15 to 30% above the headline tuition figure, a material difference that should be factored into any budget from the outset.",
 			},
 			{
 				heading: "Curricula and What You Are Paying For",
-				body: "The curriculum on offer is a key driver of both fees and school culture. Understanding what you are buying explains why two schools in the same city can differ by several thousand euros a year.\n\nThe British Cambridge pathway — IGCSEs in Years 10 and 11 followed by A-levels in Years 12 and 13 — is by far the most common model in Cyprus. Schools following this route prepare students well for UK universities and are understood by admissions offices across Europe and internationally. Most of the schools named in this guide follow this pathway, either via Cambridge International or Edexcel as the examining board.\n\nThe International Baccalaureate (IB) is available at a smaller number of authorised schools, including The Island Private School in Limassol, PASCAL International Education, and Lumio Private School in Paphos. The IB Diploma is globally recognised and particularly valued by North American universities, but it carries a meaningful premium — schools commonly add a specific IB surcharge on top of regular sixth-form tuition for the Diploma years.\n\nAmerican curricula are offered at American Academy branches in Limassol and Larnaca — a good fit for families on the US college-preparation track.\n\nSeveral schools combine the British pathway with the Cypriot Apolytirion certificate, which is required for entry to local universities, and add Greek and local subjects to the timetable. The schools-in-cyprus guide covers individual school characteristics and admissions processes in further detail.",
+				body: "The curriculum on offer is a key driver of both fees and school culture. Understanding what you are buying explains why two schools in the same city can differ by several thousand euros a year.\n\nThe British Cambridge pathway, IGCSEs in Years 10 and 11 followed by A-levels in Years 12 and 13, is by far the most common model in Cyprus. Schools following this route prepare students well for UK universities and are understood by admissions offices across Europe and internationally. Most of the schools named in this guide follow this pathway, either via Cambridge International or Edexcel as the examining board.\n\nThe International Baccalaureate (IB) is available at a smaller number of authorised schools, including The Island Private School in Limassol, PASCAL International Education, and Lumio Private School in Paphos. The IB Diploma is globally recognised and particularly valued by North American universities, but it carries a meaningful premium, schools commonly add a specific IB surcharge on top of regular sixth-form tuition for the Diploma years.\n\nAmerican curricula are offered at American Academy branches in Limassol and Larnaca, a good fit for families on the US college-preparation track.\n\nSeveral schools combine the British pathway with the Cypriot Apolytirion certificate, which is required for entry to local universities, and add Greek and local subjects to the timetable. The schools-in-cyprus guide covers individual school characteristics and admissions processes in further detail.",
 			},
 			{
 				heading: "Waiting Lists, Capacity and Applying Early",
-				body: "Demand for English-medium private schooling in Cyprus — particularly in Limassol — has outpaced the supply of places in recent years, and families who arrive without a confirmed school offer can face weeks or months of uncertainty.\n\nLimassol is where competition is fiercest. The city absorbed the largest share of the post-2022 relocation wave, and popular year groups — particularly early secondary years at well-regarded schools — can fill rapidly. Heritage, Foley's, and The Grammar School Limassol have all seen pressure in sought-after year groups. Some smaller, lower-fee schools are traditionally oversubscribed to such a degree that very early registration is the norm; long waiting lists in certain year groups are well documented, and one newer school reportedly had a queue of parents seeking enrolment within its first year of opening.\n\nNewer schools and expanded campuses have added capacity across the island, but demand continues to run ahead of supply, particularly at secondary level.\n\nThe advice from admissions offices and relocation specialists is consistent: apply as early as possible, ideally nine to twelve months before your target September entry. If you are relocating to Limassol, apply before you have confirmed housing — schools generally accept applications based on intended area of residence. Apply to two or three schools simultaneously, as you can only accept one offer.\n\nFor mid-year moves, places are harder still; mid-year admission is at each school's discretion. The school-finder tool at /tools/school-finder, alongside the best-areas-to-live-cyprus guide, can help you align neighbourhood choice with school availability from the outset.",
+				body: "Demand for English-medium private schooling in Cyprus, particularly in Limassol, has outpaced the supply of places in recent years, and families who arrive without a confirmed school offer can face weeks or months of uncertainty.\n\nLimassol is where competition is fiercest. The city absorbed the largest share of the post-2022 relocation wave, and popular year groups, particularly early secondary years at well-regarded schools, can fill rapidly. Heritage, Foley's, and The Grammar School Limassol have all seen pressure in sought-after year groups. Some smaller, lower-fee schools are traditionally oversubscribed to such a degree that very early registration is the norm; long waiting lists in certain year groups are well documented, and one newer school reportedly had a queue of parents seeking enrolment within its first year of opening.\n\nNewer schools and expanded campuses have added capacity across the island, but demand continues to run ahead of supply, particularly at secondary level.\n\nThe advice from admissions offices and relocation specialists is consistent: apply as early as possible, ideally nine to twelve months before your target September entry. If you are relocating to Limassol, apply before you have confirmed housing, schools generally accept applications based on intended area of residence. Apply to two or three schools simultaneously, as you can only accept one offer.\n\nFor mid-year moves, places are harder still; mid-year admission is at each school's discretion. The school-finder tool at /tools/school-finder, alongside the best-areas-to-live-cyprus guide, can help you align neighbourhood choice with school availability from the outset.",
 			},
 			{
 				heading: "Budgeting and Paying Fees",
-				body: "Most English-medium private schools in Cyprus offer structured payment options rather than requiring full annual tuition upfront. Common arrangements include payment in two instalments (typically September and January), three instalments (September, December, and March), or monthly payments across the nine-month school year. Some schools extend this to twelve equal monthly payments. Many schools grant a modest early-payment discount — often around 2–3% — for full annual settlement by a deadline in late summer.\n\nSibling discounts are widespread: a second child typically attracts a reduction on tuition and a third child a larger reduction again, though policies vary between schools. It is worth asking the admissions office for the full sibling discount schedule before committing, particularly if you have two or more children of school age.\n\nTo build a realistic first-year budget, start with annual tuition and add: registration and assessment fees (one-off), the enrolment deposit, annual transport, uniform (front-loaded in year one), canteen lunches, after-school clubs and activities, and — from secondary level — external examination entry fees. A family with a secondary-aged child at a mid-range Limassol school might realistically budget €12,000–€16,000 all-in for year one (including one-off enrolment costs), and somewhat less in subsequent years. Higher-priced IB schools, or families with multiple children, should budget considerably more.\n\nScholarships and bursaries exist at a small number of schools but are limited in number and competitive. Ask each school directly about merit-based or means-tested support. For help comparing options by location and stage before requesting fee schedules, use the school-finder tool at /tools/school-finder.",
+				body: "Most English-medium private schools in Cyprus offer structured payment options rather than requiring full annual tuition upfront. Common arrangements include payment in two instalments (typically September and January), three instalments (September, December, and March), or monthly payments across the nine-month school year. Some schools extend this to twelve equal monthly payments. Many schools grant a modest early-payment discount, often around 2 to 3%, for full annual settlement by a deadline in late summer.\n\nSibling discounts are widespread: a second child typically attracts a reduction on tuition and a third child a larger reduction again, though policies vary between schools. It is worth asking the admissions office for the full sibling discount schedule before committing, particularly if you have two or more children of school age.\n\nTo build a realistic first-year budget, start with annual tuition and add: registration and assessment fees (one-off), the enrolment deposit, annual transport, uniform (front-loaded in year one), canteen lunches, after-school clubs and activities, and, from secondary level, external examination entry fees. A family with a secondary-aged child at a mid-range Limassol school might realistically budget €12,000 to €16,000 all-in for year one (including one-off enrolment costs), and somewhat less in subsequent years. Higher-priced IB schools, or families with multiple children, should budget considerably more.\n\nScholarships and bursaries exist at a small number of schools but are limited in number and competitive. Ask each school directly about merit-based or means-tested support. For help comparing options by location and stage before requesting fee schedules, use the school-finder tool at /tools/school-finder.",
 			},
 		],
 		faqs: [
 			{
 				q: "How much does it cost to send a child to an international school in Cyprus?",
-				a: "Annual tuition at English-medium private schools in Cyprus ranges indicatively from about €4,000 in early years at a modestly priced school to over €19,000 at a senior IB school. Primary typically falls in the €5,500–€10,000 range; secondary €7,500–€14,000 or higher. Every school sets its own fees and updates them annually, so always request the current schedule directly from the admissions office rather than relying on third-party listings.",
+				a: "Annual tuition at English-medium private schools in Cyprus ranges indicatively from about €4,000 in early years at a modestly priced school to over €19,000 at a senior IB school. Primary typically falls in the €5,500 to €10,000 range; secondary €7,500 to €14,000 or higher. Every school sets its own fees and updates them annually, so always request the current schedule directly from the admissions office rather than relying on third-party listings.",
 			},
 			{
 				q: "Which city in Cyprus has the most affordable international school fees?",
-				a: "Paphos tends to offer competitive fees — the International School of Paphos is among the more affordable well-regarded English-medium options on the island, and TLC Private School in Peyia also offers reasonable rates. Larnaca has options at the lower end of the mid-range too. Limassol schools generally carry fees that reflect the city's popularity and higher cost of living, though more modestly priced options such as Logos School of English Education do exist there.",
+				a: "Paphos tends to offer competitive fees, the International School of Paphos is among the more affordable well-regarded English-medium options on the island, and TLC Private School in Peyia also offers reasonable rates. Larnaca has options at the lower end of the mid-range too. Limassol schools generally carry fees that reflect the city's popularity and higher cost of living, though more modestly priced options such as Logos School of English Education do exist there.",
 			},
 			{
 				q: "Is there a waiting list for international schools in Limassol?",
@@ -214,11 +214,11 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 			{
 				q: "What costs should I budget for on top of tuition?",
-				a: "Key additional costs include: an application or assessment fee, an enrolment deposit on acceptance (sometimes non-refundable), branded school uniform (€200–€500 or more in year one), school bus transport (roughly €800–€2,000 a year), canteen lunches where not included, external IGCSE or A-level exam entry fees, school trips, and after-school clubs and activities. Total additional costs routinely add 15–30% on top of the headline tuition figure.",
+				a: "Key additional costs include: an application or assessment fee, an enrolment deposit on acceptance (sometimes non-refundable), branded school uniform (€200 to €500 or more in year one), school bus transport (roughly €800 to €2,000 a year), canteen lunches where not included, external IGCSE or A-level exam entry fees, school trips, and after-school clubs and activities. Total additional costs routinely add 15 to 30% on top of the headline tuition figure.",
 			},
 			{
 				q: "Can private school fees in Cyprus be paid in monthly instalments?",
-				a: "Yes. Most Cyprus private schools offer structured payment plans — commonly two or three instalments per year, or monthly payments across the school year. Some schools offer twelve equal monthly payments. Settling the full annual fee upfront by the late-summer deadline usually earns a small discount of around 2–3%. Confirm the available payment options with the admissions office when you receive the fee schedule, as terms differ between schools.",
+				a: "Yes. Most Cyprus private schools offer structured payment plans, commonly two or three instalments per year, or monthly payments across the school year. Some schools offer twelve equal monthly payments. Settling the full annual fee upfront by the late-summer deadline usually earns a small discount of around 2 to 3%. Confirm the available payment options with the admissions office when you receive the fee schedule, as terms differ between schools.",
 			},
 			{
 				q: "What curriculum do most international schools in Cyprus offer?",
@@ -233,8 +233,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		lastChecked: "2026-10-04",
 		sources: [
 			{
-				label:
-					"Business in Cyprus: Electrical services professionals",
+				label: "Business in Cyprus: Electrical services professionals",
 				url: "https://www.businessincyprus.gov.cy/business-sectors/electrical-services-professionals/",
 			},
 			{
@@ -299,7 +298,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		lastChecked: "2026-12-11",
 		sources: [
 			{
-				label: "CYSTAT: Census of Population 2021, final results (9 August 2024)",
+				label:
+					"CYSTAT: Census of Population 2021, final results (9 August 2024)",
 				url: "https://census.cystat.mof.gov.cy/Announements/09%20%ce%91%cf%85%ce%b3%ce%bf%cf%8d%cf%83%cf%84%ce%bf%cf%85%202024%20%ce%91%ce%a0%ce%9f%ce%93%ce%a1%ce%91%ce%a6%ce%97%20%ce%a0%ce%9b%ce%97%ce%98%ce%a5%ce%a3%ce%9c%ce%9f%ce%a5%202021%20-%20%ce%a4%ce%95%ce%9b%ce%99%ce%9a%ce%91%20%ce%91%ce%a0%ce%9f%ce%a4%ce%95%ce%9b%ce%95%ce%a3%ce%9c%ce%91%ce%a4%ce%91.pdf",
 			},
 			{
@@ -383,11 +383,13 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://cypsa.org.cy/gia-to-koino/psycologist-list/",
 			},
 			{
-				label: "Cyprus Psychologists Registration Board: register of registered psychologists",
+				label:
+					"Cyprus Psychologists Registration Board: register of registered psychologists",
 				url: "https://www.seps.org.cy/en/mitroa/mitroo-engegrammenon-psychologon/",
 			},
 			{
-				label: "Business in Cyprus (gov.cy): psychologist, Registration of Psychologists Law 68(I)/1995",
+				label:
+					"Business in Cyprus (gov.cy): psychologist, Registration of Psychologists Law 68(I)/1995",
 				url: "https://www.businessincyprus.gov.cy/business-sectors/psychologist/",
 			},
 			{
@@ -535,7 +537,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://gdgcyprus.dev",
 			},
 			{
-				label: "Sigmalive: police urge caution with online accommodation bookings (12 August 2026)",
+				label:
+					"Sigmalive: police urge caution with online accommodation bookings (12 August 2026)",
 				url: "https://en.sigmalive.com/?p=77598",
 			},
 			{
@@ -599,7 +602,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		lastChecked: "2026-12-11",
 		sources: [
 			{
-				label: "Cyta: Internet Home with telephony (fibre plans, prices, connection fee)",
+				label:
+					"Cyta: Internet Home with telephony (fibre plans, prices, connection fee)",
 				url: "https://www.cyta.com.cy/internet-home-with-telephony/en",
 			},
 			{
@@ -611,7 +615,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://www.cyta.com.cy/contactphones/en",
 			},
 			{
-				label: "Cyprus Mail: fibre broadband reaches 282 rural communities (26 November 2026)",
+				label:
+					"Cyprus Mail: fibre broadband reaches 282 rural communities (26 November 2026)",
 				url: "https://cyprus-mail.com/2026/11/26/fibre-broadband-reaches-282-rural-communities-across-cyprus",
 			},
 			{
@@ -631,7 +636,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://cablenet.com.cy/en/coverage/",
 			},
 			{
-				label: "Light Reading: Cablenet upgrades its DOCSIS network (12 October 2026)",
+				label:
+					"Light Reading: Cablenet upgrades its DOCSIS network (12 October 2026)",
 				url: "https://lightreading.com/cable-technology/cablenet-taps-harmonic-s-cos-platform-to-beef-up-broadband-speeds",
 			},
 			{
@@ -647,16 +653,19 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://observatory.medux.com/?p=4986",
 			},
 			{
-				label: "EU Electronic Communications Code, Article 105 (contract length)",
+				label:
+					"EU Electronic Communications Code, Article 105 (contract length)",
 				url: "https://www.legislation.gov.uk/eudr/2018/1972/article/105/adopted/data.htm",
 			},
 			{
-				label: "EU dispute resolution bodies: OCECPR (Cyprus telecoms complaints)",
+				label:
+					"EU dispute resolution bodies: OCECPR (Cyprus telecoms complaints)",
 				url: "https://consumer-redress.ec.europa.eu/dispute-resolution-bodies/cyprus-grafeio-epitropoy-rythmiseos-ilektronikon-epikoinonion-kai-tahydromeion-geriet_en",
 			},
 		],
 		category: "lifestyle",
-		title: "Best Internet Providers in Cyprus 2026: Cyta vs Epic vs Cablenet vs Primetel",
+		title:
+			"Best Internet Providers in Cyprus 2026: Cyta vs Epic vs Cablenet vs Primetel",
 		description:
 			"Cyta, Epic, Cablenet and Primetel compared, prices checked on their sites in December 2026: speeds, contracts, installation fees, support numbers and coverage.",
 		sections: [
@@ -727,11 +736,13 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		lastChecked: "2026-12-11",
 		sources: [
 			{
-				label: "Politis: Oral health in Cyprus remains out of reach for many (13 June 2026)",
+				label:
+					"Politis: Oral health in Cyprus remains out of reach for many (13 June 2026)",
 				url: "https://en.politis.com.cy/news/health/1012206/oral-health-in-cyprus-remains-out-of-reach-for-many",
 			},
 			{
-				label: "Cyprus Profile: additional health services including dental care now under GESY (1 December 2020)",
+				label:
+					"Cyprus Profile: additional health services including dental care now under GESY (1 December 2020)",
 				url: "https://cyprusprofile.com/articles/additional-health-services-including-dental-care-now-under-gesy",
 			},
 			{
@@ -739,7 +750,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://www.gesy.org.cy/en-us/hiodentistsservices",
 			},
 			{
-				label: "Universal Life: MultiCare International Health Plan, table of benefits (PDF, January 2026)",
+				label:
+					"Universal Life: MultiCare International Health Plan, table of benefits (PDF, January 2026)",
 				url: "https://www.universallife.com.cy/storage/library/6968b83fcb967.pdf",
 			},
 			{
@@ -747,7 +759,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://www.universallife.com.cy/en/products/multicare-elite",
 			},
 			{
-				label: "Cosmos Insurance: Cyprus Choice, table of benefits (PDF, hosted by Abbeygate, March 2026)",
+				label:
+					"Cosmos Insurance: Cyprus Choice, table of benefits (PDF, hosted by Abbeygate, March 2026)",
 				url: "https://www.abbeygate.cy/files/policies/Health_Insurance/Cosmos_Medical_Table.pdf",
 			},
 			{
@@ -755,7 +768,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://www.bupaglobal.com/en/private-health-insurance/cy/product-comparison",
 			},
 			{
-				label: "Eurolife: Medica Newcomer, insurance product information document (PDF)",
+				label:
+					"Eurolife: Medica Newcomer, insurance product information document (PDF)",
 				url: "https://eurolife.com.cy/contentassets/c718b6248e1b4bbda509629d0a7155c0/en_ipid_-medica-newcomer.pdf",
 			},
 			{
@@ -871,7 +885,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://primetel.com.cy/giga-unlimited-and-international-traveller-mobile-plans-terms-conditions",
 			},
 			{
-				label: "Primetel: Black Friday 2026 mobile offer terms (10 November to 6 December)",
+				label:
+					"Primetel: Black Friday 2026 mobile offer terms (10 November to 6 December)",
 				url: "https://primetel.com.cy/black-friday-2026-mobile-offer-terms-and-conditions",
 			},
 			{
@@ -884,7 +899,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 		category: "lifestyle",
-		title: "Best Mobile Providers and SIM Plans in Cyprus 2026: Cyta, Epic, Cablenet, Primetel",
+		title:
+			"Best Mobile Providers and SIM Plans in Cyprus 2026: Cyta, Epic, Cablenet, Primetel",
 		description:
 			"Cyta, Epic, Cablenet and Primetel mobile plans and prepaid SIMs compared: prices, contracts and fees read on their sites in December 2026, plus the ID you need.",
 		sections: [
@@ -951,19 +967,23 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		lastChecked: "2026-12-11",
 		sources: [
 			{
-				label: "Tax Department: default interest, monetary charges, administrative fines and additional tax, direct taxation (Greek)",
+				label:
+					"Tax Department: default interest, monetary charges, administrative fines and additional tax, direct taxation (Greek)",
 				url: "https://www.gov.cy/mof-tax/documents/tokos-yperimerias-chrimatikes-epivarynseis-dioikitika-prostima-prosthetos-foros/tokos-yperimerias-chrimatikes-epivarynseis-dioikitika-prostima-prosthetos-foros-amesis-forologias/",
 			},
 			{
-				label: "Tax Department: default interest, general information (English)",
+				label:
+					"Tax Department: default interest, general information (English)",
 				url: "https://www.gov.cy/mof-tax/en/documents/default-interest-monetary-charges-administrative-fines-additional-tax/default-interest-monetary-charges-administrative-fines-additional-tax-general-information/",
 			},
 			{
-				label: "Tax Department: Calendar of deadlines (event pages are in Greek)",
+				label:
+					"Tax Department: Calendar of deadlines (event pages are in Greek)",
 				url: "https://www.gov.cy/mof-tax/en/calendar/",
 			},
 			{
-				label: "Tax Department: Individual income tax return (deadline, who must file, past deadlines)",
+				label:
+					"Tax Department: Individual income tax return (deadline, who must file, past deadlines)",
 				url: "https://www.gov.cy/mof-tax/en/documents/forologiki-dilosi-eisodimatos-atomoy/",
 			},
 			{
@@ -971,36 +991,44 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://www.gov.cy/mof-tax/en/documents/forologiki-metarrythmisi-2026/",
 			},
 			{
-				label: "Calendar: 2025 individual return deadline, 30 November 2026 (Greek)",
+				label:
+					"Calendar: 2025 individual return deadline, 30 November 2026 (Greek)",
 				url: "https://www.gov.cy/mof-tax/event/prothesmia-ypovolis-etisias-dilosis-eisodimatos-atomoy-ektos-aytoergodotoymenoy-2025/",
 			},
 			{
-				label: "Calendar: 2025 self-employed return without audited accounts, 30 November 2026 (Greek)",
+				label:
+					"Calendar: 2025 self-employed return without audited accounts, 30 November 2026 (Greek)",
 				url: "https://www.gov.cy/mof-tax/event/prothesmia-ypovolis-dilosis-eisodimatos-apo-aytoergodotoymeno-choris-ypochreosi-ypovolis-exelegmenon-oikonomikon-katastaseon-gia-to-etos-2025/",
 			},
 			{
-				label: "Calendar: provisional tax, second instalment, 31 December 2026 (Greek)",
+				label:
+					"Calendar: provisional tax, second instalment, 31 December 2026 (Greek)",
 				url: "https://www.gov.cy/mof-tax/event/ypovoli-ypologismoy-prosorinis-forologias-kai-pliromi-tis-deyteris-apo-dyo-doseis-prosorinoy-foroy-gia-nomika-prosopa-kai-fysika-prosopa-poy-ypovalloyn-exelegmenoys-logariasmoys-i-einai-misthotoi-me/",
 			},
 			{
-				label: "Calendar: provisional GHS contribution for the self-employed, second half of 2026 (Greek)",
+				label:
+					"Calendar: provisional GHS contribution for the self-employed, second half of 2026 (Greek)",
 				url: "https://www.gov.cy/mof-tax/event/prothesmia-ypovolis-prosorinis-forologias-gesy-se-eisodima-aytoergodotoymenoy-2o-examino-2026/",
 			},
 			{
-				label: "Calendar: Special Defence Contribution on foreign rent, dividends and interest, 1 July to 31 December 2026 (Greek)",
+				label:
+					"Calendar: Special Defence Contribution on foreign rent, dividends and interest, 1 July to 31 December 2026 (Greek)",
 				url: "https://www.gov.cy/mof-tax/event/prothesmia-pliromis-ektaktis-amyntikis-eisforas-eae-epi-ton-enoikion-merismaton-i-tokon-sta-opoia-den-egine-parakratisi-stin-pigi-apo-piges-ektos-tis-dimokratias-gia-tin-periodo-01-07-2026/",
 			},
 			{
-				label: "Calendar: return with audited accounts for 2025, 31 March 2027 (Greek)",
+				label:
+					"Calendar: return with audited accounts for 2025, 31 March 2027 (Greek)",
 				url: "https://www.gov.cy/mof-tax/en/calendar/",
 			},
 			{
-				label: "Calendar: PAYE return for December 2026, 31 January 2027 (Greek)",
+				label:
+					"Calendar: PAYE return for December 2026, 31 January 2027 (Greek)",
 				url: "https://www.gov.cy/mof-tax/event/prothesmia-ypovolis-dilosis-paye-gia-ton-dekemvrio-2026/",
 			},
 		],
 		category: "tax",
-		title: "Cyprus Tax Deadlines 2026 and 2027: Return, Provisional Tax, GHS and Special Defence Contribution",
+		title:
+			"Cyprus Tax Deadlines 2026 and 2027: Return, Provisional Tax, GHS and Special Defence Contribution",
 		description:
 			"Cyprus tax deadlines for late 2026 and 2027 from the Tax Department calendar: the 2025 return, provisional tax, GHS, Special Defence Contribution, PAYE and VAT.",
 		sections: [
@@ -1071,7 +1099,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		lastChecked: "2026-12-11",
 		sources: [
 			{
-				label: "Real Estate Agents Law 71(I)/2010, official English text (Business in Cyprus, gov.cy)",
+				label:
+					"Real Estate Agents Law 71(I)/2010, official English text (Business in Cyprus, gov.cy)",
 				url: "https://www.businessincyprus.gov.cy/wp-content/uploads/2020/07/Real-Estate-Agents-Law-71I-2010-20171.pdf",
 			},
 			{
@@ -1099,7 +1128,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://blucovestays.com/owners/faq",
 			},
 			{
-				label: "Pafilia: services (Blue Orange property management and rentals)",
+				label:
+					"Pafilia: services (Blue Orange property management and rentals)",
 				url: "https://www.pafilia.com/services/",
 			},
 			{
@@ -1124,7 +1154,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 		category: "property",
-		title: "Property Management in Cyprus 2026: What Managers Do, What They Charge and What to Check",
+		title:
+			"Property Management in Cyprus 2026: What Managers Do, What They Charge and What to Check",
 		description:
 			"Property management in Cyprus: what managers do, published fees (10% to 25% for holiday lets), registration checks, contract terms, Limassol and Larnaca notes.",
 		sections: [
@@ -1179,7 +1210,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		lastChecked: "2026-12-11",
 		sources: [
 			{
-				label: "Regulation (EC) No 1099/2009 on the protection of animals at the time of killing, EUR-Lex (Articles 4 and 26)",
+				label:
+					"Regulation (EC) No 1099/2009 on the protection of animals at the time of killing, EUR-Lex (Articles 4 and 26)",
 				url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1099",
 			},
 			{
@@ -1220,7 +1252,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 		category: "lifestyle",
-		title: "Halal and Kosher Food in Cyprus 2026: What the Venues Say and What to Ask",
+		title:
+			"Halal and Kosher Food in Cyprus 2026: What the Venues Say and What to Ask",
 		description:
 			"Halal and kosher food in Cyprus: kosher restaurants and grocery listed by Chabad of Limassol and who supervises them, self-declared halal venues, what to ask.",
 		sections: [
@@ -1230,7 +1263,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 			{
 				heading: "Kosher in Limassol: What Chabad Lists",
-				body: "Chabad of Limassol keeps a page of kosher establishments in Limassol, each with a kosher level and an address. Here is what the pages say, as read on 11 December 2026:\n\nAllenby, Porfyriou Dikaiou 5. A meat and fish restaurant at the Mehadrin level, the stricter standard. The page names Rabbi Yair Baitz as supervisor, gives Chabad Limassol as the certification and links a kosher certificate. Phone +357 25363770. It lists no reservations, walk-in only.\n\nKosher Limassol, Porfuriou Dikaiou 5. A kosher grocery at the Mehadrin level that sells challah, dairy, meat, pantry staples and holiday specials, with delivery on Wolt. Phone +357 95 167764. The page does not name a supervisor.\n\nMoses Kosher, Theklas Lysioti 23. One family-style restaurant with two entries: a dairy one at the Mehadrin level and a meat one at the standard level. Phone +357 94 624103.\n\nAsado kosher, Dimitri Mitropoulou 10. A kosher meat restaurant with grilled steaks, burgers and Israeli dishes, at the standard level. Phone +357 99 774414.\n\nDelicateso, Georgiou Griva Digeni 5. A kosher meat deli with sandwiches, salads and meals, at the standard level. Phone +357 99 991225.\n\nHoni Poke & Sushi Makariou, Archbishop Makarios III Avenue 201, shop E. Kosher poke bowls and sushi, at the standard level, with delivery and takeaway. Phone +357 70 000221.\n\nChabad describes the standard level as \"standard rabbinic supervision\" and Mehadrin as the stricter standard. Except for Allenby, the pages we read do not say which rabbi or body supervises each place, so ask Chabad if that matters to you. The pages also show opening hours for some places, with Shabbat closed. Hours change, so check before a trip.",
+				body: 'Chabad of Limassol keeps a page of kosher establishments in Limassol, each with a kosher level and an address. Here is what the pages say, as read on 11 December 2026:\n\nAllenby, Porfyriou Dikaiou 5. A meat and fish restaurant at the Mehadrin level, the stricter standard. The page names Rabbi Yair Baitz as supervisor, gives Chabad Limassol as the certification and links a kosher certificate. Phone +357 25363770. It lists no reservations, walk-in only.\n\nKosher Limassol, Porfuriou Dikaiou 5. A kosher grocery at the Mehadrin level that sells challah, dairy, meat, pantry staples and holiday specials, with delivery on Wolt. Phone +357 95 167764. The page does not name a supervisor.\n\nMoses Kosher, Theklas Lysioti 23. One family-style restaurant with two entries: a dairy one at the Mehadrin level and a meat one at the standard level. Phone +357 94 624103.\n\nAsado kosher, Dimitri Mitropoulou 10. A kosher meat restaurant with grilled steaks, burgers and Israeli dishes, at the standard level. Phone +357 99 774414.\n\nDelicateso, Georgiou Griva Digeni 5. A kosher meat deli with sandwiches, salads and meals, at the standard level. Phone +357 99 991225.\n\nHoni Poke & Sushi Makariou, Archbishop Makarios III Avenue 201, shop E. Kosher poke bowls and sushi, at the standard level, with delivery and takeaway. Phone +357 70 000221.\n\nChabad describes the standard level as "standard rabbinic supervision" and Mehadrin as the stricter standard. Except for Allenby, the pages we read do not say which rabbi or body supervises each place, so ask Chabad if that matters to you. The pages also show opening hours for some places, with Shabbat closed. Hours change, so check before a trip.',
 			},
 			{
 				heading: "Kosher Shopping and Packaged Food",
@@ -1238,7 +1271,7 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 			{
 				heading: "Halal: What the Venues Say Themselves",
-				body: "We could not find a Cyprus halal certifier named on any venue page, so treat every halal claim below as the venue's own statement, not a certificate we have seen.\n\nWatar Ziryab, Larnaca. Its own home page calls itself the \"Best Halal Restaurant in Cyprus\" and says it serves halal food. It also describes Middle Eastern and Lebanese cooking.\n\nCairo Food Halal, Limassol. Halal is in the trading name on Wolt, where it is listed as an Arabic restaurant at 189 Christodoulou Chatzipavlou Street.\n\nAmir Butchery Halal, Paphos. Halal is in the trading name on Wolt, where it is listed as a meat and fish store at Arch. Makariou III Avenue 1e, with delivery.\n\nSome venues in our directory do not say halal on their own home pages. We read the home pages of the Syrian Restaurant in Limassol, Maqam Al-Sultan in Larnaca and ZAATAR Food Arts in Ayia Napa and found no halal statement on them. Our directory lists them from third-party listings, and the Maqam Al-Sultan directory entry notes that the staff gave a verbal assurance. For these, ask the staff directly.\n\nAlcohol is served at some restaurants that cook Arabic food, and the pages we read do not say which. If that matters, ask when you book.",
+				body: 'We could not find a Cyprus halal certifier named on any venue page, so treat every halal claim below as the venue\'s own statement, not a certificate we have seen.\n\nWatar Ziryab, Larnaca. Its own home page calls itself the "Best Halal Restaurant in Cyprus" and says it serves halal food. It also describes Middle Eastern and Lebanese cooking.\n\nCairo Food Halal, Limassol. Halal is in the trading name on Wolt, where it is listed as an Arabic restaurant at 189 Christodoulou Chatzipavlou Street.\n\nAmir Butchery Halal, Paphos. Halal is in the trading name on Wolt, where it is listed as a meat and fish store at Arch. Makariou III Avenue 1e, with delivery.\n\nSome venues in our directory do not say halal on their own home pages. We read the home pages of the Syrian Restaurant in Limassol, Maqam Al-Sultan in Larnaca and ZAATAR Food Arts in Ayia Napa and found no halal statement on them. Our directory lists them from third-party listings, and the Maqam Al-Sultan directory entry notes that the staff gave a verbal assurance. For these, ask the staff directly.\n\nAlcohol is served at some restaurants that cook Arabic food, and the pages we read do not say which. If that matters, ask when you book.',
 			},
 			{
 				heading: "What the EU Rules Say About Religious Slaughter",
@@ -1279,23 +1312,28 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 		lastChecked: "2026-12-12",
 		sources: [
 			{
-				label: "Ministry of Education, Department of Primary Education: Public Summer Schools",
+				label:
+					"Ministry of Education, Department of Primary Education: Public Summer Schools",
 				url: "https://www.moec.gov.cy/dde/en/public_summer_schools.html",
 			},
 			{
-				label: "Ministry of Education: list of public primary summer schools by district (PDF)",
+				label:
+					"Ministry of Education: list of public primary summer schools by district (PDF)",
 				url: "https://sch.cy/mc/363/en_therina_dimosia_dimotika_scholeia.pdf",
 			},
 			{
-				label: "Ministry of Education: list of public pre-primary summer schools by district (PDF)",
+				label:
+					"Ministry of Education: list of public pre-primary summer schools by district (PDF)",
 				url: "https://sch.cy/mc/363/en_therina_dimosia_nipiagogeia.pdf",
 			},
 			{
-				label: "Politis, 5 May 2026: Number of Summer Public Schools Rises to 64 (reporting a Ministry announcement)",
+				label:
+					"Politis, 5 May 2026: Number of Summer Public Schools Rises to 64 (reporting a Ministry announcement)",
 				url: "https://en.politis.com.cy/social-lens/1002843/number-of-summer-public-schools-rises-to-64",
 			},
 			{
-				label: "Ministry of Education, Department of Primary Education: All-Day schools",
+				label:
+					"Ministry of Education, Department of Primary Education: All-Day schools",
 				url: "https://moec.gov.cy/dde/en/allday_primary.html",
 			},
 			{
@@ -1303,7 +1341,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://moec.gov.cy/dde/en/infoserv_optional_all_day_operation.html",
 			},
 			{
-				label: "Ministry of Education: start and end of the school year, lesson hours",
+				label:
+					"Ministry of Education: start and end of the school year, lesson hours",
 				url: "https://www.moec.gov.cy/dde/en/school_year.html",
 			},
 			{
@@ -1324,7 +1363,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 			},
 		],
 		category: "family",
-		title: "Kids Camps and After-School Activities in Cyprus: Free Summer Schools, Camps and Costs",
+		title:
+			"Kids Camps and After-School Activities in Cyprus: Free Summer Schools, Camps and Costs",
 		description:
 			"Kids camps and after-school options in Cyprus: free public summer schools, school and club camps with 2026 prices, all-day schools and Open School fees.",
 		sections: [
@@ -1375,14 +1415,16 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				a: "For 2025-2026 the municipality lists €60 a year for 1-hour courses and €70 for 1.5-hour courses, with €10 off each further child in a family. Check the page for the new year's fees.",
 			},
 		],
-	},	{
+	},
+	{
 		slug: "nurseries-pre-school-cyprus",
 		datePublished: "2026-12-12",
 		dateModified: "2026-12-12",
 		lastChecked: "2026-12-12",
 		sources: [
 			{
-				label: "Ministry of Education, Department of Primary Education: Pre-primary education, enrolment",
+				label:
+					"Ministry of Education, Department of Primary Education: Pre-primary education, enrolment",
 				url: "https://moec.gov.cy/dde/en/preprimary_enrolment.html",
 			},
 			{
@@ -1402,15 +1444,18 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://www.moec.gov.cy/dde/en/private_preprimary.html",
 			},
 			{
-				label: "Ministry of Education: fees of private kindergartens, 2026-2027 (PDF, in Greek)",
+				label:
+					"Ministry of Education: fees of private kindergartens, 2026-2027 (PDF, in Greek)",
 				url: "https://sch.cy/mc/698/didaktra_idiotikon_nipiagogeion_2026_2027.pdf",
 			},
 			{
-				label: "Ministry of Education: start and end of the school year, lesson hours",
+				label:
+					"Ministry of Education: start and end of the school year, lesson hours",
 				url: "https://www.moec.gov.cy/dde/en/school_year.html",
 			},
 			{
-				label: "Business in Cyprus: Day-Care Centre for Pre-School Children (Social Welfare Services)",
+				label:
+					"Business in Cyprus: Day-Care Centre for Pre-School Children (Social Welfare Services)",
 				url: "https://www.businessincyprus.gov.cy/?p=1670",
 			},
 			{
@@ -1418,11 +1463,13 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				url: "https://www.businessincyprus.gov.cy/business-sectors/childminder/",
 			},
 			{
-				label: "Politis, 7 September 2026: Applications open for childcare and preschool fee subsidies (news report)",
+				label:
+					"Politis, 7 September 2026: Applications open for childcare and preschool fee subsidies (news report)",
 				url: "https://en.politis.com.cy/news/education/1031077/applications-open-for-childcare-and-preschool-fee-subsidies",
 			},
 			{
-				label: "Cyprus Mail, 7 September 2026: Applications open for nursery subsidies (news report)",
+				label:
+					"Cyprus Mail, 7 September 2026: Applications open for nursery subsidies (news report)",
 				url: "https://cyprus-mail.com/2026/09/07/applications-open-for-nursery-subsidies",
 			},
 			{
@@ -1452,7 +1499,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				body: "A day nursery for pre-school children must hold a Registration Certificate from the Director of Social Welfare Services, in the Deputy Ministry of Social Welfare. The government's business portal says authorised officers of the Director inspect the premises, and may enter at any reasonable time to inspect the premises, the children, welfare arrangements and records. The certificate does not need renewing while the centre follows the law.\n\nThe portal sets staff ratios: one child day-carer for every 6 infants up to 2 years old, 16 children aged 2 or older, 24 children aged 3 or older and 28 children aged 4 or older. The centre's manager must hold a higher-education certificate or diploma in infant care, child care, social work, psychology or pedagogy.\n\nChildminders are registered with the same service. The portal says a childminder may look after up to three infants (up to two years old) or six children aged two to six.\n\nThe pages we read do not publish a list of registered nurseries. To check one, ask the nursery for its registration certificate or contact Social Welfare Services (central office: 63 Prodromou, Nicosia, +357 22406701). The portal's page is dated December 2023, so ask the office whether the rules have changed.",
 			},
 			{
-				heading: "Private Kindergartens: 2026-2027 Fees From the Ministry's List",
+				heading:
+					"Private Kindergartens: 2026-2027 Fees From the Ministry's List",
 				body: "The Ministry publishes fees for private kindergartens each year. The 2026-2027 list says its amounts are for attendance closest to the hours of compulsory attendance in public pre-primary education, which means until midday, and that other hours cost different amounts, so ask the school. Each entry has its own registration fee and extras.\n\nSome examples from the list, all for 2026-2027. In Nicosia district: Aladdin Nursery School €295 a month with lunch and an afternoon snack included, plus €50 for registration and insurance; Baby Bear €260 a month plus €60 a month for meals; Giraffe Private Nursery School €605 a month, to 15:00. In Limassol district: Johanna Demetriou English-Greek Nursery School €310 a month plus €100 registration; Baby Bugs €400 a month plus €50 registration; Busy Bees Private Kindergarten €500 a month plus €150 registration, €100 for books and stationery and €100 a year for uniforms. In Larnaca district: Ak Agkalia-Zo €230 a month plus €30 registration. In Paphos district: Chara's World €240 a month, rising to €260, €280, €300 and €320 if the child stays until 14:00, 15:00, 16:00 or 17:00, plus €30 a year for registration and insurance; American Early Years Private School of Paphos €335 a month plus €100 a year for registration, books and insurance.\n\nMany international and English-medium schools charge by the year instead. The list shows, for example, The Private English Nursery School (Grammar Limassol) at €5,450 a year plus €180 registration.\n\nThe list is a Ministry document in Greek, and it changes every year. Ask each school for current fees.",
 			},
 			{
@@ -1532,7 +1580,8 @@ export const GUIDES_BATCH5: GuideInfo[] = [
 				body: "Start the documents that need your home country's offices, because they are slow and Cyprus will not wait for them.\n\n- **Passport and ID:** you need a valid passport or ID card for the MEU1 application, so check the expiry dates now.\n- **Civil documents:** birth and marriage certificates usually need an apostille from your home country, and a certified Greek translation. The [yellow slip guide](/guides/yellow-slip-meu1-guide/) explains that this can add weeks.\n- **Official translations:** the Migration Department's MEU1 page says supporting documents must be officially translated and duly certified. Ask the office for its current list of supporting documents before you pay for translations.\n- **Criminal record check and bank statements:** the [first-month checklist](/guides/arrival-checklist/) suggests collecting a criminal records check from your home country and 12 months of bank statements. A bank or a permit route may ask for them.\n- **Health insurance:** EU citizens who register for a stay of more than three months need either work or sufficient resources, and comprehensive sickness insurance cover in Cyprus, according to the Migration Department's MEU1 page. Sort the cover before you register. The [healthcare guide](/guides/healthcare-in-cyprus/) explains how GeSY fits in once you are resident.",
 			},
 			{
-				heading: "Registering as an EU Citizen: The Deadline to Know Before You Fly",
+				heading:
+					"Registering as an EU Citizen: The Deadline to Know Before You Fly",
 				body: "The Migration Department says EU, EEA and Swiss citizens may stay up to three months with a valid ID card or passport, with no other formalities. For a longer stay you apply for a Registration Certificate (MEU1) within four months of entering Cyprus.\n\nThe fee is €20. The Department says it decides within one month at the latest, once the application is complete. Not applying can bring a financial penalty of up to €2,500. The certificate is the document banks, landlords and GeSY often ask for. Plan your first appointment around the four-month date, and read the [yellow slip guide](/guides/yellow-slip-meu1-guide/) for the document list and the steps.",
 			},
 			{

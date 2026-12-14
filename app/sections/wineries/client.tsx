@@ -118,20 +118,22 @@ export default function WineriesClient() {
 									winery.phone ||
 									winery.email ||
 									winery.website ? (
-									<>
-										{winery.grapeVarieties?.length ? (
-											<p className="text-muted">
-												<span className="font-semibold text-ink">Grapes: </span>
-												{winery.grapeVarieties.join(", ")}
-											</p>
-										) : null}
-										<ListingContact
-											address={winery.address}
-											phone={winery.phone}
-											email={winery.email}
-											website={winery.website}
-										/>
-									</>
+										<>
+											{winery.grapeVarieties?.length ? (
+												<p className="text-muted">
+													<span className="font-semibold text-ink">
+														Grapes:{" "}
+													</span>
+													{winery.grapeVarieties.join(", ")}
+												</p>
+											) : null}
+											<ListingContact
+												address={winery.address}
+												phone={winery.phone}
+												email={winery.email}
+												website={winery.website}
+											/>
+										</>
 									) : undefined
 								}
 							/>

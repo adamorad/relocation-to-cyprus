@@ -34,12 +34,14 @@ export function SponsorLink({
 			data-pagefind-ignore
 			data-sponsor-spot={spot}
 			className={className}
-			onClick={() => trackEvent("sponsor_click", {
+			onClick={() =>
+				trackEvent("sponsor_click", {
 					spot,
 					sponsor,
 					placement,
 					...(action ? { action } : {}),
-				})}
+				})
+			}
 		>
 			{children}
 		</a>

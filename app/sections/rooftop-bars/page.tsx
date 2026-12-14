@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { VIEW_BAR_TIPS, VIEW_BARS } from "@/lib/rooftop-bars";
 import { topicCrumb } from "@/lib/topic-map";
 import RooftopBarsClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Rooftop & Sea View Bars in Cyprus";

@@ -9,68 +9,86 @@
 }
 
 html {
-  --font-lora: var(--font-manrope);
-  --font-dm-sans: var(--font-manrope);
+	--font-lora: var(--font-manrope);
+	--font-dm-sans: var(--font-manrope);
 }
 
 :focus-visible {
-  outline: 2px solid #075985;
-  outline-offset: 2px;
+	outline: 2px solid #075985;
+	outline-offset: 2px;
 }
 
 /* Dark surfaces (navy footer, scrims): light ring, 3:1+ against ink. */
 footer :focus-visible,
 .on-dark :focus-visible,
 .on-dark:focus-visible {
-  outline-color: #ffffff;
+	outline-color: #ffffff;
 }
 
 .skip-to-content {
-  position: absolute;
-  left: 0;
-  top: 0;
-  transform: translateY(-150%);
-  background: #0f172a;
-  color: #fff;
-  padding: 0.75rem 1rem;
-  font-weight: 600;
-  font-size: 0.875rem;
-  z-index: 100;
-  border-radius: 0 0 0.5rem 0;
-  transition: transform 0.15s ease-out;
+	position: absolute;
+	left: 0;
+	top: 0;
+	transform: translateY(-150%);
+	background: #0f172a;
+	color: #fff;
+	padding: 0.75rem 1rem;
+	font-weight: 600;
+	font-size: 0.875rem;
+	z-index: 100;
+	border-radius: 0 0 0.5rem 0;
+	transition: transform 0.15s ease-out;
 }
 
 .skip-to-content:focus-visible {
-  transform: translateY(0);
-  outline: 2px solid #fff;
-  outline-offset: 2px;
+	transform: translateY(0);
+	outline: 2px solid #fff;
+	outline-offset: 2px;
 }
 
 @keyframes fadeSlideUp {
-  from { opacity: 0; transform: translateY(10px); }
-  to   { opacity: 1; transform: translateY(0); }
+	from {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }
 
 .stagger-visible > * {
-  opacity: 0;
-  animation: fadeSlideUp 0.4s ease forwards;
+	opacity: 0;
+	animation: fadeSlideUp 0.4s ease forwards;
 }
-.stagger-visible > *:nth-child(1) { animation-delay: 0ms; }
-.stagger-visible > *:nth-child(2) { animation-delay: 80ms; }
-.stagger-visible > *:nth-child(3) { animation-delay: 160ms; }
-.stagger-visible > *:nth-child(4) { animation-delay: 240ms; }
-.stagger-visible > *:nth-child(5) { animation-delay: 320ms; }
-.stagger-visible > *:nth-child(6) { animation-delay: 400ms; }
+.stagger-visible > *:nth-child(1) {
+	animation-delay: 0ms;
+}
+.stagger-visible > *:nth-child(2) {
+	animation-delay: 80ms;
+}
+.stagger-visible > *:nth-child(3) {
+	animation-delay: 160ms;
+}
+.stagger-visible > *:nth-child(4) {
+	animation-delay: 240ms;
+}
+.stagger-visible > *:nth-child(5) {
+	animation-delay: 320ms;
+}
+.stagger-visible > *:nth-child(6) {
+	animation-delay: 400ms;
+}
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
 }
 
 /* RealCy Living redesign tokens (Option 1 kit). Available as Tailwind
@@ -95,162 +113,256 @@ footer :focus-visible,
 }
 
 :root {
-  --rc-ink: #0b2145;
-  --rc-muted: #506580;
-  --rc-primary: #087f98;
-  --rc-primary-hover: #066d83;
-  --rc-sky: #e8f8ff;
-  --rc-sky-strong: #d8f3fc;
-  --rc-border: #d9e5ef;
-  --rc-focus: #075985;
-  --rc-coral: #fa794d;
-  --rc-r-field: 12px;
-  --rc-r-card: 16px;
-  --rc-r-panel: 24px;
-  --rc-shadow: 0 8px 28px rgb(25 85 112 / 8%);
-  --rc-max: 1280px;
+	--rc-ink: #0b2145;
+	--rc-muted: #506580;
+	--rc-primary: #087f98;
+	--rc-primary-hover: #066d83;
+	--rc-sky: #e8f8ff;
+	--rc-sky-strong: #d8f3fc;
+	--rc-border: #d9e5ef;
+	--rc-focus: #075985;
+	--rc-coral: #fa794d;
+	--rc-r-field: 12px;
+	--rc-r-card: 16px;
+	--rc-r-panel: 24px;
+	--rc-shadow: 0 8px 28px rgb(25 85 112 / 8%);
+	--rc-max: 1280px;
 }
 
 @keyframes rc-menu-in {
-  from { transform: translateX(24px); opacity: 0; }
-  to   { transform: translateX(0); opacity: 1; }
+	from {
+		transform: translateX(24px);
+		opacity: 0;
+	}
+	to {
+		transform: translateX(0);
+		opacity: 1;
+	}
 }
 
 /* Filter chips: one scrolling row on phones (see ChipGroup scrollOnPhone). */
 @media (max-width: 639px) {
-  .chip-scroll {
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    padding-right: 28px;
-    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
-    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
-  }
-  .chip-scroll::-webkit-scrollbar { display: none; }
+	.chip-scroll {
+		scrollbar-width: none;
+		-webkit-overflow-scrolling: touch;
+		padding-right: 28px;
+		-webkit-mask-image: linear-gradient(
+			to right,
+			#000 calc(100% - 28px),
+			transparent
+		);
+		mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+	}
+	.chip-scroll::-webkit-scrollbar {
+		display: none;
+	}
 }
 
 /* Guide article body: the Typography plugin is not installed, so type is set here.
    Scoped to the prose sections (section[id]) so embedded calculators keep their own utilities. */
 @layer components {
-.guide-body > section[id] { font-size: 16px; line-height: 1.6; color: #1e293b; scroll-margin-top: 6rem; }
-.guide-body > section[id] h2 { font-size: 1.5rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; color: var(--rc-ink); margin: 2.25rem 0 0.75rem; }
-.guide-body > section[id] h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 700; color: var(--rc-ink); margin: 1.75rem 0 0.5rem; }
-.guide-body > section[id] h4 { font-size: 1.0625rem; font-weight: 600; color: var(--rc-ink); margin: 1.25rem 0 0.5rem; }
-.guide-body > section[id] p { margin: 0 0 1rem; line-height: 1.6; }
-.guide-body > section[id] a { color: var(--rc-primary); text-decoration: underline; text-underline-offset: 2px; }
-.guide-body > section[id] a:hover { color: var(--rc-primary-hover); }
-.guide-body > section[id] strong { color: var(--rc-ink); font-weight: 600; }
-.guide-body > section[id] ul, .guide-body > section[id] ol { margin: 0 0 1rem; padding-left: 1.5rem; }
-.guide-body > section[id] ul { list-style: disc; }
-.guide-body > section[id] ol { list-style: decimal; }
-.guide-body > section[id] li { margin: 0.25rem 0; }
-.guide-body > section[id] blockquote { margin: 1.25rem 0; padding: 1rem 1.25rem; background: var(--rc-sky); border: 1px solid var(--rc-border); border-left: 4px solid var(--rc-primary); border-radius: 12px; color: var(--rc-ink); }
-.guide-body > section[id] img { max-width: 100%; height: auto; border-radius: 16px; margin: 1.25rem 0; }
-.guide-body > section[id] table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; font-size: 0.9375rem; display: block; overflow-x: auto; }
-.guide-body > section[id] th { background: var(--rc-ink); color: #fff; text-align: left; font-weight: 600; padding: 0.625rem 0.75rem; }
-.guide-body > section[id] td { padding: 0.625rem 0.75rem; border-bottom: 1px solid var(--rc-border); }
-.guide-body > section[id] hr { border: 0; border-top: 1px solid var(--rc-border); margin: 2rem 0; }
+	.guide-body > section[id] {
+		font-size: 16px;
+		line-height: 1.6;
+		color: #1e293b;
+		scroll-margin-top: 6rem;
+	}
+	.guide-body > section[id] h2 {
+		font-size: 1.5rem;
+		line-height: 1.25;
+		font-weight: 700;
+		letter-spacing: -0.01em;
+		color: var(--rc-ink);
+		margin: 2.25rem 0 0.75rem;
+	}
+	.guide-body > section[id] h3 {
+		font-size: 1.25rem;
+		line-height: 1.3;
+		font-weight: 700;
+		color: var(--rc-ink);
+		margin: 1.75rem 0 0.5rem;
+	}
+	.guide-body > section[id] h4 {
+		font-size: 1.0625rem;
+		font-weight: 600;
+		color: var(--rc-ink);
+		margin: 1.25rem 0 0.5rem;
+	}
+	.guide-body > section[id] p {
+		margin: 0 0 1rem;
+		line-height: 1.6;
+	}
+	.guide-body > section[id] a {
+		color: var(--rc-primary);
+		text-decoration: underline;
+		text-underline-offset: 2px;
+	}
+	.guide-body > section[id] a:hover {
+		color: var(--rc-primary-hover);
+	}
+	.guide-body > section[id] strong {
+		color: var(--rc-ink);
+		font-weight: 600;
+	}
+	.guide-body > section[id] ul,
+	.guide-body > section[id] ol {
+		margin: 0 0 1rem;
+		padding-left: 1.5rem;
+	}
+	.guide-body > section[id] ul {
+		list-style: disc;
+	}
+	.guide-body > section[id] ol {
+		list-style: decimal;
+	}
+	.guide-body > section[id] li {
+		margin: 0.25rem 0;
+	}
+	.guide-body > section[id] blockquote {
+		margin: 1.25rem 0;
+		padding: 1rem 1.25rem;
+		background: var(--rc-sky);
+		border: 1px solid var(--rc-border);
+		border-left: 4px solid var(--rc-primary);
+		border-radius: 12px;
+		color: var(--rc-ink);
+	}
+	.guide-body > section[id] img {
+		max-width: 100%;
+		height: auto;
+		border-radius: 16px;
+		margin: 1.25rem 0;
+	}
+	.guide-body > section[id] table {
+		width: 100%;
+		border-collapse: collapse;
+		margin: 1.25rem 0;
+		font-size: 0.9375rem;
+		display: block;
+		overflow-x: auto;
+	}
+	.guide-body > section[id] th {
+		background: var(--rc-ink);
+		color: #fff;
+		text-align: left;
+		font-weight: 600;
+		padding: 0.625rem 0.75rem;
+	}
+	.guide-body > section[id] td {
+		padding: 0.625rem 0.75rem;
+		border-bottom: 1px solid var(--rc-border);
+	}
+	.guide-body > section[id] hr {
+		border: 0;
+		border-top: 1px solid var(--rc-border);
+		margin: 2rem 0;
+	}
 }
 
 /* Calm interaction feedback (REA-469). Link cards lift 4px with a soft shadow,
    card art zooms 1.04 inside its overflow-hidden frame, titles underline.
    Keyboard focus-visible gets the same visual. Header items get a pill. */
 .rc-card {
-  transition: transform 180ms ease-out, box-shadow 180ms ease-out,
-    border-color 180ms ease-out;
+	transition:
+		transform 180ms ease-out,
+		box-shadow 180ms ease-out,
+		border-color 180ms ease-out;
 }
 .rc-card:hover,
 .rc-card:focus-visible {
-  border-color: var(--rc-primary);
-  box-shadow: 0 12px 28px rgb(25 85 112 / 14%);
+	border-color: var(--rc-primary);
+	box-shadow: 0 12px 28px rgb(25 85 112 / 14%);
 }
 .rc-card-art {
-  overflow: hidden;
+	overflow: hidden;
 }
 .rc-card-art img {
-  transition: transform 180ms ease-out;
+	transition: transform 180ms ease-out;
 }
 .rc-card-title {
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
-  transition: text-decoration-color 180ms ease-out;
+	text-decoration: underline;
+	text-decoration-color: transparent;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 4px;
+	transition: text-decoration-color 180ms ease-out;
 }
 .rc-card:hover .rc-card-title,
 .rc-card:focus-visible .rc-card-title {
-  text-decoration-color: currentColor;
+	text-decoration-color: currentColor;
 }
 .rc-pill {
-  transition: background-color 180ms ease-out, color 180ms ease-out;
+	transition:
+		background-color 180ms ease-out,
+		color 180ms ease-out;
 }
 .rc-pill:hover,
 .rc-pill:focus-visible {
-  background-color: var(--rc-sky);
+	background-color: var(--rc-sky);
 }
 @media (prefers-reduced-motion: no-preference) {
-  .rc-card:hover,
-  .rc-card:focus-visible {
-    transform: translateY(-4px);
-  }
-  .rc-card:hover .rc-card-art img,
-  .rc-card:focus-visible .rc-card-art img {
-    transform: scale(1.04);
-  }
+	.rc-card:hover,
+	.rc-card:focus-visible {
+		transform: translateY(-4px);
+	}
+	.rc-card:hover .rc-card-art img,
+	.rc-card:focus-visible .rc-card-art img {
+		transform: scale(1.04);
+	}
 }
 @media (prefers-reduced-motion: reduce) {
-  .rc-card,
-  .rc-card-art img,
-  .rc-card-title,
-  .rc-pill {
-    transition: none !important;
-  }
+	.rc-card,
+	.rc-card-art img,
+	.rc-card-title,
+	.rc-pill {
+		transition: none !important;
+	}
 }
 
 /* Page transition (components/PageTransition.tsx): client navigations run in
    a View Transition. The header stays put; the old page slides left and fades,
    the new page rises in just behind it. */
 .rc-vt-header {
-  view-transition-name: site-header;
+	view-transition-name: site-header;
 }
 .rc-leaving .rc-page {
-  transition:
-    opacity 260ms cubic-bezier(0.4, 0, 1, 1),
-    transform 260ms cubic-bezier(0.4, 0, 1, 1);
-  opacity: 0;
-  transform: translateX(-56px);
+	transition:
+		opacity 260ms cubic-bezier(0.4, 0, 1, 1),
+		transform 260ms cubic-bezier(0.4, 0, 1, 1);
+	opacity: 0;
+	transform: translateX(-56px);
 }
 ::view-transition-group(root) {
-  animation-duration: 820ms;
+	animation-duration: 820ms;
 }
 ::view-transition-old(root) {
-  animation: rcVtOut 200ms ease-in both;
+	animation: rcVtOut 200ms ease-in both;
 }
 ::view-transition-new(root) {
-  animation: rcVtIn 820ms cubic-bezier(0.25, 0.6, 0.3, 1) both;
+	animation: rcVtIn 820ms cubic-bezier(0.25, 0.6, 0.3, 1) both;
 }
 @keyframes rcVtOut {
-  to {
-    opacity: 0;
-    transform: translateX(-64px);
-  }
+	to {
+		opacity: 0;
+		transform: translateX(-64px);
+	}
 }
 @keyframes rcVtIn {
-  from {
-    opacity: 0;
-    transform: translateY(56px);
-  }
+	from {
+		opacity: 0;
+		transform: translateY(56px);
+	}
 }
 @media (prefers-reduced-motion: reduce) {
-  ::view-transition-group(*),
-  ::view-transition-old(*),
-  ::view-transition-new(*) {
-    animation: none !important;
-  }
+	::view-transition-group(*),
+	::view-transition-old(*),
+	::view-transition-new(*) {
+		animation: none !important;
+	}
 }
 
 /* Category vignettes: reserve the box and show a tint until decoded. */
 .rc-vignette {
-  background: radial-gradient(closest-side, var(--rc-sky) 60%, transparent);
+	background: radial-gradient(closest-side, var(--rc-sky) 60%, transparent);
 }
 
 /* Primary teal text on the sky or slate-50 tints is 4.3 to 4.5:1; use the darker primary there to pass AA. */
@@ -258,81 +370,81 @@ footer :focus-visible,
 .bg-sky .text-primary,
 .bg-slate-50 .text-primary,
 .bg-slate-50.text-primary {
-  color: var(--color-primary-hover);
+	color: var(--color-primary-hover);
 }
 
 /* Home "Step by step" (2026-12 redesign). */
 .rc-stage {
-  position: relative;
-  isolation: isolate;
+	position: relative;
+	isolation: isolate;
 }
 .rc-stage-pill {
-  position: absolute;
-  top: 6px;
-  bottom: 6px;
-  left: 6px;
-  width: calc((100% - 12px) / 3);
-  border-radius: 9999px;
-  background: var(--color-ink);
-  transform: translateX(calc(var(--i, 1) * 100%));
-  transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
-  z-index: 0;
+	position: absolute;
+	top: 6px;
+	bottom: 6px;
+	left: 6px;
+	width: calc((100% - 12px) / 3);
+	border-radius: 9999px;
+	background: var(--color-ink);
+	transform: translateX(calc(var(--i, 1) * 100%));
+	transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+	z-index: 0;
 }
 .rc-stage-tab {
-  color: var(--color-ink);
-  transition:
-    color 180ms ease-out,
-    background-color 180ms ease-out;
+	color: var(--color-ink);
+	transition:
+		color 180ms ease-out,
+		background-color 180ms ease-out;
 }
 .rc-stage-tab[aria-selected="true"] {
-  color: #fff;
+	color: #fff;
 }
 .rc-stage-tab[aria-selected="false"]:hover {
-  background-color: var(--color-sky-strong);
-  box-shadow: inset 0 0 0 1.5px var(--color-primary);
+	background-color: var(--color-sky-strong);
+	box-shadow: inset 0 0 0 1.5px var(--color-primary);
 }
 .rc-steps > li {
-  animation: rcStepIn 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
-  animation-delay: var(--d, 0ms);
+	animation: rcStepIn 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+	animation-delay: var(--d, 0ms);
 }
 @keyframes rcStepIn {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+	from {
+		opacity: 0;
+		transform: translateY(8px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
 }
 .rc-step-num {
-  color: var(--color-sky-strong);
-  -webkit-text-stroke: 1.5px var(--color-primary);
-  transition: color 180ms ease-out;
+	color: var(--color-sky-strong);
+	-webkit-text-stroke: 1.5px var(--color-primary);
+	transition: color 180ms ease-out;
 }
 .rc-step,
 .rc-answer {
-  transition:
-    background-color 180ms ease-out,
-    padding 180ms ease-out;
+	transition:
+		background-color 180ms ease-out,
+		padding 180ms ease-out;
 }
 .rc-step-title,
 .rc-topic-title {
-  background:
-    linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat;
-  transition:
-    background-size 200ms ease-out,
-    color 180ms ease-out;
+	background:
+		linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat;
+	transition:
+		background-size 200ms ease-out,
+		color 180ms ease-out;
 }
 .rc-step:hover,
 .rc-step:focus-visible,
 .rc-answer:hover,
 .rc-answer:focus-visible {
-  background-color: var(--color-sky);
+	background-color: var(--color-sky);
 }
 .rc-step:hover .rc-step-num,
 .rc-step:focus-visible .rc-step-num {
-  color: var(--color-primary);
+	color: var(--color-primary);
 }
 .rc-step:hover .rc-step-title,
 .rc-step:focus-visible .rc-step-title,
@@ -340,167 +452,195 @@ footer :focus-visible,
 .rc-topic:focus-visible .rc-topic-title,
 .rc-city:hover .rc-topic-title,
 .rc-city:focus-visible .rc-topic-title {
-  background-size: 100% 2px;
-  color: var(--color-primary-hover);
+	background-size: 100% 2px;
+	color: var(--color-primary-hover);
 }
 .rc-answer-go {
-  transition:
-    transform 180ms ease-out,
-    background-color 180ms ease-out,
-    color 180ms ease-out;
+	transition:
+		transform 180ms ease-out,
+		background-color 180ms ease-out,
+		color 180ms ease-out;
 }
 .rc-answer:hover .rc-answer-go,
 .rc-answer:focus-visible .rc-answer-go {
-  background-color: var(--color-ink);
-  color: #fff;
+	background-color: var(--color-ink);
+	color: #fff;
 }
 .rc-topic .rc-arrow {
-  opacity: 0;
-  transform: translateX(-4px);
-  transition:
-    opacity 180ms ease-out,
-    transform 180ms ease-out;
+	opacity: 0;
+	transform: translateX(-4px);
+	transition:
+		opacity 180ms ease-out,
+		transform 180ms ease-out;
 }
 .rc-topic:hover .rc-arrow,
 .rc-topic:focus-visible .rc-arrow {
-  opacity: 1;
-  transform: none;
+	opacity: 1;
+	transform: none;
 }
 .rc-topic-art img,
 .rc-city-art img {
-  transition: transform 220ms ease-out;
+	transition: transform 220ms ease-out;
 }
 .rc-btn {
-  transition:
-    transform 180ms ease-out,
-    background-color 180ms ease-out,
-    box-shadow 180ms ease-out;
+	transition:
+		transform 180ms ease-out,
+		background-color 180ms ease-out,
+		box-shadow 180ms ease-out;
 }
 .rc-btn:hover,
 .rc-btn:focus-visible {
-  background-color: var(--color-primary-hover);
-  box-shadow: 0 8px 20px rgb(11 33 69 / 18%);
+	background-color: var(--color-primary-hover);
+	box-shadow: 0 8px 20px rgb(11 33 69 / 18%);
 }
 .rc-btn .rc-arrow {
-  transition: transform 180ms ease-out;
+	transition: transform 180ms ease-out;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .rc-answer:hover .rc-answer-go,
-  .rc-answer:focus-visible .rc-answer-go,
-  .rc-btn:hover .rc-arrow,
-  .rc-btn:focus-visible .rc-arrow {
-    transform: translateX(3px);
-  }
-  .rc-btn:hover,
-  .rc-btn:focus-visible {
-    transform: translateY(-2px);
-  }
-  .rc-topic:hover .rc-topic-art img,
-  .rc-topic:focus-visible .rc-topic-art img {
-    transform: translateY(-6px);
-  }
-  .rc-city:hover .rc-city-art img,
-  .rc-city:focus-visible .rc-city-art img {
-    transform: scale(1.05);
-  }
+	.rc-answer:hover .rc-answer-go,
+	.rc-answer:focus-visible .rc-answer-go,
+	.rc-btn:hover .rc-arrow,
+	.rc-btn:focus-visible .rc-arrow {
+		transform: translateX(3px);
+	}
+	.rc-btn:hover,
+	.rc-btn:focus-visible {
+		transform: translateY(-2px);
+	}
+	.rc-topic:hover .rc-topic-art img,
+	.rc-topic:focus-visible .rc-topic-art img {
+		transform: translateY(-6px);
+	}
+	.rc-city:hover .rc-city-art img,
+	.rc-city:focus-visible .rc-city-art img {
+		transform: scale(1.05);
+	}
 }
 @media (prefers-reduced-motion: reduce) {
-  .rc-stage-pill,
-  .rc-steps > li {
-    transition: none !important;
-    animation: none !important;
-  }
+	.rc-stage-pill,
+	.rc-steps > li {
+		transition: none !important;
+		animation: none !important;
+	}
 }
 
 /* Phone scrolling: skip layout and paint for sections far below the fold,
    and keep the sticky header on its own compositor layer. */
 .rc-defer {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 720px;
+	content-visibility: auto;
+	contain-intrinsic-size: auto 720px;
 }
 .rc-header-layer {
-  transform: translateZ(0);
+	transform: translateZ(0);
 }
 
 /* Page change on client-side navigation: the new page eases in. */
 .rc-page-enter {
-  animation: rcPageIn 600ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+	animation: rcPageIn 600ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 @keyframes rcPageIn {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+	from {
+		opacity: 0;
+		transform: translateY(18px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
 }
 @media (prefers-reduced-motion: reduce) {
-  .rc-page-enter {
-    animation: none;
-  }
+	.rc-page-enter {
+		animation: none;
+	}
 }
 
 /* Visible hover on every pointer target, not color alone. */
 .rc-pill:hover,
 .rc-pill:focus-visible {
-  box-shadow: inset 0 -2px 0 var(--color-primary);
+	box-shadow: inset 0 -2px 0 var(--color-primary);
 }
 .rc-chip {
-  transition:
-    background-color 180ms ease-out,
-    color 180ms ease-out,
-    box-shadow 180ms ease-out,
-    transform 180ms ease-out;
+	transition:
+		background-color 180ms ease-out,
+		color 180ms ease-out,
+		box-shadow 180ms ease-out,
+		transform 180ms ease-out;
 }
 .rc-chip:hover {
-  box-shadow: inset 0 0 0 1.5px var(--color-primary);
+	box-shadow: inset 0 0 0 1.5px var(--color-primary);
 }
 .rc-cookie-btn {
-  transition:
-    background-color 180ms ease-out,
-    color 180ms ease-out,
-    box-shadow 180ms ease-out;
+	transition:
+		background-color 180ms ease-out,
+		color 180ms ease-out,
+		box-shadow 180ms ease-out;
 }
 .rc-cookie-btn:hover,
 .rc-cookie-btn:focus-visible {
-  box-shadow: 0 0 0 2px #fff;
+	box-shadow: 0 0 0 2px #fff;
 }
 main :is(p, td) a:not([class*="rc-"]) {
-  text-decoration-line: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-  transition:
-    text-decoration-thickness 160ms ease-out,
-    background-color 160ms ease-out;
+	text-decoration-line: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 3px;
+	transition:
+		text-decoration-thickness 160ms ease-out,
+		background-color 160ms ease-out;
 }
 main :is(p, td) a:not([class*="rc-"]):hover {
-  text-decoration-thickness: 2px;
-  background-color: var(--color-sky);
+	text-decoration-thickness: 2px;
+	background-color: var(--color-sky);
 }
 @media (prefers-reduced-motion: no-preference) {
-  .rc-chip:hover {
-    transform: translateY(-1px);
-  }
+	.rc-chip:hover {
+		transform: translateY(-1px);
+	}
 }
 .rc-crumb {
-  transition: background-color 160ms ease-out, color 160ms ease-out;
+	transition:
+		background-color 160ms ease-out,
+		color 160ms ease-out;
 }
 .rc-crumb:hover {
-  background-color: var(--color-sky);
-  box-shadow: 0 0 0 4px var(--color-sky);
+	background-color: var(--color-sky);
+	box-shadow: 0 0 0 4px var(--color-sky);
 }
 
 /* Round 5 */
 /* Inline prose links: 3px block padding lifts the hit area to about 24px
    without changing line height. In the base layer so any py-* utility wins. */
 @layer base {
-  main :is(p, li, td) a:not([class*="flex"]):not([class*="block"]):not([class*="grid"]) {
-    padding-block: 3px;
-  }
+	main
+		:is(p, li, td)
+		a:not([class*="flex"]):not([class*="block"]):not([class*="grid"]) {
+		padding-block: 3px;
+	}
 }
 main :is(p, td) a:not([class*="rc-"]):focus-visible {
-  text-decoration-thickness: 2px;
-  background-color: var(--color-sky);
+	text-decoration-thickness: 2px;
+	background-color: var(--color-sky);
+}
+
+/* Text links: a marker band under the words on hover, on top of the
+   colour and underline change, so a hover reads as more than a colour. */
+main a:is(.underline, [class*="hover:underline"]),
+.guide-body a,
+.rc-mark {
+	transition:
+		box-shadow 160ms ease-out,
+		background-color 160ms ease-out,
+		color 160ms ease-out;
+}
+main a:is(.underline, [class*="hover:underline"]):is(:hover, :focus-visible),
+.guide-body a:is(:hover, :focus-visible),
+.rc-mark:is(:hover, :focus-visible) {
+	box-shadow: inset 0 -0.4em 0
+		color-mix(in srgb, var(--color-primary) 22%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+	main a:is(.underline, [class*="hover:underline"]),
+	.guide-body a,
+	.rc-mark {
+		transition: none;
+	}
 }

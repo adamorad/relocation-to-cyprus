@@ -80,7 +80,7 @@ export default function SummerCampsClient() {
 									<>
 										<p className="text-muted">
 											<span className="font-semibold text-ink">Ages: </span>
-											{camp.ageFrom}–{camp.ageTo} yrs
+											{camp.ageFrom} to {camp.ageTo} yrs
 											{camp.weeklyFeeApprox !== undefined
 												? ` · ~€${camp.weeklyFeeApprox}/week`
 												: ""}

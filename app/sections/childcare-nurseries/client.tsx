@@ -67,7 +67,7 @@ export default function ChildcareNurseriesClient() {
 												{n.ageRangeFrom < 24
 													? `${n.ageRangeFrom} months`
 													: `${Math.floor(n.ageRangeFrom / 12)} yrs`}
-												{" – "}
+												{" to "}
 												{n.ageRangeTo} yrs
 												{n.annualFeeFrom !== undefined
 													? ` · from €${n.annualFeeFrom.toLocaleString()}/yr`

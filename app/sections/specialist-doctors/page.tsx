@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { HEALTHCARE_TIPS } from "@/lib/healthcare";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { SPECIALIST_TIPS } from "@/lib/specialist-doctors";
 import { topicCrumb } from "@/lib/topic-map";
 import SpecialistDoctorsClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Specialist Doctors in Cyprus";

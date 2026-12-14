@@ -4,10 +4,10 @@ import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { SourcesNote } from "@/components/ui/SourcesNote";
 import { HEALTH_TRANSPORT_CHECKED, SRC } from "@/lib/facts/health-transport";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { LAWYER_TIPS } from "@/lib/property-lawyers";
 import { topicCrumb } from "@/lib/topic-map";
 import PropertyLawyersClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Property Lawyer Directory: Browse Firms by City";

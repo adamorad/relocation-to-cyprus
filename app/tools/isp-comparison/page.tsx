@@ -10,7 +10,7 @@ import IspComparisonClient from "./client";
 const SITE_URL = "https://realcy.app";
 const title = "Cablenet vs Cyta vs Epic vs Primetel: Cyprus Internet 2026";
 const description =
-	"Which internet or mobile provider for Limassol, Larnaca or elsewhere in Cyprus? Cyta, Epic, Primetel and Cablenet side by side: fibre or cable, and links to current plans.";
+	"Which internet or mobile provider in Cyprus? Cyta, Epic, Primetel and Cablenet side by side: fibre or cable, measured speeds and links to current plans.";
 
 export const metadata: Metadata = {
 	title,

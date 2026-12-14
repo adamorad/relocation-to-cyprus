@@ -27,9 +27,9 @@ interface School {
 	notes: string;
 }
 
-/** "EUR 7,020–13,200/yr" from a verified 2026-27 fee range. */
+/** "EUR 7,020 to 13,200/yr" from a verified 2026-27 fee range. */
 function feeText(range: { from: number; to: number }): string {
-	return `EUR ${range.from.toLocaleString("en-GB")}–${range.to.toLocaleString("en-GB")}/yr`;
+	return `EUR ${range.from.toLocaleString("en-GB")} to ${range.to.toLocaleString("en-GB")}/yr`;
 }
 
 const SCHOOLS: School[] = [
@@ -58,7 +58,7 @@ const SCHOOLS: School[] = [
 		city: "Limassol",
 		curricula: ["British", "GCSE", "A-Level"],
 		ageRange: "11-18",
-		fees: "EUR 5,000–9,000/yr",
+		fees: "EUR 5,000 to 9,000/yr",
 		type: "Private day",
 		notes:
 			"Secondary only. Strong academic results. Popular with local and expat families.",
@@ -68,7 +68,7 @@ const SCHOOLS: School[] = [
 		city: "Limassol",
 		curricula: ["British"],
 		ageRange: "3-18",
-		fees: "EUR 4,500–8,000/yr",
+		fees: "EUR 4,500 to 8,000/yr",
 		type: "Private day",
 		notes: "Established all-through school. Nurturing environment.",
 	},
@@ -281,9 +281,10 @@ export default function SchoolFinderClient() {
 
 			<p className="text-base text-muted">
 				Fees for Heritage, Foley&rsquo;s, The Grammar School and ISP are 2026-27
-				tuition from each school&rsquo;s fee sheet; other fees are indicative figures from 2025 and have not been re-checked.
-				Contact schools directly for current fee schedules and availability.
-				Registration, deposits, books and uniform are charged on top of tuition.
+				tuition from each school&rsquo;s fee sheet; other fees are indicative
+				figures from 2025 and have not been re-checked. Contact schools directly
+				for current fee schedules and availability. Registration, deposits,
+				books and uniform are charged on top of tuition.
 			</p>
 			<p className="text-base text-muted">
 				Larnaca: The American Academy Larnaca charges{" "}

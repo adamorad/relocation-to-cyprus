@@ -16,6 +16,8 @@ export type PageHeaderProps = {
 	 * the title's first line at every width, never on a row of its own.
 	 */
 	titleAction?: ReactNode;
+	/** Panel beside the title block on wide screens, under it on phones. */
+	aside?: ReactNode;
 	/** `band` = full-bleed sky background. */
 	variant?: "plain" | "band";
 	width?: ContainerWidth;
@@ -41,6 +43,7 @@ export function PageHeader({
 	intro,
 	meta,
 	actions,
+	aside,
 	titleAction,
 	variant = "plain",
 	width = "wide",
@@ -60,32 +63,41 @@ export function PageHeader({
 		>
 			<Wrap width={width}>
 				<Breadcrumbs items={breadcrumbs} jsonLd={breadcrumbJsonLd} />
-				<div className="mt-6 max-w-3xl">
-					{eyebrow ? (
-						<p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-							{eyebrow}
-						</p>
-					) : null}
-					{titleAction ? (
-						<div
-							className={`flex items-start justify-between gap-3 md:justify-start md:gap-5 ${eyebrow ? "mt-2" : ""}`}
-						>
-							<TitleTag className={band ? BAND_TITLE : TITLE}>{title}</TitleTag>
-							<div className="shrink-0">{titleAction}</div>
-						</div>
-					) : (
-						<TitleTag
-							className={`${band ? BAND_TITLE : TITLE} ${eyebrow ? "mt-2" : ""}`}
-						>
-							{title}
-						</TitleTag>
-					)}
-					{intro ? (
-						<p className="mt-3 text-lg leading-normal text-muted">{intro}</p>
-					) : null}
-					{meta ? <div className="mt-3 text-sm text-muted">{meta}</div> : null}
-					{actions ? (
-						<div className="mt-5 flex flex-wrap gap-3">{actions}</div>
+				<div className={aside ? "lg:flex lg:items-start lg:gap-12" : undefined}>
+					<div className="mt-6 max-w-3xl">
+						{eyebrow ? (
+							<p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+								{eyebrow}
+							</p>
+						) : null}
+						{titleAction ? (
+							<div
+								className={`flex items-start justify-between gap-3 md:justify-start md:gap-5 ${eyebrow ? "mt-2" : ""}`}
+							>
+								<TitleTag className={band ? BAND_TITLE : TITLE}>
+									{title}
+								</TitleTag>
+								<div className="shrink-0">{titleAction}</div>
+							</div>
+						) : (
+							<TitleTag
+								className={`${band ? BAND_TITLE : TITLE} ${eyebrow ? "mt-2" : ""}`}
+							>
+								{title}
+							</TitleTag>
+						)}
+						{intro ? (
+							<p className="mt-3 text-lg leading-normal text-muted">{intro}</p>
+						) : null}
+						{meta ? (
+							<div className="mt-3 text-sm text-muted">{meta}</div>
+						) : null}
+						{actions ? (
+							<div className="mt-5 flex flex-wrap gap-3">{actions}</div>
+						) : null}
+					</div>
+					{aside ? (
+						<div className="mt-6 lg:w-[380px] lg:shrink-0">{aside}</div>
 					) : null}
 				</div>
 			</Wrap>

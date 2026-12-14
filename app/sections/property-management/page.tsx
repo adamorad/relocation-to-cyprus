@@ -52,28 +52,21 @@ export default function PropertyManagementPage() {
 				title: "Property Management in Cyprus",
 				intro: (
 					<>
-						Property management in Cyprus means a local company that finds
-						tenants or guests, collects rent, handles repairs and looks after
-						the property while you are abroad. This directory lists{" "}
-						{PROPERTY_MANAGERS.length} companies in Limassol, Paphos and
-						Larnaca. Short answer on cost: the companies that publish a fee all
-						do holiday lets and quote 10% to 25% of booking income (BluCove 15%
-						to 25%, STAY 10%, read on their own sites in December 2026). Almost
-						none publish a long-term price, so ask for two written quotes. If a
-						company also finds tenants, ask whether it is registered with the
-						Council of Real Estate Agents (ktimatomesites.com). More in our{" "}
+						Local companies that find tenants or guests, collect rent and handle
+						repairs while you are abroad: {PROPERTY_MANAGERS.length} in
+						Limassol, Paphos and Larnaca. Our guides cover{" "}
 						<Link
 							href="/guides/property-management-cyprus/"
 							className="underline"
 						>
-							property management guide
+							property management
 						</Link>
-						, the{" "}
+						,{" "}
 						<Link
 							href="/guides/airbnb-short-term-rental-cyprus/"
 							className="underline"
 						>
-							short-term rental guide
+							short-term lets
 						</Link>{" "}
 						and{" "}
 						<Link
@@ -86,6 +79,26 @@ export default function PropertyManagementPage() {
 					</>
 				),
 			}}
+			answers={[
+				{
+					question: "What does a holiday-let manager charge?",
+					answer: "10% to 25%",
+					detail: "Of booking income: BluCove 15% to 25%, STAY 10%",
+					source: "Company sites, December 2026",
+				},
+				{
+					question: "And for a long-term let?",
+					answer: "Ask for 2 quotes",
+					detail: "Almost no company publishes a long-term price",
+					source: "Company sites, December 2026",
+				},
+				{
+					question: "Must a manager who finds tenants be registered?",
+					answer: "Yes",
+					detail: "For lets over one month; check the agent register",
+					source: "Real Estate Agents Law 71(I)/2010",
+				},
+			]}
 			info={[
 				{
 					heading: "What property managers in Cyprus usually do",
@@ -107,7 +120,7 @@ export default function PropertyManagementPage() {
 							href="https://ktimatomesites.com/agents/"
 							target="_blank"
 							rel="noopener noreferrer"
-							className="font-semibold underline"
+							className="inline-block py-0.5 font-semibold underline"
 						>
 							ktimatomesites.com
 						</a>

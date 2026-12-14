@@ -227,7 +227,7 @@ function calcSourceSocial(
 
 	switch (country) {
 		case "UK":
-			// NI: 8% on 12,570–50,270; 2% above
+			// NI: 8% on 12,570 to 50,270; 2% above
 			return (
 				Math.min(Math.max(grossIncome - 12_570, 0), 50_270 - 12_570) * 0.08 +
 				Math.max(grossIncome - 50_270, 0) * 0.02

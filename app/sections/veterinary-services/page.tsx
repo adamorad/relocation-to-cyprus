@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
-import { topicCrumb } from "@/lib/topic-map";
 import { itemListJsonLd } from "@/lib/item-list-jsonld";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
+import { topicCrumb } from "@/lib/topic-map";
 import { VET_CLINICS, VET_TIPS } from "@/lib/veterinary";
 import VeterinaryServicesClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "Veterinary Services in Cyprus";

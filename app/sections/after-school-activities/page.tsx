@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { ACTIVITY_TIPS } from "@/lib/after-school";
+import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { topicCrumb } from "@/lib/topic-map";
 import AfterSchoolActivitiesClient from "./client";
-import { DEFAULT_OG_IMAGE } from "@/lib/og";
 
 const SITE_URL = "https://realcy.app";
 const title = "After-School Activities for Children in Cyprus";
 const description =
-	"Sports clubs, music academies, language classes, and arts programs for children aged 4–18.";
+	"Sports clubs, music academies, language classes, and arts programs for children aged 4 to 18.";
 
 export const metadata: Metadata = {
 	title,

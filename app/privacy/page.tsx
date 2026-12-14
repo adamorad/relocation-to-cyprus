@@ -5,7 +5,8 @@ import { PageHeader } from "@/components/ui/PageHeader";
 
 export const metadata: Metadata = {
 	title: "Privacy Policy",
-	description: "How RealCy.app collects and uses your data.",
+	description:
+		"How RealCy.app uses cookies, analytics and ads, what it stores and how to opt out.",
 	alternates: { canonical: "/privacy/" },
 };
 
@@ -45,7 +46,10 @@ export default function PrivacyPage() {
 							2. Data we collect
 						</h2>
 						<p className="text-slate-700 mb-3">
-							Analytics and advertising tools that use cookies (Google Analytics 4 and the Meta Pixel) run only if you accept them in the cookie banner. Umami, which does not use cookies, counts visits for everyone.
+							Analytics and advertising tools that use cookies (Google Analytics
+							4 and the Meta Pixel) run only if you accept them in the cookie
+							banner. Umami, which does not use cookies, counts visits for
+							everyone.
 						</p>
 						<ul className="list-disc pl-5 space-y-2 text-slate-700">
 							<li>

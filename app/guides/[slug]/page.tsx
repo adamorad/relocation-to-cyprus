@@ -13,6 +13,7 @@ import { ShareBar } from "@/components/ShareBar";
 import { ArticleTemplate } from "@/components/templates/ArticleTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { SectionsForGuide } from "@/components/templates/SectionGuideLinks";
+import { StepBar } from "@/components/templates/StepBar";
 import { guideSponsorUnit } from "@/components/templates/sponsor-units";
 import { Container } from "@/components/ui/Container";
 import { InfoCards } from "@/components/ui/InfoCards";
@@ -23,6 +24,7 @@ import { AUTHORS } from "@/lib/authors";
 import { CITY_BUSES_ID, CITY_BUSES_TITLE } from "@/lib/city-buses";
 import { GUIDE_REDIRECTS } from "@/lib/guide-redirects";
 import { GUIDES, type GuideCategory, guideBySlug } from "@/lib/guides";
+import { guideSteps } from "@/lib/index-blocks";
 import { SECTIONS_INDEX } from "@/lib/sections-index";
 import { TOOLS } from "@/lib/tools-index";
 import { getTopicForGuide, topicCrumb } from "@/lib/topic-map";
@@ -522,11 +524,19 @@ export default async function GuidePage({
 				])
 			: undefined;
 	const topic = getTopicForGuide(g.slug);
+	const sequence = guideSteps(`/guides/${g.slug}/`);
 
 	return (
 		<ArticleTemplate
 			pagefindType="guide"
 			sponsor={guideSponsorUnit(g.slug)}
+			steps={
+				<StepBar
+					steps={sequence.steps}
+					current={`/guides/${g.slug}/`}
+					label={sequence.label}
+				/>
+			}
 			header={{
 				breadcrumbs: [
 					{ label: "Home", href: "/" },

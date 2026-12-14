@@ -73,7 +73,7 @@ export const TOOLS: ReadonlyArray<ToolEntry> = [
 		href: "/tools/sole-trader-vs-ltd/",
 		title: "Sole Trader vs Ltd",
 		description:
-			"Compare take-home pay as a Cyprus sole trader versus a Cyprus Ltd, then estimate the one-time and annual costs of setting up and running a limited company — two tools in one.",
+			"Compare take-home pay as a Cyprus sole trader versus a Cyprus Ltd, then estimate the one-time and annual costs of setting up and running a limited company, two tools in one.",
 		category: "Work & Business",
 	},
 	{
@@ -115,7 +115,7 @@ export const TOOLS: ReadonlyArray<ToolEntry> = [
 		href: "/tools/visa-renewal-reminder/",
 		title: "Visa & Document Renewal Reminder",
 		description:
-			"Track expiry dates for your ARC, passport, visa, health insurance, and driving licence. Colour-coded alerts at 30 and 90 days. Stores data in your browser — nothing sent to a server.",
+			"Track expiry dates for your ARC, passport, visa, health insurance, and driving licence. Colour-coded alerts at 30 and 90 days. Stores data in your browser, nothing sent to a server.",
 		category: "Visa & Residency",
 	},
 	{
@@ -164,7 +164,7 @@ export const TOOLS: ReadonlyArray<ToolEntry> = [
 		href: "/tools/price-benchmarker/",
 		title: "Property Price Benchmarker",
 		description:
-			"See how a property's asking price compares to other developments in the same Cyprus city — based on real listings data.",
+			"See how a property's asking price compares to other developments in the same Cyprus city, based on real listings data.",
 		category: "Property & Rent",
 	},
 	{
@@ -178,7 +178,7 @@ export const TOOLS: ReadonlyArray<ToolEntry> = [
 		href: "/tools/relocation-cost-calculator/",
 		title: "Relocation Cost Estimator",
 		description:
-			"Calculate your one-time moving costs to Cyprus — flights, shipping containers, car import, pet fees, rental deposits, furnishing, and legal fees. Get a full itemised breakdown with low/midpoint/high ranges and a 10% contingency buffer.",
+			"Calculate your one-time moving costs to Cyprus, flights, shipping containers, car import, pet fees, rental deposits, furnishing, and legal fees. Get a full itemised breakdown with low/midpoint/high ranges and a 10% contingency buffer.",
 		category: "Cost & Budget",
 	},
 	{
@@ -192,7 +192,7 @@ export const TOOLS: ReadonlyArray<ToolEntry> = [
 		href: "/tools/weather-climate/",
 		title: "Cyprus Weather & Climate",
 		description:
-			"Explore Cyprus weather month by month — temperatures, sea warmth, rain days, and UV index. Compare Cyprus climate against London, Amsterdam, Berlin, New York, Toronto, and more.",
+			"Explore Cyprus weather month by month, temperatures, sea warmth, rain days, and UV index. Compare Cyprus climate against London, Amsterdam, Berlin, New York, Toronto, and more.",
 		category: "Location & Living",
 	},
 	{
