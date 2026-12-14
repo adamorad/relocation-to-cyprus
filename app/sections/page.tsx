@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { StepStrip } from "@/components/home/StepStrip";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { TopicIndexClient } from "@/components/templates/TopicIndexClient";
-import { SECTIONS_ORDER } from "@/lib/index-blocks";
+import { SECTIONS_ORDER, stepTag } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { SECTIONS_INDEX } from "@/lib/sections-index";
 import { primaryTopic } from "@/lib/topic-map";
@@ -51,6 +51,7 @@ export default function SectionsIndexPage() {
 				variant="icon"
 				items={SECTIONS_INDEX.map((s) => ({
 					href: `/sections/${s.slug}/`,
+					tag: stepTag(`/sections/${s.slug}/`),
 					title: s.name,
 					description: s.description,
 					topic: primaryTopic("directory", s.slug),

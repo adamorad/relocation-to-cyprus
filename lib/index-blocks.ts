@@ -198,38 +198,34 @@ const RENT_CITY: Record<string, RentCity> = {
 	"ayia-napa": "Ayia Napa",
 };
 
-function cityRent(slug: string, name: string): HomeAnswer {
-	const city = RENT_CITY[slug];
-	const cell = RENTS[city][2];
+/** /regions/ header: two-bed median asking rent per district, then Nicosia. */
+export const CITY_FIGURES = (() => {
+	const cities = ["limassol", "paphos", "larnaca", "ayia-napa"] as const;
+	const names = {
+		limassol: "Limassol",
+		paphos: "Paphos",
+		larnaca: "Larnaca",
+		"ayia-napa": "Ayia Napa",
+	} as const;
+	const top = Math.max(...cities.map((c) => RENTS[RENT_CITY[c]][2].median));
 	return {
-		question: `What does a two-bedroom rent for in ${name}?`,
-		answer: rentMedian(city, 2),
-		detail: `Median asking rent a month; half between ${eur(cell.p25)} and ${eur(cell.p75)}`,
-		source: `${RENT_SOURCE_NAME}, ${RENT_MONTH_LABEL}`,
-		href: `/regions/${slug}/`,
+		title: "Two-bed rent a month",
+		figures: [
+			...cities.map((c) => ({
+				value: rentMedian(RENT_CITY[c], 2),
+				label: names[c],
+				href: `/regions/${c}/`,
+				share: RENTS[RENT_CITY[c]][2].median / top,
+			})),
+			{
+				value: "€2.00",
+				label: "Nicosia: no rent sample yet; one bus ride",
+				href: "/regions/nicosia/",
+			},
+		],
+		source: `Median asking rent, ${RENT_SOURCE_NAME}, ${RENT_MONTH_LABEL}. Nicosia bus fare: Cyprus Public Transport, Motion card.`,
 	};
-}
-
-/** /regions/: one line per city. */
-export const REGIONS_ANSWERS: IndexBlock<HomeAnswer> = {
-	id: "regions-answers",
-	heading: "Each city in one line",
-	subtitle:
-		"Median asking rent for a two-bedroom flat in the four coastal districts; agreed rents are often lower. Our rent sample has no Nicosia figure yet, so its line is the bus fare.",
-	items: [
-		cityRent("limassol", "Limassol"),
-		cityRent("paphos", "Paphos"),
-		cityRent("larnaca", "Larnaca"),
-		cityRent("ayia-napa", "Ayia Napa"),
-		{
-			question: "And in Nicosia, the capital?",
-			answer: "€2.00 a bus ride",
-			detail: "No rent sample yet; a single on a Motion card, or €2.70 cash",
-			source: "Cyprus Public Transport",
-			href: "/regions/nicosia/",
-		},
-	],
-};
+})();
 
 /** /sections/: who you will need, in the order most people need them. */
 export const SECTIONS_ORDER: IndexBlock<HomeStep> = {
@@ -318,6 +314,14 @@ const STAGE_PHRASE: Record<HomeStage["id"], string> = {
 export type StepSequence = {
 	steps: ReadonlyArray<HomeStep>;
 	label: string;
+	/** Name on card tags, e.g. "Before you move". */
+	short?: string;
+};
+
+const STAGE_SHORT: Record<HomeStage["id"], string> = {
+	planning: "Before you move",
+	arrived: "First 30 days",
+	settled: "Living here",
 };
 
 /**
@@ -326,9 +330,21 @@ export type StepSequence = {
  * same everywhere.
  */
 export const STEP_SEQUENCES: ReadonlyArray<StepSequence> = [
-	...HOME_STAGES.map((s) => ({ steps: s.steps, label: STAGE_PHRASE[s.id] })),
-	{ steps: SECTIONS_ORDER.items, label: "the directories most people need" },
-	{ steps: OWNER_ORDER.items, label: "owning a property here" },
+	...HOME_STAGES.map((s) => ({
+		steps: s.steps,
+		label: STAGE_PHRASE[s.id],
+		short: STAGE_SHORT[s.id],
+	})),
+	{
+		steps: SECTIONS_ORDER.items,
+		label: "the directories most people need",
+		short: "Who you will need",
+	},
+	{
+		steps: OWNER_ORDER.items,
+		label: "owning a property here",
+		short: "Owning property",
+	},
 ];
 
 {
@@ -354,4 +370,41 @@ export function guideSteps(href: string): StepSequence {
 		steps: GUIDES_START.items,
 		label: STAGE_PHRASE.arrived,
 	});
+}
+
+/**
+ * Pages outside every sequence that help with one step: tool and city pages
+ * point at the step they serve (page href -> step href).
+ */
+const SERVES_STEP: Readonly<Record<string, string>> = {
+	"/tools/visa-pathway-finder/": "/guides/residency-and-visas/",
+	"/tools/city-comparison/": "/guides/best-areas-to-live-cyprus/",
+	"/tools/neighbourhood-explorer/": "/guides/best-areas-to-live-cyprus/",
+	"/tools/meu1-tracker/": "/guides/yellow-slip-meu1-guide/",
+	"/tools/banking-fee-comparison/": "/guides/banking-in-cyprus/",
+	"/tools/health-insurance-comparison/": "/guides/gesy-registration-guide/",
+	"/tools/drivers-licence-exchange/": "/guides/driving-licence-conversion/",
+	"/tools/tax-filing-calendar/": "/guides/cyprus-tax-deadlines/",
+	"/tools/school-finder/": "/guides/schools-in-cyprus/",
+	"/tools/isp-comparison/": "/guides/best-internet-providers-cyprus/",
+	"/tools/budget-builder/": "/tools/relocation-cost-calculator/",
+	"/regions/limassol/": "/guides/best-areas-to-live-cyprus/",
+	"/regions/paphos/": "/guides/best-areas-to-live-cyprus/",
+	"/regions/larnaca/": "/guides/best-areas-to-live-cyprus/",
+	"/regions/ayia-napa/": "/guides/best-areas-to-live-cyprus/",
+	"/regions/nicosia/": "/guides/best-areas-to-live-cyprus/",
+};
+
+/**
+ * Card tag for a page: "Before you move · Step 02" when the page is a step,
+ * or when it serves one (SERVES_STEP). Undefined for every other page.
+ */
+export function stepTag(href: string): string | undefined {
+	const target = SERVES_STEP[href] ?? href;
+	for (const q of STEP_SEQUENCES) {
+		const i = q.steps.findIndex((x) => x.href === target);
+		if (i >= 0 && q.short)
+			return `${q.short} · Step ${String(i + 1).padStart(2, "0")}`;
+	}
+	return undefined;
 }

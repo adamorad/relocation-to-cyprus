@@ -18,6 +18,8 @@ export type PageHeaderProps = {
 	titleAction?: ReactNode;
 	/** Panel beside the title block on wide screens, under it on phones. */
 	aside?: ReactNode;
+	/** Width of the aside on wide screens (default 380px). */
+	asideWidth?: string;
 	/** `band` = full-bleed sky background. */
 	variant?: "plain" | "band";
 	width?: ContainerWidth;
@@ -44,6 +46,7 @@ export function PageHeader({
 	meta,
 	actions,
 	aside,
+	asideWidth = "lg:w-[380px]",
 	titleAction,
 	variant = "plain",
 	width = "wide",
@@ -97,7 +100,7 @@ export function PageHeader({
 						) : null}
 					</div>
 					{aside ? (
-						<div className="mt-6 lg:w-[380px] lg:shrink-0">{aside}</div>
+						<div className={`mt-6 lg:shrink-0 ${asideWidth}`}>{aside}</div>
 					) : null}
 				</div>
 			</Wrap>

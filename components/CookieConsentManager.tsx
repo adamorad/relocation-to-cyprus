@@ -17,18 +17,31 @@ export function CookieConsentManager({
 }) {
 	const [consent, setConsent] = useState<Consent>(null);
 	const [visible, setVisible] = useState(false);
-	// After scrolling without a choice (~120px on phones, ~400px on desktop)
+	// After scrolling without a choice (~600px on phones, ~400px on desktop)
 	// the bar hides; "Cookie settings" in the footer reopens it.
 	const [collapsed, setCollapsed] = useState(false);
+	// Phones: the bar waits for the first scroll, so it never covers the
+	// first screen (the home page steps sit at its bottom edge).
+	const [waiting, setWaiting] = useState(false);
 
 	useEffect(() => {
 		const stored = localStorage.getItem(STORAGE_KEY) as Consent;
 		setConsent(stored);
 		setVisible(!stored);
+		if (stored || window.matchMedia("(min-width: 768px)").matches) return;
+		setWaiting(true);
+		const onScroll = () => {
+			if (window.scrollY < 40) return;
+			setWaiting(false);
+			window.removeEventListener("scroll", onScroll);
+		};
+		window.addEventListener("scroll", onScroll, { passive: true });
+		return () => window.removeEventListener("scroll", onScroll);
 	}, []);
 
 	useEffect(() => {
 		const reopen = () => {
+			setWaiting(false);
 			setVisible(true);
 			setCollapsed(false);
 		};
@@ -37,15 +50,15 @@ export function CookieConsentManager({
 	}, []);
 
 	useEffect(() => {
-		if (!visible || collapsed) return;
+		if (!visible || collapsed || waiting) return;
 		const start = window.scrollY;
-		const limit = window.matchMedia("(min-width: 768px)").matches ? 400 : 120;
+		const limit = window.matchMedia("(min-width: 768px)").matches ? 400 : 600;
 		const onScroll = () => {
 			if (Math.abs(window.scrollY - start) > limit) setCollapsed(true);
 		};
 		window.addEventListener("scroll", onScroll, { passive: true });
 		return () => window.removeEventListener("scroll", onScroll);
-	}, [visible, collapsed]);
+	}, [visible, collapsed, waiting]);
 
 	const accept = () => {
 		localStorage.setItem(STORAGE_KEY, "accepted");
@@ -96,7 +109,7 @@ fbq('init','${pixelId}');fbq('track','PageView');`}
 				<section
 					data-pagefind-ignore
 					aria-label="Cookie consent"
-					className={`fixed bottom-0 left-0 right-0 z-50 border-t border-white/15 bg-ink px-3 py-1.5 md:bottom-4 md:left-auto md:right-4 md:w-full md:max-w-[340px] md:rounded-card md:border md:px-3 md:py-2 md:shadow-[0_8px_24px_rgb(11_33_69/24%)] ${collapsed ? "hidden" : ""}`}
+					className={`fixed bottom-0 left-0 right-0 z-50 border-t border-white/15 bg-ink px-3 py-1.5 md:bottom-4 md:left-auto md:right-4 md:w-full md:max-w-[340px] md:rounded-card md:border md:px-3 md:py-2 md:shadow-[0_8px_24px_rgb(11_33_69/24%)] ${collapsed || waiting ? "hidden" : ""}`}
 				>
 					<div className="flex items-center gap-2">
 						<p className="min-w-0 flex-1 text-xs leading-tight text-white/85">

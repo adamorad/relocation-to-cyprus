@@ -23,7 +23,17 @@ export type IndexCard = {
 	figure?: { value: string; label: string };
 	/** `icon` variant: the card's own icon (falls back to the topic icon). */
 	icon?: IconName;
+	/** Step tag, e.g. "Before you move · Step 02" (lib/index-blocks stepTag). */
+	tag?: string;
 };
+
+function Tag({ text }: { text?: string }) {
+	return text ? (
+		<span className="inline-flex rounded-full bg-sky px-2.5 py-1 text-[12px] font-bold leading-none text-primary-hover">
+			{text}
+		</span>
+	) : undefined;
+}
 
 /** "none" = an unknown `?topic=` value: shows the empty note, not every item. */
 type Filter = ItemTopicSlug | "all" | "none";
@@ -189,6 +199,7 @@ export function TopicIndexClient({
 											text={
 												<span className="line-clamp-3">{i.description}</span>
 											}
+											meta={<Tag text={i.tag} />}
 										/>
 									</CardGridItem>
 								) : i.figure ? (
@@ -210,6 +221,7 @@ export function TopicIndexClient({
 											text={
 												<span className="line-clamp-3">{i.description}</span>
 											}
+											meta={<Tag text={i.tag} />}
 										/>
 									</CardGridItem>
 								) : (
@@ -222,6 +234,7 @@ export function TopicIndexClient({
 											text={
 												<span className="line-clamp-3">{i.description}</span>
 											}
+											meta={<Tag text={i.tag} />}
 										/>
 									</CardGridItem>
 								),

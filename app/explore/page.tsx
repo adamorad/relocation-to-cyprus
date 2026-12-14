@@ -90,30 +90,35 @@ export default function ExplorePage() {
 				</Suspense>
 
 				<Section title="Browse by topic or area" className="mt-12">
-					<div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
+					<div className="columns-1 gap-x-10 sm:columns-2 lg:columns-3">
 						{BROWSE.filter((group) => group.items.length > 0).map((group) => (
 							<div
 								key={group.title}
-								className="mb-4 break-inside-avoid rounded-card border border-line bg-white p-5"
+								className="mb-7 break-inside-avoid border-t-2 border-ink pt-2"
 							>
-								<h3 className="mb-3 text-sm font-bold uppercase tracking-wide text-ink">
+								<h3 className="flex items-baseline justify-between gap-3 text-[15px] font-extrabold text-ink">
 									{group.href ? (
 										<Link
 											href={group.href}
-											className="-mx-2 inline-flex min-h-11 items-center rounded-md px-2 text-primary underline-offset-4 transition-colors hover:bg-sky hover:text-primary-hover hover:underline hover:decoration-2 focus-visible:bg-sky focus-visible:underline focus-visible:decoration-2"
+											className="rc-explore-link -mx-1.5 inline-flex min-h-11 items-center rounded px-1.5 lg:min-h-9"
 										>
 											{group.title}
 										</Link>
 									) : (
-										group.title
+										<span className="inline-flex min-h-11 items-center lg:min-h-9">
+											{group.title}
+										</span>
 									)}
+									<span className="shrink-0 text-[13px] font-bold text-muted">
+										{group.items.length}
+									</span>
 								</h3>
-								<ul className="space-y-1.5">
+								<ul>
 									{group.items.map((item) => (
-										<li key={item.href}>
+										<li key={item.href} className="border-t border-line">
 											<Link
 												href={item.href}
-												className="-mx-2 flex min-h-11 items-center rounded-md px-2 py-1 text-sm text-ink underline-offset-4 transition-colors hover:bg-sky hover:text-primary-hover hover:underline hover:decoration-2 hover:shadow-[inset_3px_0_0_var(--color-primary)] focus-visible:bg-sky focus-visible:underline focus-visible:decoration-2"
+												className="rc-explore-link -mx-1.5 flex min-h-11 items-center rounded px-1.5 text-[15px] text-ink lg:min-h-[30px] lg:text-sm"
 											>
 												{item.name}
 											</Link>

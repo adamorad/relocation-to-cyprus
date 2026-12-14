@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
-import { AnswerList } from "@/components/home/AnswerList";
+import { HeaderFigures } from "@/components/templates/HeaderFigures";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { TopicIndexClient } from "@/components/templates/TopicIndexClient";
 import { Callout } from "@/components/ui/Callout";
-import { TOOL_HEADLINES, TOOLS_ANSWERS } from "@/lib/index-blocks";
+import { stepTag, TOOL_HEADLINES, TOOLS_ANSWERS } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { TOOLS } from "@/lib/tools-index";
 import { primaryTopic, toolSlug } from "@/lib/topic-map";
-import { topicImage } from "@/lib/topics";
 
 const title = "Practical tools";
 const description = `${TOOLS.length} free tools for life in Cyprus: rent vs buy, visa pathway finder, tax residency planner, social insurance and bank fee comparisons.`;
@@ -28,7 +27,18 @@ export const metadata: Metadata = {
 export default function ToolsIndexPage() {
 	return (
 		<HubTemplate
-			headerImage={topicImage("home-and-bills", 1067)}
+			figures={
+				<HeaderFigures
+					title={TOOLS_ANSWERS.heading}
+					layout="grid"
+					figures={TOOLS_ANSWERS.items.map((a) => ({
+						value: a.answer,
+						label: a.question,
+						href: a.href,
+					}))}
+					source={`Sources: ${[...new Set(TOOLS_ANSWERS.items.map((a) => a.source))].join("; ")}.`}
+				/>
+			}
 			header={{
 				breadcrumbs: [{ label: "Home", href: "/" }, { label: "Tools" }],
 				eyebrow: `${TOOLS.length} tools`,
@@ -45,13 +55,6 @@ export default function ToolsIndexPage() {
 				</Callout>
 			}
 		>
-			<AnswerList
-				id={TOOLS_ANSWERS.id}
-				heading={TOOLS_ANSWERS.heading}
-				subtitle={TOOLS_ANSWERS.subtitle}
-				rows={TOOLS_ANSWERS.items}
-				className="mb-12 md:mb-14"
-			/>
 			<TopicIndexClient
 				path="/tools/"
 				noun="tools"
@@ -68,6 +71,7 @@ export default function ToolsIndexPage() {
 								? { value: h.figure, label: h.label }
 								: undefined,
 						icon: h && "icon" in h ? h.icon : undefined,
+						tag: stepTag(t.href),
 					};
 				})}
 			/>

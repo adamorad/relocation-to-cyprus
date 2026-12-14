@@ -17,6 +17,7 @@ import { TemplateMain, type TemplateMainProps } from "./TemplateMain";
 export function HubTemplate({
 	header,
 	headerImage,
+	figures,
 	sponsor,
 	filters,
 	after,
@@ -26,6 +27,8 @@ export function HubTemplate({
 	header: PageHeaderProps;
 	/** Decorative illustration for the band (alt=""; the H1 names the page). */
 	headerImage?: SiteImage;
+	/** Data panel beside the title (HeaderFigures), in place of `headerImage`. */
+	figures?: ReactNode;
 	/** Paid "Sponsored by" unit (SponsorSlot), first thing under the header. */
 	sponsor?: ReactNode;
 	/** Filter row (ChipGroup) shown above the grid. */
@@ -36,7 +39,15 @@ export function HubTemplate({
 }) {
 	return (
 		<TemplateMain {...main}>
-			{headerImage ? (
+			{figures ? (
+				<PageHeader
+					variant="band"
+					{...header}
+					width="wide"
+					aside={figures}
+					asideWidth="lg:w-[440px] xl:w-[520px]"
+				/>
+			) : headerImage ? (
 				<div className="relative xl:[&>header]:min-h-[400px] xl:[&_header_.max-w-3xl]:max-w-2xl">
 					<PageHeader
 						variant="band"

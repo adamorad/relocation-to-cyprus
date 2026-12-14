@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
 import { StepStrip } from "@/components/home/StepStrip";
+import {
+	GuideIndex,
+	type GuideRow,
+	guideGroups,
+} from "@/components/templates/GuideIndex";
+import { HeaderFigures } from "@/components/templates/HeaderFigures";
 import { HubTemplate } from "@/components/templates/HubTemplate";
-import { TopicIndexClient } from "@/components/templates/TopicIndexClient";
 import { GUIDES } from "@/lib/guides";
-import { GUIDES_START } from "@/lib/index-blocks";
+import { GUIDES_START, stepTag } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { primaryTopic } from "@/lib/topic-map";
 
@@ -25,15 +30,30 @@ export const metadata: Metadata = {
 	},
 };
 
+const ROWS: GuideRow[] = GUIDES.map((g) => ({
+	href: `/guides/${g.slug}/`,
+	title: g.title,
+	topic: primaryTopic("guide", g.slug),
+	tag: stepTag(`/guides/${g.slug}/`),
+}));
+const GROUPS = guideGroups(ROWS);
+const MOST = Math.max(...GROUPS.map((g) => g.rows.length));
+
 export default function GuidesPage() {
 	return (
 		<HubTemplate
-			headerImage={{
-				src: "/images/hubs/guides-1600.webp",
-				srcSmall: "/images/hubs/guides-800.webp",
-				width: 1600,
-				height: 1067,
-			}}
+			figures={
+				<HeaderFigures
+					title="Guides by topic"
+					layout="bars"
+					figures={GROUPS.map((g) => ({
+						value: String(g.rows.length),
+						label: g.short,
+						href: `#topic-${g.slug}`,
+						share: g.rows.length / MOST,
+					}))}
+				/>
+			}
 			header={{
 				breadcrumbs: [{ label: "Home", href: "/" }, { label: "Guides" }],
 				eyebrow: `${GUIDES.length} guides`,
@@ -48,17 +68,7 @@ export default function GuidesPage() {
 				steps={GUIDES_START.items}
 				className="mb-12 md:mb-14"
 			/>
-			<TopicIndexClient
-				path="/guides/"
-				noun="guides"
-				variant="text"
-				items={GUIDES.map((g) => ({
-					href: `/guides/${g.slug}/`,
-					title: g.title,
-					description: g.description,
-					topic: primaryTopic("guide", g.slug),
-				}))}
-			/>
+			<GuideIndex rows={ROWS} />
 		</HubTemplate>
 	);
 }

@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import { AnswerList } from "@/components/home/AnswerList";
+import { HeaderFigures } from "@/components/templates/HeaderFigures";
 import { HubTemplate } from "@/components/templates/HubTemplate";
 import { Card, CardGrid, CardGridItem } from "@/components/ui/Card";
-import { REGIONS_ANSWERS } from "@/lib/index-blocks";
+import { CITY_FIGURES, stepTag } from "@/lib/index-blocks";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { REGIONS } from "@/lib/regions";
-import { topicImage } from "@/lib/topics";
 
 const title = "Cities";
 const description =
@@ -27,7 +26,14 @@ export const metadata: Metadata = {
 export default function RegionsIndexPage() {
 	return (
 		<HubTemplate
-			headerImage={topicImage("community-and-leisure", 1067)}
+			figures={
+				<HeaderFigures
+					title={CITY_FIGURES.title}
+					layout="bars"
+					figures={CITY_FIGURES.figures}
+					source={CITY_FIGURES.source}
+				/>
+			}
 			header={{
 				breadcrumbs: [{ label: "Home", href: "/" }, { label: "Cities" }],
 				eyebrow: `${REGIONS.length} cities`,
@@ -45,13 +51,6 @@ export default function RegionsIndexPage() {
 					fetchPriority="high"
 				/>
 			) : null}
-			<AnswerList
-				id={REGIONS_ANSWERS.id}
-				heading={REGIONS_ANSWERS.heading}
-				subtitle={REGIONS_ANSWERS.subtitle}
-				rows={REGIONS_ANSWERS.items}
-				className="mb-12 md:mb-14"
-			/>
 			<h2 className="mb-5 text-[clamp(24px,2.4vw,32px)] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink">
 				Browse by city
 			</h2>
@@ -79,6 +78,11 @@ export default function RegionsIndexPage() {
 							href={`/regions/${region.slug}/`}
 							title={region.name}
 							text={region.oneLiner}
+							meta={
+								<span className="inline-flex rounded-full bg-sky px-2.5 py-1 text-[12px] font-bold leading-none text-primary-hover">
+									{stepTag(`/regions/${region.slug}/`)}
+								</span>
+							}
 						/>
 					</CardGridItem>
 				))}

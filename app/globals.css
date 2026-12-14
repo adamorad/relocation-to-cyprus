@@ -644,3 +644,34 @@ main a:is(.underline, [class*="hover:underline"]):is(:hover, :focus-visible),
 		transition: none;
 	}
 }
+
+/* /explore/ index rows: the whole row floods on hover or focus. */
+.rc-explore-link {
+	transition:
+		background-color 160ms ease-out,
+		color 160ms ease-out;
+}
+.rc-explore-link:hover,
+.rc-explore-link:focus-visible {
+	background-color: var(--color-primary);
+	color: #fff;
+}
+
+/* Hub header figures: the row floods teal on hover or focus. */
+.rc-figure {
+	transition:
+		background-color 160ms ease-out,
+		color 160ms ease-out;
+}
+.rc-figure:hover,
+.rc-figure:focus-visible {
+	background-color: var(--color-ink);
+}
+.rc-figure:hover *,
+.rc-figure:focus-visible * {
+	color: #fff;
+}
+.rc-figure:hover .rc-figure-bar,
+.rc-figure:focus-visible .rc-figure-bar {
+	background-color: var(--color-sky-strong);
+}
