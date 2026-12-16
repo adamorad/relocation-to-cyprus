@@ -163,9 +163,17 @@ export default async function RegionPage({
 			}
 			related={
 				<div data-pagefind-ignore>
-					<ButtonLink href={`/listings/?city=${r.slug}`} variant="secondary">
-						New developments in {r.name}
-					</ButtonLink>
+					<div className="flex flex-wrap gap-3">
+						<ButtonLink href={`/listings/?city=${r.slug}`} variant="secondary">
+							New developments in {r.name}
+						</ButtonLink>
+						<ButtonLink
+							href={`/sections/farmers-markets/#${r.slug === "ayia-napa" ? "famagusta" : r.slug}`}
+							variant="secondary"
+						>
+							Markets in {r.name}
+						</ButtonLink>
+					</div>
 				</div>
 			}
 		>
