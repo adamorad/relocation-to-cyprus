@@ -2,16 +2,20 @@ import type { Metadata } from "next";
 import { DirectoryTemplate } from "@/components/templates/DirectoryTemplate";
 import { MoreOnTopic } from "@/components/templates/MoreOnTopic";
 import { SourcesNote } from "@/components/ui/SourcesNote";
-import { FARMERS_MARKETS, MARKET_TIPS } from "@/lib/farmers-markets";
+import {
+	FARMERS_MARKETS,
+	MARKET_FAQ,
+	MARKET_TIPS,
+} from "@/lib/farmers-markets";
 import { DEFAULT_OG_IMAGE } from "@/lib/og";
 import { topicCrumb } from "@/lib/topic-map";
 import FarmersMarketsClient from "./client";
 
 const SITE_URL = "https://realcy.app";
 const title = "Farmers Markets & Local Produce in Cyprus";
-const metaTitle = `Farmers Markets in Cyprus: ${FARMERS_MARKETS.length} Markets, Days and Hours`;
+const metaTitle = `Markets Near Me in Cyprus: ${FARMERS_MARKETS.length} Farmers Markets, Days and Hours`;
 const description =
-	"Produce markets in Limassol, Larnaca, Paphos and Nicosia: municipal markets open Monday to Saturday, Limassol's Saturday Laiki Agora, and Strovolos on Fridays.";
+	"Find markets near you in Cyprus: days, opening hours and addresses for Nicosia, Limassol, Larnaca, Paphos and Famagusta district. Municipal markets Monday to Saturday, weekly laiki agorai and farmers markets.";
 
 export const metadata: Metadata = {
 	title: metaTitle,
@@ -30,10 +34,10 @@ export default function FarmersMarketsPage() {
 	const faqJsonLd = {
 		"@context": "https://schema.org",
 		"@type": "FAQPage",
-		mainEntity: MARKET_TIPS.map((t) => ({
+		mainEntity: MARKET_FAQ.map((f) => ({
 			"@type": "Question",
-			name: t.heading,
-			acceptedAnswer: { "@type": "Answer", text: t.body },
+			name: f.question,
+			acceptedAnswer: { "@type": "Answer", text: f.answer },
 		})),
 	};
 
@@ -50,12 +54,25 @@ export default function FarmersMarketsPage() {
 				eyebrow: "Food & Dining",
 				title: title,
 				intro:
-					"Municipal covered markets and weekly laiki agorai in Limassol, Larnaca and Paphos: the best places to buy directly from local growers. Seasonal produce, fresh halloumi, village honey, and artisan food products at prices that reflect Cyprus's agricultural heritage.",
+					"Markets near you in Cyprus, by city: Nicosia, Limassol, Larnaca, Paphos and Famagusta district, with days, hours and addresses. Municipal covered markets and weekly laiki agorai: the best places to buy directly from local growers. Seasonal produce, fresh halloumi, village honey, and artisan food products at prices that reflect Cyprus's agricultural heritage.",
 			}}
-			info={MARKET_TIPS.map((t) => ({ heading: t.heading, body: t.body }))}
+			info={[...MARKET_TIPS.map((t) => ({ heading: t.heading, body: t.body }))]}
 			infoTitle="Market tips"
 			related={
 				<>
+					<section id="faq" className="mb-12">
+						<h2 className="text-2xl font-bold tracking-tight text-ink">
+							Markets near me in Cyprus: common questions
+						</h2>
+						<dl className="mt-5 space-y-5">
+							{MARKET_FAQ.map((f) => (
+								<div key={f.question}>
+									<dt className="font-semibold text-ink">{f.question}</dt>
+									<dd className="mt-1 text-muted">{f.answer}</dd>
+								</div>
+							))}
+						</dl>
+					</section>
 					<SourcesNote
 						lastChecked="2026-10-02"
 						sources={[

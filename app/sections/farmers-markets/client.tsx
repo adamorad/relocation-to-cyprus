@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { DirectoryFeatured } from "@/components/templates/DirectoryFeatured";
 import { Badge } from "@/components/ui/Badge";
@@ -8,7 +9,9 @@ import { ChipGroup } from "@/components/ui/Chip";
 import {
 	ALL_CITIES,
 	ALL_MARKET_DAYS,
+	CITY_HUB,
 	type City,
+	cityAnchor,
 	FARMERS_MARKETS,
 	type MarketDay,
 } from "@/lib/farmers-markets";
@@ -62,47 +65,69 @@ export default function FarmersMarketsClient() {
 					: `${visible.length} market${visible.length === 1 ? "" : "s"} found`}
 			</h2>
 
-			{visible.length > 0 ? (
-				<CardGrid className="mt-5">
-					{visible.map((market) => (
-						<CardGridItem
-							key={`${market.name}-${market.city}`}
-							id={listingId(market.name)}
-						>
-							<Card
-								variant="text"
-								eyebrow={<Badge>{market.dayOfWeek}</Badge>}
-								title={market.name}
-								meta={
-									<>
-										{market.city}
-										{market.hours ? ` · ${market.hours}` : ""}
-										<span className="mt-1 block">{market.location}</span>
-									</>
-								}
-								text={market.why}
-								footer={
-									<div className="space-y-2">
-										{market.produces?.length ? (
-											<div className="flex flex-wrap gap-1.5">
-												{market.produces.map((item) => (
-													<Badge key={item}>{item}</Badge>
-												))}
+			{ALL_CITIES.map((city) => {
+				const inCity = visible.filter((m) => m.city === city);
+				if (inCity.length === 0) return null;
+				return (
+					<section
+						key={city}
+						id={cityAnchor(city)}
+						className="mt-10 scroll-mt-24"
+					>
+						<h3 className="text-xl font-bold tracking-tight text-ink">
+							Markets in {city === "Famagusta" ? "Famagusta district" : city}
+						</h3>
+						<p className="mt-1 text-sm text-muted">
+							<Link href={CITY_HUB[city]} className="underline">
+								Living in{" "}
+								{city === "Famagusta" ? "Ayia Napa and Protaras" : city}
+							</Link>
+						</p>
+						<CardGrid className="mt-4">
+							{inCity.map((market) => (
+								<CardGridItem
+									key={`${market.name}-${market.city}`}
+									id={listingId(market.name)}
+								>
+									<Card
+										variant="text"
+										eyebrow={<Badge>{market.dayOfWeek}</Badge>}
+										title={market.name}
+										meta={
+											<>
+												{market.hours ?? "Hours: check with the municipality"}
+												<span className="mt-1 block">
+													{market.address ?? market.location}
+												</span>
+											</>
+										}
+										text={market.why}
+										footer={
+											<div className="space-y-2">
+												{market.produces?.length ? (
+													<div className="flex flex-wrap gap-1.5">
+														{market.produces.map((item) => (
+															<Badge key={item}>{item}</Badge>
+														))}
+													</div>
+												) : null}
+												{market.parkingNotes ? (
+													<p className="text-muted">
+														<span className="font-semibold text-ink">
+															Parking:
+														</span>{" "}
+														{market.parkingNotes}
+													</p>
+												) : null}
 											</div>
-										) : null}
-										{market.parkingNotes ? (
-											<p className="text-muted">
-												<span className="font-semibold text-ink">Parking:</span>{" "}
-												{market.parkingNotes}
-											</p>
-										) : null}
-									</div>
-								}
-							/>
-						</CardGridItem>
-					))}
-				</CardGrid>
-			) : null}
+										}
+									/>
+								</CardGridItem>
+							))}
+						</CardGrid>
+					</section>
+				);
+			})}
 		</>
 	);
 }

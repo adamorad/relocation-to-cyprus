@@ -7,15 +7,39 @@
  * times and days can change seasonally, verify before visiting.
  */
 
-import type { City } from "@/lib/food";
+import type { City as FoodCity } from "@/lib/food";
 
-export type { City } from "@/lib/food";
-export { ALL_CITIES } from "@/lib/food";
+/** Food cities plus Famagusta district (Deryneia market). */
+export type City = FoodCity | "Famagusta";
+
+/** City sections on the page, in display order. */
+export const ALL_CITIES: ReadonlyArray<City> = [
+	"Nicosia",
+	"Limassol",
+	"Larnaca",
+	"Paphos",
+	"Famagusta",
+];
+
+/** Anchor id of a city section, e.g. "limassol". */
+export const cityAnchor = (c: City) => c.toLowerCase().replace(/\s+/g, "-");
+
+/** City hub each section links to (Famagusta district maps to Ayia Napa). */
+export const CITY_HUB: Record<City, string> = {
+	Nicosia: "/regions/nicosia/",
+	Limassol: "/regions/limassol/",
+	Larnaca: "/regions/larnaca/",
+	Paphos: "/regions/paphos/",
+	"Ayia Napa": "/regions/ayia-napa/",
+	Famagusta: "/regions/ayia-napa/",
+};
 
 export type FarmersMarket = {
 	name: string;
 	city: City;
 	location: string;
+	/** Street address when a source gives one. */
+	address?: string;
 	/** Display label, e.g. "Saturday" or "Monday to Saturday". */
 	dayOfWeek: string;
 	/** Days the market runs, for the day filter (defaults to [dayOfWeek]). */
@@ -93,6 +117,7 @@ export const FARMERS_MARKETS: ReadonlyArray<FarmersMarket> = [
 		city: "Limassol",
 		location: "Germasogeia, east Limassol",
 		dayOfWeek: "Saturday",
+		address: "Regainas 2, Germasogeia",
 		hours: "06:00 to 13:00",
 		produces: ["fruit", "vegetables", "local bread", "herbs", "dried legumes"],
 		why: "Serving the expat-heavy eastern suburbs of Limassol. Good range of produce with a mix of Cypriot growers and small vendors. Saturday timing makes it the most accessible market for working families.",
@@ -155,5 +180,51 @@ export const FARMERS_MARKETS: ReadonlyArray<FarmersMarket> = [
 			"Sunday",
 		],
 		why: "Busiest on Saturdays. Opening hours are not published; check with Nicosia Municipality.",
+	},
+	{
+		name: "Deryneia Farmers' Market",
+		city: "Famagusta",
+		location: "Protaras Avenue, Deryneia (Paralimni-Deryneia municipality)",
+		address: "Protaras Avenue 243, Paralimni 5290",
+		dayOfWeek: "Saturday",
+		hours: "07:00 to 13:00",
+		why: "The farmers' market of the Paralimni-Deryneia area, the nearest weekly market for Ayia Napa, Protaras and Paralimni. Stalls are mostly local growers. Based on news reports; confirm the schedule with the municipality.",
+	},
+];
+
+// ---------------------------------------------------------------------------
+// FAQ (rendered on the page and as FAQPage JSON-LD)
+// ---------------------------------------------------------------------------
+
+export const MARKET_FAQ: ReadonlyArray<{ question: string; answer: string }> = [
+	{
+		question: "Where is the nearest farmers market near me in Cyprus?",
+		answer:
+			"In Nicosia go to the Central Municipal Market or the Friday Strovolos Public Market. In Limassol use the Municipal Market (Monday to Saturday) or the Saturday market in Germasogeia. In Larnaca and Paphos the municipal markets run Monday to Saturday. Near Ayia Napa and Protaras the Deryneia market runs on Saturdays.",
+	},
+	{
+		question: "Which days are markets open in Cyprus?",
+		answer:
+			"The municipal markets in Limassol, Larnaca and Paphos are open Monday to Saturday. Weekly markets are on Fridays in Strovolos (Nicosia) and on Saturdays in Germasogeia (Limassol), Larnaca (open-air farmers' market) and Deryneia. Use the day filter above to see what is open today.",
+	},
+	{
+		question: "What time do Cyprus markets open?",
+		answer:
+			"Most markets start early, from about 06:00 to 07:00, and the best produce goes by 09:00. Closing times vary by market and season: for example Strovolos closes at 19:00 in winter and 20:30 in summer, and the Saturday markets in Germasogeia and Deryneia close around 13:00.",
+	},
+	{
+		question: "Do Cyprus markets take cards?",
+		answer:
+			"Most stalls at weekly markets are cash only. A few vendors in the larger municipal markets accept cards, so bring small notes.",
+	},
+	{
+		question: "Is there a farmers market in Famagusta district?",
+		answer:
+			"Yes. The Deryneia farmers' market near Paralimni, Protaras and Ayia Napa runs on Saturdays from 07:00 to 13:00. The town of Famagusta itself is not accessible from the Republic-controlled area.",
+	},
+	{
+		question: "When is the best produce in season in Cyprus?",
+		answer:
+			"Tomatoes, courgettes, peppers and watermelons peak June to September, citrus from November to February, strawberries February to April and table grapes August to October.",
 	},
 ];
