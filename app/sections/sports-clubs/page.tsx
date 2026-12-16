@@ -8,8 +8,8 @@ import SportsClubsClient from "./client";
 
 const SITE_URL = "https://realcy.app";
 const CLUB_COUNT = SPORTS_CLUBS.length;
-const title = `Sports Clubs in Cyprus: ${CLUB_COUNT} Clubs to Join, by City`;
-const description = `${CLUB_COUNT} sports clubs to join in Limassol, Paphos, Larnaca and the capital: tennis, padel, golf, sailing, rugby and more, with fees and contacts.`;
+const title = `Sporting Clubs in Cyprus: ${CLUB_COUNT} Clubs to Join, by City`;
+const description = `${CLUB_COUNT} sporting clubs in Cyprus you can join in Limassol, Paphos, Larnaca and Nicosia: tennis, padel, golf, sailing, rugby and more, with fees and contacts.`;
 
 export const metadata: Metadata = {
 	title,
@@ -46,15 +46,15 @@ export default function SportsClubsPage() {
 					{ label: "Sports & Recreation Clubs" },
 				],
 				eyebrow: "Sports & Recreation",
-				title: "Sports Clubs in Cyprus",
+				title: "Sporting Clubs in Cyprus",
 				intro: (
 					<>
-						<strong>Short answer:</strong> we list {CLUB_COUNT} clubs you can
-						join in Limassol, Paphos, Larnaca and the capital, from tennis,
-						padel and golf to sailing, rugby, cricket and running. Pick a city
-						and sport below, then contact the club; fees are approximate, so
-						confirm before you join. Looking for professional football teams
-						instead? See the{" "}
+						<strong>Short answer:</strong> we list {CLUB_COUNT} sporting clubs
+						in Cyprus you can join in Limassol, Paphos, Larnaca and the capital,
+						from tennis, padel and golf to sailing, rugby, cricket and running.
+						Pick a city and sport below, then contact the club; fees are
+						approximate, so confirm before you join. Looking for professional
+						football teams instead? See the{" "}
 						<a
 							href="https://www.cfa.com.cy/"
 							className="underline"
@@ -68,7 +68,7 @@ export default function SportsClubsPage() {
 				),
 			}}
 			info={SPORTS_TIPS.map((t) => ({ heading: t.heading, body: t.body }))}
-			infoTitle="What to know first"
+			infoTitle="Sporting clubs in Cyprus: common questions"
 			related={<MoreOnTopic type="directory" slug="sports-clubs" cols={3} />}
 		>
 			<script

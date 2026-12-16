@@ -158,6 +158,13 @@ export const HOME_STAGES: ReadonlyArray<HomeStage> = [
 				when: "Any time",
 				href: "/guides/cyprus-whatsapp-telegram-groups/",
 			},
+			{
+				title: "Join a sporting club in Cyprus",
+				short: "Sporting clubs",
+				note: "Tennis, padel, golf, sailing and more, by city.",
+				when: "Any time",
+				href: "/sections/sports-clubs/",
+			},
 		],
 	},
 ];
@@ -218,5 +225,12 @@ export const HOME_ANSWERS: ReadonlyArray<HomeAnswer> = [
 		detail: "Of booking income, where a fee is published",
 		source: "Managers' own price pages",
 		href: "/sections/property-management/",
+	},
+	{
+		question: "What does a sporting club in Cyprus cost?",
+		answer: "EUR 200 to 2,500",
+		detail: "A year, from cricket to golf, approximate",
+		source: "Sporting clubs in Cyprus directory",
+		href: "/sections/sports-clubs/",
 	},
 ];

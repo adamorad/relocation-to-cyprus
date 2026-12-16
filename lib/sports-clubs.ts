@@ -60,8 +60,16 @@ export const ALL_SPORTS: ReadonlyArray<string> = [
 
 export const SPORTS_TIPS: ReadonlyArray<SportsTip> = [
 	{
-		heading: "How do I join a sports club in Cyprus?",
-		body: "Pick a club below and contact it by phone, email or its website to ask about a trial session, membership and fees. Clubs marked English welcome run sessions in English. Fees shown are approximate yearly amounts and change, so confirm them with the club.",
+		heading: "How do I join a sporting club in Cyprus?",
+		body: "Pick a club in the list on this page and contact it by phone, email or its website to ask about a trial session, membership and fees. Clubs marked English welcome run sessions in English. Fees shown are approximate yearly amounts and change, so confirm them with the club.",
+	},
+	{
+		heading: "Which sporting clubs in Cyprus welcome English speakers?",
+		body: "Many clubs on this page are marked English welcome, including tennis, padel, golf, sailing and cricket clubs. Use the sport and city filters, then ask the club about the language of coaching and communication before you join.",
+	},
+	{
+		heading: "How much does a sporting club in Cyprus cost?",
+		body: "The yearly fees we list run from about EUR 200 to EUR 2,500, depending on the sport and the club. The golf clubs we list sit at the top and the Limassol Cricket Club near the bottom. Fees change, so confirm with the club.",
 	},
 	{
 		heading: "Where are the professional football clubs?",
