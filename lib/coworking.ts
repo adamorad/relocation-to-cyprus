@@ -302,4 +302,12 @@ export const COWORK_SPACES: ReadonlyArray<CoworkSpace> = [
 		phone: "+357 24 343451",
 		website: "https://ohousecoworking.com",
 	},
+	{
+		name: "NATIVE Cowork",
+		anchor: "native-cowork",
+		city: "Larnaca",
+		address: "20 Dimotikis Agoras, Larnaca, 6021",
+		phone: "+357 99371340",
+		website: "https://native.com.cy",
+	},
 ];
