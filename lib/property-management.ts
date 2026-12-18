@@ -144,4 +144,12 @@ export const PROPERTY_MANAGERS: ReadonlyArray<PropertyManager> = [
 		website: "https://stayshortlets.com",
 		why: "Short-let (Airbnb-style) manager rather than a long-term rental manager. Its own site lists listing creation, dynamic pricing, guest management and maintenance, and offers a guaranteed income programme. Ask for the contract terms and fee in writing.",
 	},
+	{
+		name: "DDN Real Deal Estates Ltd",
+		cities: ["Limassol"],
+		address: "246 Archiepiskopou Makariou III, 3105 Limassol, Cyprus",
+		phone: "+357 25 25 55 05",
+		email: "aleczander.s@realdeal.cy",
+		website: "https://realdeal.cy/property-management",
+	},
 ];
